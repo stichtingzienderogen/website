@@ -41,6 +41,8 @@ const UIT = process.env.ZO_UIT || "_site";
 const MAANDEN = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"];
 
 export default function (cfg) {
+  // "Nog niet publiceren" in het invulscherm: zo'n bericht wordt helemaal overgeslagen.
+  cfg.addPreprocessor("concept", "md", (data) => { if (data.concept) return false; });
   cfg.addPassthroughCopy({ "src/assets": "assets" });
   cfg.addPassthroughCopy({ "src/favicon.png": "favicon.png" });
   cfg.addPassthroughCopy({ "src/formulier.php": "formulier.php" });

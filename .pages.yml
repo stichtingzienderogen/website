@@ -85,6 +85,7 @@ content:
         type: select
         options: { values: [Afrika, Azië, Europa, Zuid-Amerika] }
       - { name: datum, label: Datum van de reis, type: date, required: true }
+      - { name: concept, label: Nog niet publiceren, type: boolean, description: "Aanvinken om het eerst te laten nalezen. Zolang dit aan staat, komt het niet op de site." }
       - { name: samenvatting, label: Korte samenvatting, type: text, description: "Eén of twee zinnen. Komt in Google en bij delen op Facebook." }
       - { name: hoofdfoto, label: Hoofdfoto, type: image, description: "Komt bovenaan het verslag en op de homepage. Liggend (breed). Vanaf 1600 pixels breed wordt hij een grote foto over de hele breedte; kleiner kan ook, dan staat hij op ware grootte. Een foto rechtstreeks van de telefoon is goed." }
       - { name: hoofdfoto_tekst, label: Omschrijving hoofdfoto, type: string, description: "Wat staat er op de foto? Belangrijk voor blinden en slechtzienden." }
@@ -114,6 +115,7 @@ content:
     fields:
       - { name: titel, label: Titel, type: string, required: true }
       - { name: datum, label: Datum, type: date, required: true }
+      - { name: concept, label: Nog niet publiceren, type: boolean, description: "Aanvinken om het eerst te laten nalezen. Zolang dit aan staat, komt het niet op de site." }
       - { name: samenvatting, label: Korte samenvatting, type: text }
       - { name: hoofdfoto, label: Hoofdfoto, type: image, description: "Liggend (breed), minimaal 2000 pixels breed." }
       - { name: hoofdfoto_tekst, label: Omschrijving hoofdfoto, type: string }
