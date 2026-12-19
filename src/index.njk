@@ -50,9 +50,8 @@ samenvatting: "Stichting Zienderogen strijdt sinds 1966 tegen onnodige blindheid
     <p class="bovenkop">Doe mee</p>
     <h2>Zo kunt u helpen</h2>
     <div class="helpen-raster">
-      <a href="{{ site.doneerlink }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C1 8.6 3 5 6.5 5c2 0 3.5 1.2 4.3 2.4h2.4C14 6.2 15.5 5 17.5 5 21 5 23 8.6 21.6 11.8 19.5 16.4 12 21 12 21z"/></svg><strong>Doneer</strong><span>Online via Geef.nl. Elke euro gaat naar het goede doel.</span></a>
-      <a href="/nieuwsbrief/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M3 6l9 7 9-7" fill="none" stroke-width="2"/></svg><strong>Ga mee op missie</strong><span>Oogarts, optometrist, orthoptist of opticien? Meld u aan voor de nieuwsbrief met oproepen.</span></a>
-      <a href="/aanmeldformulier-inslijpen/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6.5" cy="14" r="4" fill="none" stroke-width="2"/><circle cx="17.5" cy="14" r="4" fill="none" stroke-width="2"/><path d="M10.5 14h3M2.5 13l1-5M21.5 13l-1-5" fill="none" stroke-width="2"/></svg><strong>Slijp glazen in</strong><span>Optiekbedrijven slijpen na een missie kosteloos de glazen in de monturen.</span></a>
+      {%- set iconen = ["<path d=\"M12 21s-7.5-4.6-9.6-9.2C1 8.6 3 5 6.5 5c2 0 3.5 1.2 4.3 2.4h2.4C14 6.2 15.5 5 17.5 5 21 5 23 8.6 21.6 11.8 19.5 16.4 12 21 12 21z\"/>", "<path d=\"M3 6h18v12H3z M3 6l9 7 9-7\" fill=\"none\" stroke-width=\"2\"/>", "<circle cx=\"6.5\" cy=\"14\" r=\"4\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"17.5\" cy=\"14\" r=\"4\" fill=\"none\" stroke-width=\"2\"/><path d=\"M10.5 14h3M2.5 13l1-5M21.5 13l-1-5\" fill=\"none\" stroke-width=\"2\"/>"] -%}
+      {% for h in home.helpen %}<a href="{{ h.link }}"><svg viewBox="0 0 24 24" aria-hidden="true">{{ iconen[loop.index0 % 3] | safe }}</svg><strong>{{ h.titel }}</strong><span>{{ h.tekst }}</span></a>{% endfor %}
     </div>
   </div>
 </section>

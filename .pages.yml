@@ -24,6 +24,44 @@ content:
       - { name: over_tekst, label: "Blok Over ons: tekst", type: text, description: "Een witregel (twee keer Enter) maakt een nieuwe alinea." }
       - { name: over_foto, label: "Blok Over ons: foto", type: image, description: "Liggend, minimaal 1200 pixels breed." }
       - { name: over_foto_tekst, label: "Blok Over ons: omschrijving foto", type: string }
+      - name: helpen
+        label: "Blok Zo kunt u helpen"
+        type: object
+        list: true
+        description: "De tegels onderaan de homepage (meestal drie)."
+        fields:
+          - { name: titel, label: Titel, type: string }
+          - { name: tekst, label: Tekst, type: text }
+          - { name: link, label: "Link (bijv. /nieuwsbrief/ of een volledig webadres)", type: string }
+
+  - name: instellingen
+    label: Algemene gegevens
+    type: file
+    path: src/_data/site.json
+    format: json
+    fields:
+      - { name: naam, label: Naam stichting, type: string }
+      - { name: slogan, label: Slogan (reserve), type: string, description: "Wordt gebruikt als de homepage geen eigen slogan heeft." }
+      - { name: url, label: Webadres, type: string, hidden: true }
+      - { name: email, label: E-mailadres, type: string }
+      - { name: kvk, label: KvK-nummer, type: string }
+      - { name: rsin, label: RSIN, type: string }
+      - { name: doneerlink, label: Link naar de doneerpagina, type: string }
+      - { name: facebook, label: Facebook-pagina, type: string }
+      - { name: instagram, label: Instagram-pagina, type: string }
+      - name: menu
+        label: Hoofdmenu
+        type: object
+        list: true
+        description: "De knoppen bovenaan. Steun ons en Zoeken staan er altijd bij."
+        fields:
+          - { name: tekst, label: Tekst, type: string }
+          - { name: url, label: "Link (bijv. /over-ons/)", type: string }
+      - name: regio
+        label: Werelddelen
+        type: string
+        list: true
+        hidden: true
 
   - name: projecten
     label: Reisverslagen

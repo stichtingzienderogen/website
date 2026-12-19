@@ -7,5 +7,22 @@
   "over_titel": "Onnodige blindheid voorkomen",
   "over_tekst": "Wereldwijd leven miljoenen mensen met een visuele beperking, vaak omdat ze geen toegang hebben tot oogzorg of een passende bril. Het schrijnende is dat veel van deze beperkingen eenvoudig te verhelpen zijn.\n\nDaarom reizen onze vrijwilligers naar Oost-Europa, Afrika, Azië en Zuid-Amerika. Ze doen oogmetingen, verstrekken brillen op maat en helpen bij staaroperaties. Ook steunen we lokale ziekenhuizen, oogklinieken en optiekzaken.",
   "over_foto": "/media/algemeen/banner-over-ons.jpg",
-  "over_foto_tekst": "Mensen wachten in een rij op een oogmeting"
+  "over_foto_tekst": "Mensen wachten in een rij op een oogmeting",
+  "helpen": [
+    {
+      "titel": "Doneer",
+      "tekst": "Online via Geef.nl. Elke euro gaat naar het goede doel.",
+      "link": "https://www.geef.nl/nl/doneer?charity=5455&backLink=https%3A%2F%2Fstichtingzienderogen.nl"
+    },
+    {
+      "titel": "Ga mee op missie",
+      "tekst": "Oogarts, optometrist, orthoptist of opticien? Meld u aan voor de nieuwsbrief met oproepen.",
+      "link": "/nieuwsbrief/"
+    },
+    {
+      "titel": "Slijp glazen in",
+      "tekst": "Optiekbedrijven slijpen na een missie kosteloos de glazen in de monturen.",
+      "link": "/aanmeldformulier-inslijpen/"
+    }
+  ]
 }
