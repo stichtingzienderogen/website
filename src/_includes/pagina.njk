@@ -1,14 +1,16 @@
 ---
 layout: basis.njk
 ---
-<header class="pagina-kop{% if bannerfoto %} met-foto{% endif %}">
-  {% if bannerfoto %}<img class="held-foto" src="{{ bannerfoto }}" alt="" loading="eager" sizes="100vw">{% endif %}
+{%- set groot = bannerfoto and (bannerfoto | fotoBreedte) >= 1600 -%}
+<header class="pagina-kop{% if groot %} met-foto{% endif %}">
+  {% if groot %}<img class="held-foto" src="{{ bannerfoto }}" alt="" loading="eager" fetchpriority="high">{% endif %}
   <div class="held-tekst">
     <h1>{{ titel }}</h1>
-    {% if samenvatting and bannerfoto %}<p class="held-intro">{{ samenvatting }}</p>{% endif %}
+    {% if samenvatting and groot %}<p class="held-intro">{{ samenvatting }}</p>{% endif %}
   </div>
 </header>
 <article class="tekst" data-pagefind-body>
+{% if bannerfoto and not groot %}<figure class="paginafoto"><img src="{{ bannerfoto }}" alt="" loading="eager"></figure>{% endif %}
 {{ content | safe }}
 {% if formulier == "nieuwsbrief" %}{% include "formulier-nieuwsbrief.njk" %}{% elif formulier == "inslijpen" %}{% include "formulier-inslijpen.njk" %}{% endif %}
 {% if team and team.length %}

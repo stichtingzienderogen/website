@@ -16,7 +16,7 @@ from PIL import Image
 
 INV, PDFMAP, WPJSON, UIT = sys.argv[1:5]
 REGIO = {"17": "Afrika", "18": "Azië", "19": "Europa", "20": "Zuid-Amerika"}
-MAX_PX = 1600          # originele foto's (de site maakt zelf kleinere versies)
+MAX_PX = 3000          # originele foto's (de site maakt zelf kleinere versies voor elk scherm)
 MIN_PX = 160           # kleiner = logo of icoon
 LANDNAAM = {"Oeganda": "Oeganda", "Uganda": "Oeganda", "Mauretanië": "Mauritanië", "Zuid": "Zuid-Afrika"}
 
@@ -52,7 +52,7 @@ def bewaar(im, pad):
     im = im.convert("RGB")
     if max(im.size) > MAX_PX:
         im.thumbnail((MAX_PX, MAX_PX), Image.LANCZOS)
-    im.save(pad, "JPEG", quality=82, optimize=False, progressive=True)
+    im.save(pad, "JPEG", quality=90, optimize=False, progressive=True)
 
 # ---- tekst ----
 def regels_van(doc):

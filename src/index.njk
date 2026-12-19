@@ -5,11 +5,11 @@ permalink: /
 samenvatting: "Stichting Zienderogen strijdt sinds 1966 tegen onnodige blindheid. Vrijwillige oogartsen, optometristen, orthoptisten en opticiens brengen oogzorg en brillen op maat naar de armste delen van de wereld."
 ---
 <section class="held">
-  <img class="held-foto" src="/media/algemeen/banner-home.jpg" alt="" loading="eager" sizes="100vw">
+  <img class="held-foto" src="{{ home.bannerfoto }}" alt="{{ home.bannerfoto_tekst }}" loading="eager" fetchpriority="high" sizes="100vw">
   <div class="held-tekst">
-    <p class="held-label">Stichting Zienderogen · sinds 1966</p>
-    <h1>{{ site.slogan }}</h1>
-    <p class="held-intro">Vrijwillige oogartsen, optometristen, orthoptisten en opticiens brengen oogzorg en brillen op maat naar mensen die zich dat niet kunnen veroorloven.</p>
+    {% if home.bovenregel %}<p class="held-label">{{ home.bovenregel }}</p>{% endif %}
+    <h1>{{ home.slogan or site.slogan }}</h1>
+    {% if home.intro %}<p class="held-intro">{{ home.intro }}</p>{% endif %}
     <p class="knoppen"><a class="knop knop-oranje knop-groot" href="{{ site.doneerlink }}">Doneer</a> <a class="knop knop-licht knop-groot" href="/projecten/">Bekijk onze missies</a></p>
   </div>
 </section>
@@ -24,12 +24,11 @@ samenvatting: "Stichting Zienderogen strijdt sinds 1966 tegen onnodige blindheid
 <section class="blok blok-split">
   <div>
     <p class="bovenkop">Over ons</p>
-    <h2>Onnodige blindheid voorkomen</h2>
-    <p>Wereldwijd leven miljoenen mensen met een visuele beperking, vaak omdat ze geen toegang hebben tot oogzorg of een passende bril. Het schrijnende is dat veel van deze beperkingen eenvoudig te verhelpen zijn.</p>
-    <p>Daarom reizen onze vrijwilligers naar Oost-Europa, Afrika, Azië en Zuid-Amerika. Ze doen oogmetingen, verstrekken brillen op maat en helpen bij staaroperaties. Ook steunen we lokale ziekenhuizen, oogklinieken en optiekzaken.</p>
+    <h2>{{ home.over_titel }}</h2>
+    {% for alinea in home.over_tekst.split("\n\n") %}<p>{{ alinea }}</p>{% endfor %}
     <p><a class="knop knop-rand" href="/over-ons/">Lees ons verhaal</a></p>
   </div>
-  <figure class="split-foto"><img src="/media/algemeen/banner-over-ons.jpg" alt="Mensen wachten in een rij op een oogmeting" sizes="(max-width: 900px) 100vw, 540px"></figure>
+  {% if home.over_foto %}<figure class="split-foto"><img src="{{ home.over_foto }}" alt="{{ home.over_foto_tekst }}" sizes="(max-width: 900px) 100vw, 540px"></figure>{% endif %}
 </section>
 
 <section class="blok blok-kaart">

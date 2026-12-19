@@ -6,6 +6,25 @@ media:
   extensions: [jpg, jpeg, png, webp, gif]
 
 content:
+  - name: home
+    label: Homepage
+    type: file
+    path: src/_data/home.json
+    format: json
+    fields:
+      - name: bannerfoto
+        label: Openingsfoto
+        type: image
+        description: "De grote foto bovenaan de homepage. Liggend (breed), minimaal 2400 pixels breed, liefst 3000. Het belangrijkste deel in het midden of rechts: links komt de tekst over de foto."
+      - { name: bannerfoto_tekst, label: Omschrijving openingsfoto, type: string, description: "Wat staat er op de foto? Belangrijk voor blinden en slechtzienden." }
+      - { name: bovenregel, label: Kleine regel boven de slogan, type: string }
+      - { name: slogan, label: Slogan, type: string }
+      - { name: intro, label: Korte introductie onder de slogan, type: text }
+      - { name: over_titel, label: "Blok Over ons: kop", type: string }
+      - { name: over_tekst, label: "Blok Over ons: tekst", type: text, description: "Een witregel (twee keer Enter) maakt een nieuwe alinea." }
+      - { name: over_foto, label: "Blok Over ons: foto", type: image, description: "Liggend, minimaal 1200 pixels breed." }
+      - { name: over_foto_tekst, label: "Blok Over ons: omschrijving foto", type: string }
+
   - name: projecten
     label: Reisverslagen
     type: collection
@@ -27,7 +46,7 @@ content:
         options: { values: [Afrika, Azië, Europa, Zuid-Amerika] }
       - { name: datum, label: Datum van de reis, type: date, required: true }
       - { name: samenvatting, label: Korte samenvatting, type: text, description: "Eén of twee zinnen. Komt in Google en bij delen op Facebook." }
-      - { name: hoofdfoto, label: Hoofdfoto, type: image, description: "Komt bovenaan het verslag en op de homepage." }
+      - { name: hoofdfoto, label: Hoofdfoto, type: image, description: "Komt bovenaan het verslag en op de homepage. Liggend (breed). Vanaf 1600 pixels breed wordt hij een grote foto over de hele breedte; kleiner kan ook, dan staat hij op ware grootte. Een foto rechtstreeks van de telefoon is goed." }
       - { name: hoofdfoto_tekst, label: Omschrijving hoofdfoto, type: string, description: "Wat staat er op de foto? Belangrijk voor blinden en slechtzienden." }
       - { name: body, label: Verhaal, type: rich-text }
       - name: fotos
@@ -36,7 +55,7 @@ content:
         list: true
         description: "Extra foto's onderaan het verslag."
         fields:
-          - { name: foto, label: Foto, type: image }
+          - { name: foto, label: Foto, type: image, description: "Minimaal 1200 pixels breed. Foto's van de telefoon zijn goed." }
           - { name: onderschrift, label: Onderschrift, type: string }
       - { name: oud_pdf, label: Oude pdf, type: string, hidden: true }
 
@@ -55,7 +74,7 @@ content:
       - { name: titel, label: Titel, type: string, required: true }
       - { name: datum, label: Datum, type: date, required: true }
       - { name: samenvatting, label: Korte samenvatting, type: text }
-      - { name: hoofdfoto, label: Hoofdfoto, type: image }
+      - { name: hoofdfoto, label: Hoofdfoto, type: image, description: "Liggend (breed), minimaal 2000 pixels breed." }
       - { name: hoofdfoto_tekst, label: Omschrijving hoofdfoto, type: string }
       - { name: body, label: Bericht, type: rich-text }
       - name: fotos
@@ -63,7 +82,7 @@ content:
         type: object
         list: true
         fields:
-          - { name: foto, label: Foto, type: image }
+          - { name: foto, label: Foto, type: image, description: "Minimaal 1200 pixels breed. Foto's van de telefoon zijn goed." }
           - { name: onderschrift, label: Onderschrift, type: string }
       - { name: oud_pdf, label: Oude pdf, type: string, hidden: true }
 
@@ -78,7 +97,7 @@ content:
     fields:
       - { name: titel, label: Titel, type: string, required: true }
       - { name: samenvatting, label: Korte samenvatting, type: text }
-      - { name: bannerfoto, label: Bannerfoto, type: image }
+      - { name: bannerfoto, label: Bannerfoto, type: image, description: "Brede foto bovenaan de pagina. Liggend, minimaal 2400 pixels breed. Leeg laten mag: dan komt er een rustige kop zonder foto." }
       - { name: body, label: Tekst, type: rich-text }
       - name: team
         label: Team (alleen op Over ons)

@@ -3,9 +3,10 @@ layout: basis.njk
 ---
 {%- set isNieuws = tags == 'nieuws' or (tags and tags[0] == 'nieuws') -%}
 {%- set lijst = collections.nieuws if isNieuws else collections.projecten -%}
+{%- set groot = hoofdfoto and (hoofdfoto | fotoBreedte) >= 1600 -%}
 <article class="verslag" data-pagefind-body>
-  <header class="verslag-held{% if hoofdfoto %} met-foto{% endif %}">
-    {% if hoofdfoto %}<img class="held-foto" src="{{ hoofdfoto }}" alt="{{ hoofdfoto_tekst or '' }}" loading="eager" sizes="100vw">{% endif %}
+  <header class="verslag-held{% if groot %} met-foto{% endif %}">
+    {% if groot %}<img class="held-foto" src="{{ hoofdfoto }}" alt="{{ hoofdfoto_tekst or '' }}" loading="eager" fetchpriority="high">{% endif %}
     <div class="held-tekst">
       <nav class="kruimel" aria-label="Kruimelpad" data-pagefind-ignore><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="{% if isNieuws %}/nieuws/{% else %}/projecten/{% endif %}">{% if isNieuws %}Nieuws{% else %}Projecten{% endif %}</a></nav>
       <p class="held-label" data-pagefind-ignore>{% if isNieuws %}Nieuws{% else %}Reisverslag{% endif %}</p>
@@ -44,6 +45,7 @@ layout: basis.njk
     </aside>
 
     <div class="tekst-inhoud">
+      {% if hoofdfoto and not groot %}<figure class="hoofdfoto"><img src="{{ hoofdfoto }}" alt="{{ hoofdfoto_tekst or '' }}" loading="eager">{% if hoofdfoto_tekst %}<figcaption>{{ hoofdfoto_tekst }}</figcaption>{% endif %}</figure>{% endif %}
       {{ content | safe }}
 
       {% if fotos and fotos.length %}

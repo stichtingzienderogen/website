@@ -15,6 +15,7 @@
     "@11ty/eleventy-img": "^6.0.4",
     "@fontsource/roboto-slab": "^5.3.1",
     "d3-geo": "^3.1.2",
+    "image-size": "^1.2.1",
     "pagefind": "^1.6.0",
     "topojson-client": "^3.1.0",
     "world-atlas": "^2.0.2"

@@ -1,7 +1,7 @@
 // Stichting Zienderogen – statische site (Eleventy).
 // Inhoud staat in src/ als Markdown-bestanden; de beheerder bewerkt ze via Pages CMS (.pages.yml).
 // Foto's in de tekst worden bij het bouwen automatisch verkleind en omgezet naar WebP (eleventy-img).
-import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
+import imageSize from "image-size";
 import { geoNaturalEarth1, geoPath } from "d3-geo";
 import { feature } from "topojson-client";
 import { readFileSync } from "node:fs";
@@ -46,14 +46,8 @@ export default function (cfg) {
   cfg.addPassthroughCopy({ "src/.htaccess": ".htaccess" });
 
   cfg.addPassthroughCopy({ "src/media": "media" });
-  // Voor de live site maakt de bouwstap van elke foto kleinere WebP-versies. In het concept staat dit uit (ZO_FOTOS=uit),
-  // zodat de conceptmap klein blijft; de foto's zijn daar al verkleind tot maximaal 1400 pixels.
-  if (process.env.ZO_FOTOS !== "uit") cfg.addPlugin(eleventyImageTransformPlugin, {
-    formats: ["webp", "jpeg"],
-    widths: [480, 960, 1600],
-    htmlOptions: { imgAttributes: { loading: "lazy", decoding: "async", sizes: "(max-width: 900px) 100vw, 900px" } },
-    failOnError: false,
-  });
+  // Foto's worden getoond zoals ze zijn (de originelen van de stichting). Nieuwe uploads verkleint de bouwstap op GitHub
+  // vooraf tot maximaal 2400 pixels breed (zie .github/workflows/bouwen.yml).
 
   const op = (a, b) => (b.data.datum ?? b.date) - (a.data.datum ?? a.date);
   cfg.addCollection("projecten", (c) => c.getFilteredByGlob("src/projecten/*.md").sort(op));
@@ -70,6 +64,10 @@ export default function (cfg) {
   cfg.addFilter("eerste", (arr, n) => (arr || []).slice(0, n));
   cfg.addFilter("jaar", (d) => new Date(d).getFullYear());
   cfg.addFilter("wereldkaart", wereldkaart);
+  // Breedte van een foto in pixels (0 als onbekend): een kleine foto wordt nooit opgeblazen tot een grote openingsfoto.
+  cfg.addFilter("fotoBreedte", (pad) => {
+    try { return imageSize(readFileSync(new URL("./src" + pad, import.meta.url))).width || 0; } catch { return 0; }
+  });
   cfg.addFilter("landen", (arr) => [...new Set((arr || []).map((p) => p.data.land).filter(Boolean))].sort((a, b) => a.localeCompare(b, "nl")));
   cfg.addFilter("zelfdeLand", (arr, land, url) => (arr || []).filter((p) => p.data.land === land && p.url !== url));
   cfg.addFilter("aantalFotos", (d) => (d.fotos || []).length + (d.hoofdfoto ? 1 : 0));
