@@ -1,0 +1,101 @@
+---
+layout: basis.njk
+---
+{%- set isNieuws = tags == 'nieuws' or (tags and tags[0] == 'nieuws') -%}
+{%- set lijst = collections.nieuws if isNieuws else collections.projecten -%}
+<article class="verslag" data-pagefind-body>
+  <header class="verslag-held{% if hoofdfoto %} met-foto{% endif %}">
+    {% if hoofdfoto %}<img class="held-foto" src="{{ hoofdfoto }}" alt="{{ hoofdfoto_tekst or '' }}" loading="eager" sizes="100vw">{% endif %}
+    <div class="held-tekst">
+      <nav class="kruimel" aria-label="Kruimelpad" data-pagefind-ignore><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="{% if isNieuws %}/nieuws/{% else %}/projecten/{% endif %}">{% if isNieuws %}Nieuws{% else %}Projecten{% endif %}</a></nav>
+      <p class="held-label" data-pagefind-ignore>{% if isNieuws %}Nieuws{% else %}Reisverslag{% endif %}</p>
+      <h1>{{ titel }}</h1>
+      <p class="meta" data-pagefind-ignore>
+        {%- if land %}<span data-pagefind-filter="Land">{{ land }}</span>{% endif -%}
+        {%- if regio %}<span data-pagefind-filter="Werelddeel">{{ regio }}</span>{% endif -%}
+        {%- if datum %}<span>{% if isNieuws %}{{ datum | datumNL }}{% else %}{{ datum | jaar }}{% endif %}</span>{% endif -%}
+      </p>
+    </div>
+  </header>
+
+  <div class="verslag-lijf">
+    <aside class="verslag-zij" data-pagefind-ignore>
+      {% if not isNieuws %}
+      <div class="zij-kaart">
+        <h2>In het kort</h2>
+        <dl>
+          {% if land %}<dt>Bestemming</dt><dd><a href="/projecten/?land={{ land | urlencode }}">{{ land }}</a></dd>{% endif %}
+          {% if regio %}<dt>Werelddeel</dt><dd>{{ regio }}</dd>{% endif %}
+          {% if datum %}<dt>Jaar</dt><dd>{{ datum | jaar }}</dd>{% endif %}
+        </dl>
+      </div>
+      {% endif %}
+      <div class="zij-kaart zij-steun">
+        <h2>Helpt u mee?</h2>
+        <p>Elke euro gaat naar oogzorg en brillen op maat.</p>
+        <a class="knop knop-oranje" href="{{ site.doneerlink }}">Doneer</a>
+      </div>
+      <div class="delen">
+        <span>Delen:</span>
+        <a href="https://www.facebook.com/sharer/sharer.php?u={{ (site.url + page.url) | urlencode }}">Facebook</a>
+        <a href="https://wa.me/?text={{ (titel + ' ' + site.url + page.url) | urlencode }}">WhatsApp</a>
+        <button type="button" class="kopieer" data-url="{{ site.url }}{{ page.url }}">Link kopiëren</button>
+      </div>
+    </aside>
+
+    <div class="tekst-inhoud">
+      {{ content | safe }}
+
+      {% if fotos and fotos.length %}
+      <section class="album" aria-label="Fotoalbum">
+        <h2>Fotoalbum</h2>
+        <div class="album-raster">
+          {% for f in fotos %}<figure><img src="{{ f.foto }}" alt="{{ f.onderschrift or titel }}" sizes="(max-width: 700px) 50vw, 260px">{% if f.onderschrift %}<figcaption>{{ f.onderschrift }}</figcaption>{% endif %}</figure>{% endfor %}
+        </div>
+      </section>
+      {% endif %}
+    </div>
+  </div>
+
+  {%- set nieuwer = lijst | getPreviousCollectionItem -%}
+  {%- set ouder = lijst | getNextCollectionItem -%}
+  <nav class="bladeren" aria-label="Andere {% if isNieuws %}berichten{% else %}missies{% endif %}" data-pagefind-ignore>
+    {% if ouder %}<a class="blad-vorige" href="{{ ouder.url }}"><small>← {% if isNieuws %}Ouder bericht{% else %}Vorige missie{% endif %}</small><strong>{{ ouder.data.titel }}</strong></a>{% else %}<span></span>{% endif %}
+    {% if nieuwer %}<a class="blad-volgende" href="{{ nieuwer.url }}"><small>{% if isNieuws %}Nieuwer bericht{% else %}Volgende missie{% endif %} →</small><strong>{{ nieuwer.data.titel }}</strong></a>{% endif %}
+  </nav>
+
+  {% if not isNieuws and land %}
+  {%- set meer = collections.projecten | zelfdeLand(land, page.url) -%}
+  {% if meer.length %}
+  <section class="meer" data-pagefind-ignore>
+    <h2>Meer missies naar {{ land }}</h2>
+    <div class="raster raster-klein">
+      {% for item in meer | eerste(4) %}{% include "kaart.njk" %}{% endfor %}
+    </div>
+  </section>
+  {% endif %}
+  {% endif %}
+</article>
+
+<dialog class="lichtbak" aria-label="Foto vergroot">
+  <button type="button" class="lb-sluit" aria-label="Sluiten">×</button>
+  <button type="button" class="lb-vorige" aria-label="Vorige foto">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button type="button" class="lb-volgende" aria-label="Volgende foto">›</button>
+</dialog>
+<script>
+(function(){
+  var fotos=[].slice.call(document.querySelectorAll('.tekst-inhoud img'));
+  var d=document.querySelector('.lichtbak'),im=d.querySelector('img'),fc=d.querySelector('figcaption'),i=0;
+  function toon(n){i=(n+fotos.length)%fotos.length;var f=fotos[i];im.src=f.currentSrc||f.src;im.alt=f.alt;var c=f.closest('figure');c=c&&c.querySelector('figcaption');fc.textContent=c?c.textContent:(f.alt||'');}
+  fotos.forEach(function(f,n){f.tabIndex=0;f.setAttribute('role','button');f.setAttribute('aria-label','Vergroot foto'+(f.alt?': '+f.alt:''));
+    function open(){toon(n);d.showModal();}
+    f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});});
+  d.querySelector('.lb-sluit').onclick=function(){d.close();};
+  d.querySelector('.lb-vorige').onclick=function(){toon(i-1);};
+  d.querySelector('.lb-volgende').onclick=function(){toon(i+1);};
+  d.addEventListener('click',function(e){if(e.target===d)d.close();});
+  d.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')toon(i-1);if(e.key==='ArrowRight')toon(i+1);});
+  var k=document.querySelector('.kopieer');if(k)k.onclick=function(){navigator.clipboard&&navigator.clipboard.writeText(k.dataset.url).then(function(){k.textContent='Gekopieerd';});};
+})();
+</script>

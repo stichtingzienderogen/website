@@ -1,0 +1,23 @@
+<div class="wereld">
+  {{ collections.projecten | wereldkaart | safe }}
+  <div class="wereld-paneel" hidden aria-live="polite">
+    <button type="button" class="paneel-sluit" aria-label="Sluiten">×</button>
+    <h3></h3>
+    <ul></ul>
+    <a class="paneel-alle" href="#">Alle verslagen uit dit land</a>
+  </div>
+  <p class="wereld-uitleg">Klik op een stip voor de reisverslagen. Hoe groter de stip, hoe vaker we er waren.</p>
+</div>
+<script>
+(function(){
+  var w=document.querySelector('.wereld'),p=w.querySelector('.wereld-paneel');
+  w.querySelectorAll('.stip').forEach(function(s){s.addEventListener('click',function(e){
+    e.preventDefault();var l=s.dataset.land,m=JSON.parse(s.dataset.missies);
+    w.querySelectorAll('.stip.actief').forEach(function(x){x.classList.remove('actief')});s.classList.add('actief');
+    p.querySelector('h3').textContent=l+' · '+m.length+(m.length===1?' missie':' missies');
+    p.querySelector('ul').innerHTML=m.map(function(x){return '<li><a href="'+x.u+'">'+x.t.replace(/</g,'&lt;')+'</a></li>'}).join('');
+    p.querySelector('.paneel-alle').href=s.getAttribute('href');p.hidden=false;p.querySelector('a').focus();
+  });});
+  p.querySelector('.paneel-sluit').onclick=function(){p.hidden=true;w.querySelectorAll('.stip.actief').forEach(function(x){x.classList.remove('actief')});};
+})();
+</script>

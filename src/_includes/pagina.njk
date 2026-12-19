@@ -1,0 +1,26 @@
+---
+layout: basis.njk
+---
+<header class="pagina-kop{% if bannerfoto %} met-foto{% endif %}">
+  {% if bannerfoto %}<img class="held-foto" src="{{ bannerfoto }}" alt="" loading="eager" sizes="100vw">{% endif %}
+  <div class="held-tekst">
+    <h1>{{ titel }}</h1>
+    {% if samenvatting and bannerfoto %}<p class="held-intro">{{ samenvatting }}</p>{% endif %}
+  </div>
+</header>
+<article class="tekst" data-pagefind-body>
+{{ content | safe }}
+{% if formulier == "nieuwsbrief" %}{% include "formulier-nieuwsbrief.njk" %}{% elif formulier == "inslijpen" %}{% include "formulier-inslijpen.njk" %}{% endif %}
+{% if team and team.length %}
+<h2 id="team">Team</h2>
+<div class="team">
+{% for t in team %}<figure>{% if t.foto %}<img src="{{ t.foto }}" alt="{{ t.naam }}">{% endif %}<figcaption><strong>{{ t.naam }}</strong>{{ t.rol }}</figcaption></figure>{% endfor %}
+</div>
+{% endif %}
+{% if sponsoren and sponsoren.length %}
+<h2 id="sponsoren">Sponsoren</h2>
+<div class="logos">
+{% for s in sponsoren %}{% if s.link %}<a href="{{ s.link }}">{% endif %}<img src="{{ s.logo }}" alt="{{ s.naam }}">{% if s.link %}</a>{% endif %}{% endfor %}
+</div>
+{% endif %}
+</article>

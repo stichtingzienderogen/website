@@ -1,0 +1,16 @@
+---
+layout: basis.njk
+titel: Nieuws
+permalink: /nieuws/
+samenvatting: "Nieuws en nieuwsbrieven van Stichting Zienderogen."
+---
+<header class="pagina-kop">
+  <p class="bovenkop">Nieuws</p>
+  <h1>Nieuws en nieuwsbrieven</h1>
+  <p class="held-intro">Verhalen van de missies, oproepen voor vrijwilligers en onze nieuwsbrieven. <a href="/nieuwsbrief/">Schrijf u in</a> om de nieuwsbrief per e-mail te ontvangen.</p>
+</header>
+<section class="blok">
+  <div class="raster">
+    {% for item in collections.nieuws %}{% include "kaart.njk" %}{% endfor %}
+  </div>
+</section>

@@ -1,0 +1,99 @@
+# Invulscherm (Pages CMS) voor de website van Stichting Zienderogen.
+# De beheerder ziet alleen wat hier staat: reisverslagen, nieuws, vaste pagina's en foto's.
+media:
+  input: src/media
+  output: /media
+  extensions: [jpg, jpeg, png, webp, gif]
+
+content:
+  - name: projecten
+    label: Reisverslagen
+    type: collection
+    path: src/projecten
+    filename: "{fields.titel}.md"
+    view:
+      fields: [titel, land, datum]
+      primary: titel
+      sort: [datum, titel]
+      default:
+        sort: datum
+        order: desc
+    fields:
+      - { name: titel, label: Titel, type: string, required: true, description: "Bijvoorbeeld: Ghana 2027" }
+      - { name: land, label: Land, type: string, required: true }
+      - name: regio
+        label: Werelddeel
+        type: select
+        options: { values: [Afrika, Azië, Europa, Zuid-Amerika] }
+      - { name: datum, label: Datum van de reis, type: date, required: true }
+      - { name: samenvatting, label: Korte samenvatting, type: text, description: "Eén of twee zinnen. Komt in Google en bij delen op Facebook." }
+      - { name: hoofdfoto, label: Hoofdfoto, type: image, description: "Komt bovenaan het verslag en op de homepage." }
+      - { name: hoofdfoto_tekst, label: Omschrijving hoofdfoto, type: string, description: "Wat staat er op de foto? Belangrijk voor blinden en slechtzienden." }
+      - { name: body, label: Verhaal, type: rich-text }
+      - name: fotos
+        label: Fotoalbum
+        type: object
+        list: true
+        description: "Extra foto's onderaan het verslag."
+        fields:
+          - { name: foto, label: Foto, type: image }
+          - { name: onderschrift, label: Onderschrift, type: string }
+      - { name: oud_pdf, label: Oude pdf, type: string, hidden: true }
+
+  - name: nieuws
+    label: Nieuws
+    type: collection
+    path: src/nieuws
+    filename: "{fields.titel}.md"
+    view:
+      fields: [titel, datum]
+      primary: titel
+      default:
+        sort: datum
+        order: desc
+    fields:
+      - { name: titel, label: Titel, type: string, required: true }
+      - { name: datum, label: Datum, type: date, required: true }
+      - { name: samenvatting, label: Korte samenvatting, type: text }
+      - { name: hoofdfoto, label: Hoofdfoto, type: image }
+      - { name: hoofdfoto_tekst, label: Omschrijving hoofdfoto, type: string }
+      - { name: body, label: Bericht, type: rich-text }
+      - name: fotos
+        label: Fotoalbum
+        type: object
+        list: true
+        fields:
+          - { name: foto, label: Foto, type: image }
+          - { name: onderschrift, label: Onderschrift, type: string }
+      - { name: oud_pdf, label: Oude pdf, type: string, hidden: true }
+
+  - name: paginas
+    label: Pagina's
+    type: collection
+    path: src/paginas
+    subfolders: false
+    view:
+      fields: [titel]
+      primary: titel
+    fields:
+      - { name: titel, label: Titel, type: string, required: true }
+      - { name: samenvatting, label: Korte samenvatting, type: text }
+      - { name: bannerfoto, label: Bannerfoto, type: image }
+      - { name: body, label: Tekst, type: rich-text }
+      - name: team
+        label: Team (alleen op Over ons)
+        type: object
+        list: true
+        fields:
+          - { name: naam, label: Naam, type: string }
+          - { name: rol, label: Functie, type: string }
+          - { name: foto, label: Foto, type: image }
+      - name: sponsoren
+        label: Sponsoren (alleen op Over ons)
+        type: object
+        list: true
+        fields:
+          - { name: naam, label: Naam, type: string }
+          - { name: logo, label: Logo, type: image }
+          - { name: link, label: Website (optioneel), type: string }
+      - { name: formulier, label: Formulier, type: string, hidden: true }

@@ -1,0 +1,107 @@
+// Stichting Zienderogen – statische site (Eleventy).
+// Inhoud staat in src/ als Markdown-bestanden; de beheerder bewerkt ze via Pages CMS (.pages.yml).
+// Foto's in de tekst worden bij het bouwen automatisch verkleind en omgezet naar WebP (eleventy-img).
+import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
+import { geoNaturalEarth1, geoPath } from "d3-geo";
+import { feature } from "topojson-client";
+import { readFileSync } from "node:fs";
+
+const WERELD = JSON.parse(readFileSync(new URL("./node_modules/world-atlas/countries-110m.json", import.meta.url)));
+const PLAATSEN = JSON.parse(readFileSync(new URL("./src/_data/plaatsen.json", import.meta.url)));
+const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+
+// Wereldkaart met een stip per bestemming, gemaakt tijdens het bouwen (geen kaartdienst, geen trackers).
+function wereldkaart(projecten) {
+  const per = {};
+  for (const p of projecten) {
+    const l = p.data.land;
+    if (!PLAATSEN[l]) continue;
+    (per[l] ||= []).push({ t: p.data.titel, u: p.url, j: new Date(p.data.datum).getFullYear() });
+  }
+  const landen = feature(WERELD, WERELD.objects.countries).features.filter((f) => f.properties.name !== "Antarctica");
+  const W = 1000, H = 520;
+  const proj = geoNaturalEarth1().fitExtent([[0, -40], [W, H + 70]], { type: "FeatureCollection", features: landen });
+  const pad = geoPath(proj);
+  const bezocht = new Set(Object.keys(per).map((l) => PLAATSEN[l].land).filter(Boolean));
+  const vormen = landen.map((f) => `<path d="${pad(f)}"${bezocht.has(f.properties.name) ? ' class="bezocht"' : ""}/>`).join("");
+  const stippen = Object.entries(per)
+    .sort((a, b) => b[1].length - a[1].length)
+    .map(([l, lijst]) => {
+      const [x, y] = proj(PLAATSEN[l].xy);
+      const r = (4.5 + Math.sqrt(lijst.length) * 2.6).toFixed(1);
+      lijst.sort((a, b) => b.j - a.j);
+      return `<a class="stip" href="/projecten/?land=${encodeURIComponent(l)}" data-land="${esc(l)}" data-missies='${esc(JSON.stringify(lijst))}' aria-label="${esc(l)}: ${lijst.length} ${lijst.length === 1 ? "missie" : "missies"}"><circle class="halo" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(+r + 5).toFixed(1)}"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r}"/><title>${esc(l)} (${lijst.length})</title></a>`;
+    })
+    .join("");
+  return `<svg class="kaart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Wereldkaart met de bestemmingen van onze missies"><g class="landen">${vormen}</g><g class="stippen">${stippen}</g></svg>`;
+}
+
+const UIT = process.env.ZO_UIT || "_site";
+
+const MAANDEN = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"];
+
+export default function (cfg) {
+  cfg.addPassthroughCopy({ "src/assets": "assets" });
+  cfg.addPassthroughCopy({ "src/favicon.png": "favicon.png" });
+  cfg.addPassthroughCopy({ "src/.htaccess": ".htaccess" });
+
+  cfg.addPassthroughCopy({ "src/media": "media" });
+  // Voor de live site maakt de bouwstap van elke foto kleinere WebP-versies. In het concept staat dit uit (ZO_FOTOS=uit),
+  // zodat de conceptmap klein blijft; de foto's zijn daar al verkleind tot maximaal 1400 pixels.
+  if (process.env.ZO_FOTOS !== "uit") cfg.addPlugin(eleventyImageTransformPlugin, {
+    formats: ["webp", "jpeg"],
+    widths: [480, 960, 1600],
+    htmlOptions: { imgAttributes: { loading: "lazy", decoding: "async", sizes: "(max-width: 900px) 100vw, 900px" } },
+    failOnError: false,
+  });
+
+  const op = (a, b) => (b.data.datum ?? b.date) - (a.data.datum ?? a.date);
+  cfg.addCollection("projecten", (c) => c.getFilteredByGlob("src/projecten/*.md").sort(op));
+  cfg.addCollection("nieuws", (c) => c.getFilteredByGlob("src/nieuws/*.md").sort(op));
+
+  cfg.addFilter("datumNL", (d) => {
+    const x = new Date(d);
+    return isNaN(x) ? "" : `${x.getDate()} ${MAANDEN[x.getMonth()]} ${x.getFullYear()}`;
+  });
+  cfg.addFilter("maandJaar", (d) => {
+    const x = new Date(d);
+    return isNaN(x) ? "" : `${MAANDEN[x.getMonth()]} ${x.getFullYear()}`;
+  });
+  cfg.addFilter("eerste", (arr, n) => (arr || []).slice(0, n));
+  cfg.addFilter("jaar", (d) => new Date(d).getFullYear());
+  cfg.addFilter("wereldkaart", wereldkaart);
+  cfg.addFilter("landen", (arr) => [...new Set((arr || []).map((p) => p.data.land).filter(Boolean))].sort((a, b) => a.localeCompare(b, "nl")));
+  cfg.addFilter("zelfdeLand", (arr, land, url) => (arr || []).filter((p) => p.data.land === land && p.url !== url));
+  cfg.addFilter("aantalFotos", (d) => (d.fotos || []).length + (d.hoofdfoto ? 1 : 0));
+
+  // Foto's uit de tekst (Markdown) netjes tonen: een foto met titel krijgt een onderschrift,
+  // meerdere foto's direct onder elkaar worden een fotorij. Zo blijft de tekst in het invulscherm gewone Markdown.
+  cfg.addTransform("fotos", function (html) {
+    if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) return html;
+    const figuur = (img) => {
+      const t = img.match(/\stitle="([^"]*)"/);
+      const kaal = img.replace(/\stitle="[^"]*"/, "");
+      return `<figure>${kaal}${t && t[1] ? `<figcaption>${t[1]}</figcaption>` : ""}</figure>`;
+    };
+    return html.replace(/<p>((?:\s*<img [^>]+>\s*)+)<\/p>/g, (_, binnen) => {
+      const imgs = binnen.match(/<img [^>]+>/g);
+      return imgs.length > 1 ? `<div class="fotorij">${imgs.map(figuur).join("")}</div>` : figuur(imgs[0]);
+    });
+  });
+
+  // Cijferregels in een verslag ("1298 oogmetingen") als opvallende cijferblokken tonen.
+  cfg.addTransform("cijfers", function (html) {
+    if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) return html;
+    return html.replace(/(?:<p><strong>\d[\d.,]*\s[^<]{2,60}<\/strong><\/p>\s*){2,}/g, (blok) => {
+      const items = [...blok.matchAll(/<p><strong>(\d[\d.,]*)\s+([^<]+)<\/strong><\/p>/g)]
+        .map((m) => `<div class="cijfer"><b>${m[1]}</b><span>${m[2]}</span></div>`).join("");
+      return `<div class="cijfers">${items}</div>`;
+    });
+  });
+
+  return {
+    dir: { input: "src", output: UIT, includes: "_includes", data: "_data" },
+    markdownTemplateEngine: false,
+    htmlTemplateEngine: "njk",
+  };
+}

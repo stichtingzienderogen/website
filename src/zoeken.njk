@@ -1,0 +1,17 @@
+---
+layout: basis.njk
+titel: Zoeken
+permalink: /zoeken/
+samenvatting: "Zoek in alle reisverslagen, nieuwsberichten en pagina's van Stichting Zienderogen."
+---
+<section class="blok tekst">
+  <h1 class="kop-lijn">Zoeken</h1>
+  <p>Zoek in alle reisverslagen, nieuwsberichten en pagina's, bijvoorbeeld op een land, een ziekenhuis of de naam van een vrijwilliger.</p>
+  <link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+  <div id="zoek"></div>
+  <script src="/pagefind/pagefind-ui.js"></script>
+  <script>
+  new PagefindUI({element:"#zoek",showSubResults:true,showImages:false,translations:{placeholder:"Zoek op land, plaats of onderwerp",zero_results:"Niets gevonden voor [SEARCH_TERM]",many_results:"[COUNT] resultaten voor [SEARCH_TERM]",one_result:"1 resultaat voor [SEARCH_TERM]",load_more:"Meer resultaten",search_label:"Zoeken op deze site",clear_search:"Wissen",filters:"Filters"}});
+  var q=new URLSearchParams(location.search).get('q');if(q){setTimeout(function(){var i=document.querySelector('#zoek input');i.value=q;i.dispatchEvent(new Event('input'));},50);}
+  </script>
+</section>

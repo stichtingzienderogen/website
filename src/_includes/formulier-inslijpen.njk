@@ -1,0 +1,10 @@
+<form class="formulier" action="/formulier.php" method="post">
+<input type="hidden" name="formulier" value="inslijpen">
+<label>Naam contactpersoon<input type="text" name="naam" required autocomplete="name"></label>
+<label>E-mail<input type="email" name="email" required autocomplete="email"></label>
+<label>Telefoonnummer<input type="tel" name="telefoon" autocomplete="tel"></label>
+<label>Naam winkel<input type="text" name="winkel" required autocomplete="organization"></label>
+<label>Vragen of opmerkingen<textarea name="bericht" rows="5"></textarea></label>
+<div aria-hidden="true" style="position:absolute;left:-5000px"><input type="text" name="website" tabindex="-1" value=""></div>
+<button class="knop knop-oranje" type="submit">Versturen</button>
+</form>

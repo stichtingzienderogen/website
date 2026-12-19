@@ -1,0 +1,10 @@
+<a class="kaart" href="{{ item.url }}"{% if item.data.regio %} data-regio="{{ item.data.regio }}"{% endif %}{% if item.data.land %} data-land="{{ item.data.land }}"{% endif %}>
+  <span class="kaart-foto">{% if item.data.hoofdfoto %}<img src="{{ item.data.hoofdfoto }}" alt="" sizes="(max-width: 600px) 100vw, 360px">{% else %}<span class="kaart-leeg" aria-hidden="true">{{ item.data.land or "Nieuws" }}</span>{% endif %}
+    {% if item.data.datum %}<span class="kaart-jaar">{% if item.data.tags == 'nieuws' %}{{ item.data.datum | maandJaar }}{% else %}{{ item.data.datum | jaar }}{% endif %}</span>{% endif %}</span>
+  <span class="kaart-tekst">
+    {% if item.data.regio %}<small>{{ item.data.regio }}</small>{% endif %}
+    <strong>{{ item.data.titel }}</strong>
+    {% if toonIntro and item.data.samenvatting %}<span class="kaart-intro">{{ item.data.samenvatting }}</span>{% endif %}
+    <span class="kaart-lees" aria-hidden="true">{% if item.data.tags == 'nieuws' %}Lees bericht{% else %}Lees verslag{% endif %} →</span>
+  </span>
+</a>

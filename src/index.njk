@@ -1,0 +1,67 @@
+---
+layout: basis.njk
+titel: Stichting Zienderogen
+permalink: /
+samenvatting: "Stichting Zienderogen strijdt sinds 1966 tegen onnodige blindheid. Vrijwillige oogartsen, optometristen, orthoptisten en opticiens brengen oogzorg en brillen op maat naar de armste delen van de wereld."
+---
+<section class="held">
+  <img class="held-foto" src="/media/algemeen/banner-home.jpg" alt="" loading="eager" sizes="100vw">
+  <div class="held-tekst">
+    <p class="held-label">Stichting Zienderogen · sinds 1966</p>
+    <h1>{{ site.slogan }}</h1>
+    <p class="held-intro">Vrijwillige oogartsen, optometristen, orthoptisten en opticiens brengen oogzorg en brillen op maat naar mensen die zich dat niet kunnen veroorloven.</p>
+    <p class="knoppen"><a class="knop knop-oranje knop-groot" href="{{ site.doneerlink }}">Doneer</a> <a class="knop knop-licht knop-groot" href="/projecten/">Bekijk onze missies</a></p>
+  </div>
+</section>
+
+<section class="cijferband" aria-label="Stichting Zienderogen in cijfers">
+  <div><b>1966</b><span>opgericht door Jacques Tuinder</span></div>
+  <div><b>{{ collections.projecten.length }}</b><span>missies met een reisverslag</span></div>
+  <div><b>{{ (collections.projecten | landen).length }}</b><span>bestemmingen in vier werelddelen</span></div>
+  <div><b>100%</b><span>vrijwilligers, geen strijkstok</span></div>
+</section>
+
+<section class="blok blok-split">
+  <div>
+    <p class="bovenkop">Over ons</p>
+    <h2>Onnodige blindheid voorkomen</h2>
+    <p>Wereldwijd leven miljoenen mensen met een visuele beperking, vaak omdat ze geen toegang hebben tot oogzorg of een passende bril. Het schrijnende is dat veel van deze beperkingen eenvoudig te verhelpen zijn.</p>
+    <p>Daarom reizen onze vrijwilligers naar Oost-Europa, Afrika, Azië en Zuid-Amerika. Ze doen oogmetingen, verstrekken brillen op maat en helpen bij staaroperaties. Ook steunen we lokale ziekenhuizen, oogklinieken en optiekzaken.</p>
+    <p><a class="knop knop-rand" href="/over-ons/">Lees ons verhaal</a></p>
+  </div>
+  <figure class="split-foto"><img src="/media/algemeen/banner-over-ons.jpg" alt="Mensen wachten in een rij op een oogmeting" sizes="(max-width: 900px) 100vw, 540px"></figure>
+</section>
+
+<section class="blok blok-kaart">
+  <p class="bovenkop">Waar we waren</p>
+  <h2>{{ collections.projecten.length }} missies op de kaart</h2>
+  {% include "wereld.njk" %}
+</section>
+
+<section class="blok">
+  <div class="kop-rij"><div><p class="bovenkop">Recente projecten</p><h2>De nieuwste reisverslagen</h2></div><a class="pijl-link" href="/projecten/">Alle projecten →</a></div>
+  {%- set toonIntro = true -%}
+  <div class="raster raster-uitgelicht">
+    {% for item in collections.projecten | eerste(5) %}{% include "kaart.njk" %}{% endfor %}
+  </div>
+</section>
+
+<section class="helpen">
+  <div class="blok-binnen">
+    <p class="bovenkop">Doe mee</p>
+    <h2>Zo kunt u helpen</h2>
+    <div class="helpen-raster">
+      <a href="{{ site.doneerlink }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C1 8.6 3 5 6.5 5c2 0 3.5 1.2 4.3 2.4h2.4C14 6.2 15.5 5 17.5 5 21 5 23 8.6 21.6 11.8 19.5 16.4 12 21 12 21z"/></svg><strong>Doneer</strong><span>Online via Geef.nl. Elke euro gaat naar het goede doel.</span></a>
+      <a href="/nieuwsbrief/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M3 6l9 7 9-7" fill="none" stroke-width="2"/></svg><strong>Ga mee op missie</strong><span>Oogarts, optometrist, orthoptist of opticien? Meld u aan voor de nieuwsbrief met oproepen.</span></a>
+      <a href="/aanmeldformulier-inslijpen/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6.5" cy="14" r="4" fill="none" stroke-width="2"/><circle cx="17.5" cy="14" r="4" fill="none" stroke-width="2"/><path d="M10.5 14h3M2.5 13l1-5M21.5 13l-1-5" fill="none" stroke-width="2"/></svg><strong>Slijp glazen in</strong><span>Optiekbedrijven slijpen na een missie kosteloos de glazen in de monturen.</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="blok">
+  <div class="kop-rij"><div><p class="bovenkop">Nieuws</p><h2>Laatste nieuws</h2></div><a class="pijl-link" href="/nieuws/">Meer nieuws →</a></div>
+  {%- set toonIntro = false -%}
+  <div class="raster">
+    {% for item in collections.nieuws | eerste(4) %}{% include "kaart.njk" %}{% endfor %}
+  </div>
+</section>

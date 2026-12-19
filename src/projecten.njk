@@ -1,0 +1,40 @@
+---
+layout: basis.njk
+titel: Projecten
+permalink: /projecten/
+samenvatting: "Alle missies van Stichting Zienderogen sinds 1999: reisverslagen uit Afrika, Azië, Europa en Zuid-Amerika, op de kaart en per land."
+---
+<header class="pagina-kop">
+  <p class="bovenkop">Projecten</p>
+  <h1>{{ collections.projecten.length }} missies, {{ (collections.projecten | landen).length }} bestemmingen</h1>
+  <p class="held-intro">Lees de reisverslagen van onze vrijwilligers. Klik op de kaart, kies een werelddeel of land, of <a href="/zoeken/">zoek op onderwerp</a>.</p>
+</header>
+<section class="blok blok-kaart">
+  {% include "wereld.njk" %}
+</section>
+<section class="blok" id="overzicht">
+  <div class="filterbalk">
+    <div class="filter" role="group" aria-label="Filter op werelddeel">
+      <button aria-pressed="true" data-regio="">Alle</button>
+      {% for r in site.regio %}<button aria-pressed="false" data-regio="{{ r }}">{{ r }}</button>{% endfor %}
+    </div>
+    <label class="landkeuze">Land
+      <select id="land"><option value="">Alle landen</option>{% for l in collections.projecten | landen %}<option>{{ l }}</option>{% endfor %}</select>
+    </label>
+  </div>
+  <p class="teller" aria-live="polite"></p>
+  <div class="raster" id="projecten">
+    {% for item in collections.projecten %}{% include "kaart.njk" %}{% endfor %}
+  </div>
+</section>
+<script>
+(function(){
+  var kaarten=[].slice.call(document.querySelectorAll('#projecten .kaart')),sel=document.getElementById('land'),regio='',teller=document.querySelector('.teller');
+  function pas(){var land=sel.value,n=0;kaarten.forEach(function(k){var t=(!regio||k.dataset.regio===regio)&&(!land||k.dataset.land===land);k.hidden=!t;if(t)n++;});
+    teller.textContent=n+(n===1?' verslag':' verslagen')+(land?' uit '+land:regio?' uit '+regio:'');}
+  document.querySelectorAll('.filter button').forEach(function(b){b.addEventListener('click',function(){regio=b.dataset.regio;sel.value='';
+    document.querySelectorAll('.filter button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});pas();});});
+  sel.addEventListener('change',function(){regio='';document.querySelectorAll('.filter button').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.regio==='')});pas();});
+  var q=new URLSearchParams(location.search).get('land');if(q){sel.value=q;pas();document.getElementById('overzicht').scrollIntoView();}else pas();
+})();
+</script>

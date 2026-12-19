@@ -1,0 +1,36 @@
+# Bouwt de website na elke wijziging (ook vanuit het invulscherm Pages CMS) en zet de kant-en-klare site op de tak "gebouwd".
+# Het concept (en later de eigen hosting) haalt die tak op. Er zijn geen wachtwoorden of sleutels nodig.
+name: Site bouwen
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: bouwen
+  cancel-in-progress: true
+jobs:
+  bouwen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Site bouwen en zoekindex maken
+        run: npx eleventy && npx pagefind --site _site
+        env:
+          ZO_UIT: _site
+          ZO_FOTOS: uit   # foto's zijn al verkleind; zo is een wijziging binnen een paar minuten klaar
+      - name: Kant-en-klare site op de tak "gebouwd" zetten
+        run: |
+          cd _site
+          git init -q -b gebouwd
+          git config user.name "Site bouwen"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Gebouwd uit ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gebouwd

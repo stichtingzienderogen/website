@@ -1,0 +1,19 @@
+{
+  "naam": "Stichting Zienderogen",
+  "slogan": "Ruim vijftig jaar oog voor ‘verre’ ogen.",
+  "url": "https://www.stichtingzienderogen.nl",
+  "email": "info@stichtingzienderogen.nl",
+  "kvk": "41227456",
+  "rsin": "806274761",
+  "doneerlink": "https://www.geef.nl/nl/doneer?charity=5455&backLink=https%3A%2F%2Fstichtingzienderogen.nl",
+  "facebook": "https://www.facebook.com/StichtingZienderogen/",
+  "instagram": "https://www.instagram.com/stichtingzienderogen/",
+  "menu": [
+    { "tekst": "Home", "url": "/" },
+    { "tekst": "Over ons", "url": "/over-ons/" },
+    { "tekst": "Nieuws", "url": "/nieuws/" },
+    { "tekst": "Projecten", "url": "/projecten/" },
+    { "tekst": "Contact", "url": "/contact/" }
+  ],
+  "regio": ["Afrika", "Azië", "Europa", "Zuid-Amerika"]
+}
