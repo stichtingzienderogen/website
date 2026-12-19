@@ -1,0 +1,10 @@
+{%- set vid = (videourl | youtubeId) -%}
+{%- if vid %}
+<div class="video" data-video="{{ vid }}">
+  <button type="button" class="video-start" aria-label="Video afspelen{% if videotitel %}: {{ videotitel }}{% endif %}">
+    {% if videotitel %}<span class="video-titel">{{ videotitel }}</span>{% endif %}
+    <span class="video-knop" aria-hidden="true">▶</span>
+  </button>
+  <p class="video-uitleg">De video komt van YouTube. Pas als u op afspelen klikt, maakt uw browser verbinding met YouTube.</p>
+</div>
+{%- endif %}

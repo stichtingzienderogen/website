@@ -1,0 +1,25 @@
+---
+layout: basis.njk
+titel: "Video's"
+permalink: /videos/
+samenvatting: "Video's over het werk van Stichting Zienderogen."
+---
+<header class="pagina-kop">
+  <p class="bovenkop">Video's</p>
+  <h1>Bekijk ons werk</h1>
+  <p class="held-intro">Video's over de missies en het werk van Stichting Zienderogen.</p>
+</header>
+<section class="blok">
+  {%- set metvideo = [] -%}
+  {%- for item in collections.projecten.concat(collections.nieuws) -%}{%- if item.data.video -%}{%- set metvideo = (metvideo.push(item), metvideo) -%}{%- endif -%}{%- endfor -%}
+  <div class="video-raster">
+  {% for item in metvideo %}
+    <article class="video-kaart">
+      {% set videourl = item.data.video %}{% set videotitel = item.data.titel %}{% include "video.njk" %}
+      <h2><a href="{{ item.url }}">{{ item.data.titel }}</a></h2>
+      {% if item.data.samenvatting %}<p>{{ item.data.samenvatting }}</p>{% endif %}
+    </article>
+  {% endfor %}
+  </div>
+  {% if not metvideo.length %}<p>Er staan nog geen video's op de site.</p>{% endif %}
+</section>

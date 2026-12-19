@@ -46,6 +46,7 @@ layout: basis.njk
 
     <div class="tekst-inhoud">
       {% if hoofdfoto and not groot %}<figure class="hoofdfoto"><img src="{{ hoofdfoto }}" alt="{{ hoofdfoto_tekst or '' }}" loading="eager">{% if hoofdfoto_tekst %}<figcaption>{{ hoofdfoto_tekst }}</figcaption>{% endif %}</figure>{% endif %}
+      {% if video %}{% set videourl = video %}{% set videotitel = titel %}{% include "video.njk" %}{% endif %}
       {{ content | safe }}
 
       {% if fotos and fotos.length %}

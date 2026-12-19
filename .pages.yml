@@ -49,6 +49,7 @@ content:
       - { name: hoofdfoto, label: Hoofdfoto, type: image, description: "Komt bovenaan het verslag en op de homepage. Liggend (breed). Vanaf 1600 pixels breed wordt hij een grote foto over de hele breedte; kleiner kan ook, dan staat hij op ware grootte. Een foto rechtstreeks van de telefoon is goed." }
       - { name: hoofdfoto_tekst, label: Omschrijving hoofdfoto, type: string, description: "Wat staat er op de foto? Belangrijk voor blinden en slechtzienden." }
       - { name: body, label: Verhaal, type: rich-text }
+      - { name: video, label: Video (YouTube), type: string, description: "Optioneel: plak hier het adres van een YouTube-video. Die komt dan bovenaan en op de pagina Video's." }
       - name: fotos
         label: Fotoalbum
         type: object
@@ -77,6 +78,7 @@ content:
       - { name: hoofdfoto, label: Hoofdfoto, type: image, description: "Liggend (breed), minimaal 2000 pixels breed." }
       - { name: hoofdfoto_tekst, label: Omschrijving hoofdfoto, type: string }
       - { name: body, label: Bericht, type: rich-text }
+      - { name: video, label: Video (YouTube), type: string, description: "Optioneel: plak hier het adres van een YouTube-video. Die komt dan bovenaan en op de pagina Video's." }
       - name: fotos
         label: Fotoalbum
         type: object

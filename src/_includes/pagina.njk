@@ -11,6 +11,7 @@ layout: basis.njk
 </header>
 <article class="tekst" data-pagefind-body>
 {% if bannerfoto and not groot %}<figure class="paginafoto"><img src="{{ bannerfoto }}" alt="" loading="eager"></figure>{% endif %}
+{% if video %}{% set videourl = video %}{% set videotitel = titel %}{% include "video.njk" %}{% endif %}
 {{ content | safe }}
 {% if formulier == "nieuwsbrief" %}{% include "formulier-nieuwsbrief.njk" %}{% elif formulier == "inslijpen" %}{% include "formulier-inslijpen.njk" %}{% endif %}
 {% if team and team.length %}

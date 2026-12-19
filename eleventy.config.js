@@ -64,6 +64,11 @@ export default function (cfg) {
   cfg.addFilter("eerste", (arr, n) => (arr || []).slice(0, n));
   cfg.addFilter("jaar", (d) => new Date(d).getFullYear());
   cfg.addFilter("wereldkaart", wereldkaart);
+  // YouTube-adres (of alleen de code) naar de videocode
+  cfg.addFilter("youtubeId", (u) => {
+    const m = String(u || "").match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([A-Za-z0-9_-]{11})/) || String(u || "").match(/^([A-Za-z0-9_-]{11})$/);
+    return m ? m[1] : "";
+  });
   // Breedte van een foto in pixels (0 als onbekend): een kleine foto wordt nooit opgeblazen tot een grote openingsfoto.
   cfg.addFilter("fotoBreedte", (pad) => {
     try { return imageSize(readFileSync(new URL("./src" + pad, import.meta.url))).width || 0; } catch { return 0; }
