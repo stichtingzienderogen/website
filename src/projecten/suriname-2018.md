@@ -18,21 +18,15 @@ oud_pdf: 2024/07/2018-Suriname.pdf
 
 **gezondheidsbril.**
 
-Tijdens deze missie zouden we district Sipaliwini bezoeken, dit is in het binnenland en het grootste district van Suriname. In samenwerking met Rob
-
-Jansen, een Nederlander die al meer dan 20 jaar in Suriname woont, was alles geregeld en wisten de mensen van onze komst. Rob Jansen was heel gastvrij en nam ons de eerste avond mee naar zijn huis in Paramaribo voor een kopje Saoto soep. Hierna werden we naar onze overnachtingsplek gebracht. Dit was in een huis van de Mr. Huber stichting, waar Rob Jansen zich ook veel voor inzet. Na een nachtje slapen waren we klaar om het binnenland in te trekken. Er was een bus geregeld waar we mee naar Atjoni zouden rijden. Deze rit duurde ongeveer
+Tijdens deze missie zouden we district Sipaliwini bezoeken, dit is in het binnenland en het grootste district van Suriname. In samenwerking met Rob Jansen, een Nederlander die al meer dan 20 jaar in Suriname woont, was alles geregeld en wisten de mensen van onze komst. Rob Jansen was heel gastvrij en nam ons de eerste avond mee naar zijn huis in Paramaribo voor een kopje Saoto soep. Hierna werden we naar onze overnachtingsplek gebracht. Dit was in een huis van de Mr. Huber stichting, waar Rob Jansen zich ook veel voor inzet. Na een nachtje slapen waren we klaar om het binnenland in te trekken. Er was een bus geregeld waar we mee naar Atjoni zouden rijden. Deze rit duurde ongeveer
 
 **4 uur en tijdens deze rit konden we al genieten van de natuur die Suriname**
 
-biedt. Eenmaal aangekomen bij Atjoni zouden we verder reizen per boot. Dus nadat we alle spullen over hadden gezet in de boot konden we we verder. Op naar Nieuw-Aurora. Tijdens de tocht zagen we mensen zich wassen in de rivier, de afwas doen en zelfs eten schoonmaken. De rivier was hun levensbron waar ze alles in deden. Deze bootreis zou ongeveer 1 uur duren. Dit was op zich niet zo’n probleem aangezien de natuur prachtig was vanaf het water. Echter begon het al snel te regenen, en dan niet een klein beetje. We kwamen drijfnat aan bij het resort van meneer Mandje, dit lag iets verder dan Nieuw-Aurora. Meneer
-
-Mandje had het resort helemaal zelf gebouwd en heette ons die middag welkom.
+biedt. Eenmaal aangekomen bij Atjoni zouden we verder reizen per boot. Dus nadat we alle spullen over hadden gezet in de boot konden we we verder. Op naar Nieuw-Aurora. Tijdens de tocht zagen we mensen zich wassen in de rivier, de afwas doen en zelfs eten schoonmaken. De rivier was hun levensbron waar ze alles in deden. Deze bootreis zou ongeveer 1 uur duren. Dit was op zich niet zo’n probleem aangezien de natuur prachtig was vanaf het water. Echter begon het al snel te regenen, en dan niet een klein beetje. We kwamen drijfnat aan bij het resort van meneer Mandje, dit lag iets verder dan Nieuw-Aurora. Meneer Mandje had het resort helemaal zelf gebouwd en heette ons die middag welkom.
 
 Dit was onze slaapplek voor de komende week.
 
-De volgende dag gingen we op weg naar Nieuw-Aurora, dit was 10 minuten varen. En daar aangekomen zaten er al flink wat mensen te wachten op ons. Dus zette we gauw alles op en gingen we aan de slag. Marisya deed een viruscheck en controleerde de oogdruk, daarna gingen de mensen naar Rob en mij en deden wij een oogmeting. Als ze een (leesbril nodig hadden gingen ze naar George. Zo gingen we er lekker doorheen. Wat opviel was dat de mensen vaak slecht
-
-Nederlands konden, voornamelijk de ouderen. Er werd hier Saramakaans gesproken, dit is een creooltaal wat afkomstig is van de weggelopen slaven toentertijd. Gelukkig waren er een aantal mensen aanwezig die konden vertalen en die ons de rest van de dag hielpen. We hadden vandaag 90 mensen gezien waarvan we helaas niet iedereen van konden helpen. Sommige ogen waren al zo slechtziend door glaucoom of mat geslagen corneae dat we ze niet beter konden laten zien met een bril. Dit was soms wel lastig uit te leggen en begrepen ze ook niet altijd.
+De volgende dag gingen we op weg naar Nieuw-Aurora, dit was 10 minuten varen. En daar aangekomen zaten er al flink wat mensen te wachten op ons. Dus zette we gauw alles op en gingen we aan de slag. Marisya deed een viruscheck en controleerde de oogdruk, daarna gingen de mensen naar Rob en mij en deden wij een oogmeting. Als ze een (leesbril nodig hadden gingen ze naar George. Zo gingen we er lekker doorheen. Wat opviel was dat de mensen vaak slecht Nederlands konden, voornamelijk de ouderen. Er werd hier Saramakaans gesproken, dit is een creooltaal wat afkomstig is van de weggelopen slaven toentertijd. Gelukkig waren er een aantal mensen aanwezig die konden vertalen en die ons de rest van de dag hielpen. We hadden vandaag 90 mensen gezien waarvan we helaas niet iedereen van konden helpen. Sommige ogen waren al zo slechtziend door glaucoom of mat geslagen corneae dat we ze niet beter konden laten zien met een bril. Dit was soms wel lastig uit te leggen en begrepen ze ook niet altijd.
 
 We waren rond 4 uur klaar en konden nog wat relaxen bij het resort en waar ’s avonds ook ons eten werd klaargemaakt door Marit (vrouw van Rob Jansen).
 
@@ -42,13 +36,7 @@ De volgende ochtend gingen we weer terug naar Nieuw-Aurora voor de 2e ronde. We 
 
 Mandje nog een tour op het terrein van het resort en een stukje van de achterliggende jungle. Hij vertelde ons over verschillende soorten planten, bomen en dieren die we zagen. Dit was erg leuk om te doen! Na de tour schoven we weer aan om te eten en keken we weer uit naar de volgende dag.
 
-Goejaba stond vandaag op het programma, dit was een dorpje stroomopwaarts en was 15 minuten varen. Het was een vrij groot dorp in vergelijking met
-
-Nieuw-Aurora en lag uitgestrekt aan de waterkant. We konden in het dorp zaaltje onze spullen uitstallen. Er zaten nog niet veel mensen op ons te wachten, die moesten blijkbaar nog wakker worden. Maar zodra de eerste mensen kwamen opdagen druppelde er steeds meer mensen binnen. We hadden hier goede/fijne tolken tot onze beschikking. Dit waren voornamelijk jongeren die in
-
-Paramaribo naar school gingen en tijdelijk hun familie opzochten. Zonder deze tolken zouden de metingen een stuk moeilijker zijn verlopen. Mensen begrepen vaak ook niet wat een oogmeting inhield en kostte het ons vaak al veel tijd om de
-
-Landolt-C uit te leggen. Uiteindelijk hadden we vandaag nog aardig wat mensen gezien en kunnen helpen.
+Goejaba stond vandaag op het programma, dit was een dorpje stroomopwaarts en was 15 minuten varen. Het was een vrij groot dorp in vergelijking met Nieuw-Aurora en lag uitgestrekt aan de waterkant. We konden in het dorp zaaltje onze spullen uitstallen. Er zaten nog niet veel mensen op ons te wachten, die moesten blijkbaar nog wakker worden. Maar zodra de eerste mensen kwamen opdagen druppelde er steeds meer mensen binnen. We hadden hier goede/fijne tolken tot onze beschikking. Dit waren voornamelijk jongeren die in Paramaribo naar school gingen en tijdelijk hun familie opzochten. Zonder deze tolken zouden de metingen een stuk moeilijker zijn verlopen. Mensen begrepen vaak ook niet wat een oogmeting inhield en kostte het ons vaak al veel tijd om de Landolt-C uit te leggen. Uiteindelijk hadden we vandaag nog aardig wat mensen gezien en kunnen helpen.
 
 De volgende dag
 
@@ -58,9 +46,7 @@ gingen we weer op weg naar
 
 Goejaba, er zouden deze dag ook schoolkinderen komen die we zouden screenen. Er waren door de schooljuf al wat kinderen geselecteerd die zeker gezien moesten worden. Er was onder andere een meisje met een forse exotropie die we door hebben moeten verwijzen naar Paramaribo. Bij de oudere zagen we veelal diepe cataract, pterygium en cornea aandoeningen.
 
-We hadden bedacht de volgende dag een vrije dag in te lassen. We hadden op aanraden van meneer Mandje een jungle tour in Gunzi geregeld. We werden vroeg opgehaald omdat het in de middag anders te warm zou zijn. Eerst kregen we een tour door het dorp heen, waarbij de gids vertelde dat het een typisch traditioneel dorp was met verschillende rituelen. In de jungle achter het dorp zagen we in de verte nog aapjes rennen door de bomen, heel gaaf! De middag hebben we nog wat kunnen relaxen en met het avondeten sloot een filmcrew bij ons aan. Deze zou ons de komende twee dagen filmen en interviewen over het werk wat we deden. Dit alles zou uitgezonden worden op 1 voor 12, een
-
-Surinaamse televisiezender.
+We hadden bedacht de volgende dag een vrije dag in te lassen. We hadden op aanraden van meneer Mandje een jungle tour in Gunzi geregeld. We werden vroeg opgehaald omdat het in de middag anders te warm zou zijn. Eerst kregen we een tour door het dorp heen, waarbij de gids vertelde dat het een typisch traditioneel dorp was met verschillende rituelen. In de jungle achter het dorp zagen we in de verte nog aapjes rennen door de bomen, heel gaaf! De middag hebben we nog wat kunnen relaxen en met het avondeten sloot een filmcrew bij ons aan. Deze zou ons de komende twee dagen filmen en interviewen over het werk wat we deden. Dit alles zou uitgezonden worden op 1 voor 12, een Surinaamse televisiezender.
 
 De volgende ochtend gingen we nog verder stroomopwaarts naar Grantatai, wat grote slang betekent. Hier werden we welkom geheten op de openbare school door Theo. We zouden hier schoolkinderen meten maar in de ochtend zagen we voornamelijk ouderen. De vertaling werd gedaan door de schooljuffen.
 
@@ -76,9 +62,7 @@ Na deze drukke ochtend in Atjoni gingen we op weg naar Brownsweg om wat te lunch
 
 Hierna werden we weer afgezet bij de Mr. Huber stichting en haalde Rob Jansen voor ons roti kip en konden we de avond wat bijkomen.
 
-De komende 2 dagen zouden we oog metingen uitvoeren in de stad. Er was voor ons plek bij het commissariaat van Sipaliwini te Paramaribo.Echter was het 1 mei, de dag van de arbeid, wat hier groots gevierd en dus was het gebouw zelf gesloten. We zouden buiten moeten meten en er zaten al flink wat mensen op ons te wachten. De tamtam werkte goed hier. We zouden hier een groep
-
-Indianen meten die Rob Jansen had geregeld, maar toen hij de groep mensen had zien wachten had hij de Indianen afgezegd. En zouden zij de volgende dag komen. We hebben deze dag heel wat mensen gezien waarvan er een aantal ook echt een bril nodig hadden en die we daarmee blij hebben kunnen maken.
+De komende 2 dagen zouden we oog metingen uitvoeren in de stad. Er was voor ons plek bij het commissariaat van Sipaliwini te Paramaribo.Echter was het 1 mei, de dag van de arbeid, wat hier groots gevierd en dus was het gebouw zelf gesloten. We zouden buiten moeten meten en er zaten al flink wat mensen op ons te wachten. De tamtam werkte goed hier. We zouden hier een groep Indianen meten die Rob Jansen had geregeld, maar toen hij de groep mensen had zien wachten had hij de Indianen afgezegd. En zouden zij de volgende dag komen. We hebben deze dag heel wat mensen gezien waarvan er een aantal ook echt een bril nodig hadden en die we daarmee blij hebben kunnen maken.
 
 Aan het einde van deze intense dag werden we door Rob Jansen en Marit meegenomen om te gaan uiteten. Dit was erg gezellig en zagen we wat van het centrum.
 

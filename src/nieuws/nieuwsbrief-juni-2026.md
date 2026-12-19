@@ -10,13 +10,9 @@ Een eerste halfjaar om trots op te zijn!
 
 De eerste helft van 2026 stond voor Stichting Zienderogen in het teken van groei, samenwerking en vooral veel impact. Dankzij de inzet van onze vrijwilligers, partners en donateurs konden we opnieuw vele honderden mensen helpen aan beter zicht. Van Ghana via Zuid-Afrika naar Suriname, van Roemenië tot Tanzania: overal zagen we hoe een eenvoudige bril een wereld van verschil kan maken.
 
-
-
 Zuid-Afrika
 
-Begin maart vond alweer de vijfde editie van ons project in Bethlehem plaats. Samen met onze vertrouwde partners, Bert Koopman, Stichting Masechaba en Round Table
-
-Bethlehem, hebben we opnieuw honderden leerlingen en volwassenen kunnen helpen op de Maluti Hooglandskool. Resultaten:
+Begin maart vond alweer de vijfde editie van ons project in Bethlehem plaats. Samen met onze vertrouwde partners, Bert Koopman, Stichting Masechaba en Round Table Bethlehem, hebben we opnieuw honderden leerlingen en volwassenen kunnen helpen op de Maluti Hooglandskool. Resultaten:
 
 • 1359 oogmetingen
 
@@ -68,9 +64,7 @@ Terwijl deze nieuwsbrief verschijnt, is ons team actief in Morogoro, Tanzania. N
 
 Voor veel mensen betekent een bril niet alleen beter zicht, maar ook betere kansen op school, meer zelfstandigheid en een hogere kwaliteit van leven. We kijken uit naar de eindresultaten van dit project.
 
-Carbagerun - BB Optiek rijdt voor Zienderogen
-
-Soms worden we verrast door mensen die uit eigen initiatief in actie komen voor onze stichting. David van BB Optiek en twee vrienden rijden deze zomer de Carbagerun naar Albanië. Met hun deelname zamelen zij geld in voor Stichting Zienderogen. De teller staat inmiddels al ruim boven de oorspronkelijke doelstelling. Een fantastisch resultaat waar wij enorm dankbaar voor zijn. Wil je dit avontuur én dit mooie doel steunen? Dan wordt een bijdrage enorm gewaardeerd! De voorbereidingen en de run zijn te volgen via buurmanenbuurman.carbagerun op Instagram.
+Carbagerun - BB Optiek rijdt voor Zienderogen Soms worden we verrast door mensen die uit eigen initiatief in actie komen voor onze stichting. David van BB Optiek en twee vrienden rijden deze zomer de Carbagerun naar Albanië. Met hun deelname zamelen zij geld in voor Stichting Zienderogen. De teller staat inmiddels al ruim boven de oorspronkelijke doelstelling. Een fantastisch resultaat waar wij enorm dankbaar voor zijn. Wil je dit avontuur én dit mooie doel steunen? Dan wordt een bijdrage enorm gewaardeerd! De voorbereidingen en de run zijn te volgen via buurmanenbuurman.carbagerun op Instagram.
 
 ![](/media/nieuwsbrief-juni-2026/05.jpg)
 

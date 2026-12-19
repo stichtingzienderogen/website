@@ -11,39 +11,19 @@ oud_pdf: 2024/07/2017-Ghana.pdf
 
 **Stichting The Optical Foundation heeft goede contacten met de oogkliniek in Kumasi. Ghana is een van de kleinste en armste landen in Afrika en heeft groot gebrek aan artsen en specifiek specialisten zoals oogartsen, optometristen en orthoptisten. Hierdoor hebben de meeste kinderen en docenten op de basisschool nog nooit een oogonderzoek gehad. Onbehandelde oogafwijkingen op jonge leeftijd kan leiden tot leerachterstanden en zelfs analfabetisme. Als men al een oogmeting gehad heeft, kunnen ze een bril vaak niet betalen. Samen gaan de The Optical Foundation en Stichting Zienderogen de uitdaging aan om de mensen in en rondom Kumasi te meten en ze te voorzien van een bril indien nodig.**
 
-
-
 ## Op uitnodiging van Sister Aba (oprichtster van een oogkliniek)
 
 Stichting Zienderogen op vrijdag 17 februari afgereisd naar Jachie in Ghana.
 
 Graag stellen wij ons voor:
 
-Vera van Uum​ , 20 jaar. Momenteel volg ik het laatste jaar van de opleiding
+Vera van Uum​ , 20 jaar. Momenteel volg ik het laatste jaar van de opleiding Orthoptie. Naast mijn studie werk ik inmiddels 3 jaar met plezier bij Eye Wish Opticiens. Ik sta open om nieuwe avonturen en uitdagingen aan te gaan en om andere mensen te helpen, deze oog missie naar Ghana sluit daar dus goed bij aan.
 
-Orthoptie. Naast mijn studie werk ik inmiddels 3 jaar met plezier bij Eye Wish
+Sjieuwke Koorevaar​ , 25 jaar (tijdens verblijf in Ghana 24 jaar J). Ik ben geboren te Johannesburg, Zuid Afrika. Deze missie was voor mij extra bijzonder doordat ik iets kon betekenen voor Afrikaanse mensen die het hard nodig hebben, het continent waar ik geboren ben. De kans om op missie te gaan heb ik dan ook met beide handen aangepakt. Vlak voor het vertrek naar Ghana heb ik met succes de opleiding Orthoptie afgerond dus kon ik als kersverse gediplomeerde orthoptist aan het werk. Sinds een aantal jaar werk ik met plezier op zaterdag bij Gijsen Optiek.
 
-Opticiens. Ik sta open om nieuwe avonturen en uitdagingen aan te gaan en om andere mensen te helpen, deze oog missie naar Ghana sluit daar dus goed bij aan.
+Johan Franken​ , 50 jaar jong, al 22 jaar gelukkig getrouwd en samen hebben wij twee kinderen (11 en 13 jaar oud). De liefde voor mijn vak maakt dat ik steeds op zoek ben naar nieuwe uitdagingen binnen mijn vakgebied. Ik werk sinds 1987 in de optiek en heb als post MBO optometrist in 2000 de HBO-overgangsopleiding optometrie gevolgd. Sindsdien is mijn interesse in het onderzoeken van ogen de drijfveer van mijn handelen. De laatste 20 jaar werk ik bij Optiek Oostman te Hoofddorp als contactlensspecialist/optometrist en ben ik vergroeid met spleetlamp, funduscamera en oogspiegel.
 
-Sjieuwke Koorevaar​ , 25 jaar (tijdens verblijf in Ghana 24 jaar J). Ik ben geboren te
-
-Johannesburg, Zuid Afrika. Deze missie was voor mij extra bijzonder doordat ik iets kon betekenen voor Afrikaanse mensen die het hard nodig hebben, het continent waar ik geboren ben. De kans om op missie te gaan heb ik dan ook met beide handen aangepakt. Vlak voor het vertrek naar Ghana heb ik met succes de opleiding Orthoptie afgerond dus kon ik als kersverse gediplomeerde orthoptist aan het werk. Sinds een aantal jaar werk ik met plezier op zaterdag bij
-
-Gijsen Optiek.
-
-Johan Franken​ , 50 jaar jong, al 22 jaar gelukkig getrouwd en samen hebben wij twee kinderen (11 en 13 jaar oud). De liefde voor mijn vak maakt dat ik steeds op zoek ben naar nieuwe uitdagingen binnen mijn vakgebied. Ik werk sinds 1987 in de optiek en heb als post MBO optometrist in 2000 de
-
-HBO-overgangsopleiding optometrie gevolgd. Sindsdien is mijn interesse in het onderzoeken van ogen de drijfveer van mijn handelen. De laatste 20 jaar werk ik bij Optiek Oostman te Hoofddorp als contactlensspecialist/optometrist en ben ik vergroeid met spleetlamp, funduscamera en oogspiegel.
-
-Ellen Blom​ , 50 jaar. Ik ben dit jaar 25 jaar getrouwd en samen hebben we 3 zonen (22, 20 en 13 jaar oud). Ik ben orthoptist sinds 1988. Ik heb gewerkt in het Academisch ziekenhuis in Groningen (3 jaar), het Flevoziekenhuis in Almere
-
-(9 jaar) en sinds 2000 ben ik werkzaam in Amstelveen. 15 jaar in Ziekenhuis
-
-Amstelland en sinds 1,5 jaar bij oogzorgkliniek Eyescan. Jaren geleden ben ik in contact gekomen met Stichting Zienderogen. In 2012 mocht ik voor het eerst mee op missie naar Roemenië. Een geweldige ervaring en ik raakte onmiddellijk
-
-“besmet” met het missie virus. Samengevat: iets kunnen betekenen voor mensen die het hard nodig hebben door iets te doen waar je goed in bent en waar je blij van word. Als bonus krijg je nog wat mee van het land en de cultuur en leer je nieuwe mensen kennen die je nieuwe inspiratie geven. Voor mij is een missie echt een verrijking. Suriname werd in 2014 de 2e bestemming en dit jaar dus
-
-Ghana.
+Ellen Blom​ , 50 jaar. Ik ben dit jaar 25 jaar getrouwd en samen hebben we 3 zonen (22, 20 en 13 jaar oud). Ik ben orthoptist sinds 1988. Ik heb gewerkt in het Academisch ziekenhuis in Groningen (3 jaar), het Flevoziekenhuis in Almere (9 jaar) en sinds 2000 ben ik werkzaam in Amstelveen. 15 jaar in Ziekenhuis Amstelland en sinds 1,5 jaar bij oogzorgkliniek Eyescan. Jaren geleden ben ik in contact gekomen met Stichting Zienderogen. In 2012 mocht ik voor het eerst mee op missie naar Roemenië. Een geweldige ervaring en ik raakte onmiddellijk “besmet” met het missie virus. Samengevat: iets kunnen betekenen voor mensen die het hard nodig hebben door iets te doen waar je goed in bent en waar je blij van word. Als bonus krijg je nog wat mee van het land en de cultuur en leer je nieuwe mensen kennen die je nieuwe inspiratie geven. Voor mij is een missie echt een verrijking. Suriname werd in 2014 de 2e bestemming en dit jaar dus Ghana.
 
 **Reisverslag**
 
@@ -65,25 +45,17 @@ We krijgen direct een knuffel en voelen ons meteen welkom. Sister Aba heeft een 
 
 **12 jaar in Engeland gewoond en theologie (en optometrie) gestudeerd. Sister**
 
-Aba wil dat eersteklas oogzorg mogelijk is voor alle patiënten (ongeacht hun levensstandaard, huidskleur of geloof). Sister
-
-Aba sluiten wij in ons hart omdat ze goede oogzorg mogelijk maakt voor iedereen en omdat ze alle hulp enorm waardeert. Momenteel is Sister Aba bezig om ook een oogziekenhuis op te zetten.
+Aba wil dat eersteklas oogzorg mogelijk is voor alle patiënten (ongeacht hun levensstandaard, huidskleur of geloof). Sister Aba sluiten wij in ons hart omdat ze goede oogzorg mogelijk maakt voor iedereen en omdat ze alle hulp enorm waardeert. Momenteel is Sister Aba bezig om ook een oogziekenhuis op te zetten.
 
 **Verblijf**
 
-We verbleven in het klooster (grote ommuurde woning) in Jachie. Dit is een dorp nabij de grote stad Kumasi. In het klooster wonen Sister Aba en 2 andere zusters
-
-(beide tijdens ons verblijf niet aanwezig). We kregen ieder een eigen kamer. De kamers waren schoon en we hadden een fan (heel fijn met de warmte hier). Elke ochtend en avond aten we samen met Sister Aba in de eetkamer. Sister Aba kookte elke avond weer heerlijk voor ons. We aten veel rijst, gebakken plantie
-
-(soort banaan), vlees of vis.
+We verbleven in het klooster (grote ommuurde woning) in Jachie. Dit is een dorp nabij de grote stad Kumasi. In het klooster wonen Sister Aba en 2 andere zusters (beide tijdens ons verblijf niet aanwezig). We kregen ieder een eigen kamer. De kamers waren schoon en we hadden een fan (heel fijn met de warmte hier). Elke ochtend en avond aten we samen met Sister Aba in de eetkamer. Sister Aba kookte elke avond weer heerlijk voor ons. We aten veel rijst, gebakken plantie (soort banaan), vlees of vis.
 
 **Screening**
 
 Elke ochtend rond 7.30-8.00 uur reed George (taxichauffeur van het busje van de kliniek) ons richting de kliniek. Bij de kliniek haalden we de rest van het team op. Meestal waren dit 6 mensen, hun functies zijn optometrist, student optometrist, student opticien en administratief medewerker. Vanuit de kliniek reden we naar onze screen bestemmingen, veelal scholen. Als we aankwamen zochten we als eerste naar een geschikte plek (in de schaduw) om de visus en refractie uit te kunnen voeren en voor een donkere kamer waar de fundus bepaald kon worden.
 
-Sjieuwke en Vera werkten samen en bepaalden de visus en voerden waar nodig refracties uit. Ellen werkte samen met Frank (student opticien) en bepaalde ook de visus en voerde refracties uit waar nodig. James (student opticien) hielp met vertalen, aangezien niet alle patiënten Engels spreken/verstaan. Refractioneren deden we wanneer een patiënt geen binoculaire visus van 1.0 of hoger haalde
-
-(zonder te knijpen met de ogen), monoculaire visus van <0.8 of bij een leeftijd van 35+ voor eventuele additie bepaling.
+Sjieuwke en Vera werkten samen en bepaalden de visus en voerden waar nodig refracties uit. Ellen werkte samen met Frank (student opticien) en bepaalde ook de visus en voerde refracties uit waar nodig. James (student opticien) hielp met vertalen, aangezien niet alle patiënten Engels spreken/verstaan. Refractioneren deden we wanneer een patiënt geen binoculaire visus van 1.0 of hoger haalde (zonder te knijpen met de ogen), monoculaire visus van <0.8 of bij een leeftijd van 35+ voor eventuele additie bepaling.
 
 Binnen in een donkere kamer bepaalden Johan met Richmond (5e jaars optometrie student) en Bright (optometrist) de fundus. Het was erg belangrijk om te kijken of er voortekenen/aanwijzingen waren voor glaucoom. Glaucoom is een veelvoorkomende oogafwijking in Ghana en leidt in de meeste gevallen tot blindheid. Wanneer men op tijd glaucoom constateert kan dit – ook daar – goed worden behandeld. In Ghana is blindheid een taboe. Als iemand blind is dan wordt die persoon vaak verstoten door de familie of opgelicht op straat bij het betalen van levensmiddelen. Daarom is het van groot belang om dit te voorkomen en glaucoom tijdig te signaleren. In Nederland zijn kinderen met glaucoom vrij zeldzaam, in Ghana komt het veel vaker op jonge leeftijd voor.
 
@@ -107,15 +79,7 @@ leerzame en indrukwekkende dag.
 
 **Ervaring Vera**
 
-We zijn na de allerlaatste screening naar de opleiding Optometrie van de
-
-Universiteit van Kumasi geweest. Hier hebben we contact gelegd met de directeur en 2 docenten. We kregen een rondleiding door de school en door de kliniek en werden voorgesteld in de collegezaal aan een groep 5e jr. studenten
-
-(de opleiding duurt in totaal 6 jaar). In Ghana hebben ze geen opleiding
-
-Orthoptie, daarom zijn ze zeer geïnteresseerd in lessen over Orthoptie. Sister
-
-Aba en het outreach team hebben van ons wat meer geleerd over het screenen van jonge kinderen en over orthoptie. Het is heel belangrijk dat orthoptische informatie wordt gedeeld want vaak worden de kinderen van 6 jaar of ouder pas gezien omdat men niet weet wat te doen met jonge kinderen. Daarom wil ik als ik klaar ben met de opleiding regelmatig terug naar Ghana om mijn orthoptische kennis te delen.
+We zijn na de allerlaatste screening naar de opleiding Optometrie van de Universiteit van Kumasi geweest. Hier hebben we contact gelegd met de directeur en 2 docenten. We kregen een rondleiding door de school en door de kliniek en werden voorgesteld in de collegezaal aan een groep 5e jr. studenten (de opleiding duurt in totaal 6 jaar). In Ghana hebben ze geen opleiding Orthoptie, daarom zijn ze zeer geïnteresseerd in lessen over Orthoptie. Sister Aba en het outreach team hebben van ons wat meer geleerd over het screenen van jonge kinderen en over orthoptie. Het is heel belangrijk dat orthoptische informatie wordt gedeeld want vaak worden de kinderen van 6 jaar of ouder pas gezien omdat men niet weet wat te doen met jonge kinderen. Daarom wil ik als ik klaar ben met de opleiding regelmatig terug naar Ghana om mijn orthoptische kennis te delen.
 
 Deze missie heeft me veel geleerd. De zorg van sister Aba en de tevredenheid en waardering van de mensen raakt me bijzonder. Daar kunnen we in Nederland met de goede gezondheidszorg nog veel van leren. Ik hoop dat ik in de toekomst vaker op oog missie mag om mensen te helpen en iets voor ze te betekenen. Nu ik Afrika heb gezien en ervaren weet ik heel zeker dat ik absoluut nog eens terugga!
 
@@ -125,11 +89,7 @@ Ik kijk terug op een ongelofelijk mooie, dankbare en zeer leerzame missie, waarb
 
 hebben veel van elkaar kunnen leren en kennis uitgewisseld.
 
-Wat ik opvallend vond is dat de Ghanese kinderen bijna geen amblyopie (luie ogen) hebben. We hebben maximaal 3 kinderen et een refractie amblyopie gezien. Verder haalden alle kinderen meteen een goede visus, ook al hadden ze een anisometropie of hoge hypermetropie. Zoals Vera al zei is er geen opleiding
-
-Orthoptie in Ghana. Hierdoor hebben wij het team van de Eye Clinic veel kunnen leren over het screenen van jongere kinderen. Het team van de Eye Clinic en
-
-Sister Aba wilden hierdoor zelfs twee visuskaarten voor kinderen gaan aanschaffen, zodat ze al op jongere leeftijd kinderen kunnen gaan screenen op oogaandoeningen. In overleg met Stichting Zienderogen hebben wij de visuskaarten bij de Eye Clinic achtergelaten. Zij waren heel blij met deze schenking.
+Wat ik opvallend vond is dat de Ghanese kinderen bijna geen amblyopie (luie ogen) hebben. We hebben maximaal 3 kinderen et een refractie amblyopie gezien. Verder haalden alle kinderen meteen een goede visus, ook al hadden ze een anisometropie of hoge hypermetropie. Zoals Vera al zei is er geen opleiding Orthoptie in Ghana. Hierdoor hebben wij het team van de Eye Clinic veel kunnen leren over het screenen van jongere kinderen. Het team van de Eye Clinic en Sister Aba wilden hierdoor zelfs twee visuskaarten voor kinderen gaan aanschaffen, zodat ze al op jongere leeftijd kinderen kunnen gaan screenen op oogaandoeningen. In overleg met Stichting Zienderogen hebben wij de visuskaarten bij de Eye Clinic achtergelaten. Zij waren heel blij met deze schenking.
 
 Ik ben dankbaar om mensen te kunnen helpen in een land waar de gezondheidszorg een stuk minder toegankelijk is dan in Nederland. Met een voldaan gevoel vlieg ik terug naar Nederland. Deze onvergetelijke ervaring kan niemand ons meer afnemen. Ik hou me zeker aanbevolen om nogmaals mee te gaan op missie om nog meer mensen te kunnen helpen.
 
@@ -151,15 +111,9 @@ Voor mij was dit mijn eerste missie naar Afrika. Elke missie is weer anders maar
 
 De eerste screeningsdag moesten we allemaal een beetje aan elkaar wennen maar met de dag werd onze band hechter en werkten we uiteindelijk samen als een geoliede machine…het DREAMTEAM van Sister Aba.
 
-De Jachie Eye Clinic is echt van toegevoegde waarde omdat patiënten met oogafwijkingen een follow up en eventuele behandeling kunnen krijgen. Tijdens ons verblijf heeft Sister Aba meerdere gescreende patiënten een dag later in de
+De Jachie Eye Clinic is echt van toegevoegde waarde omdat patiënten met oogafwijkingen een follow up en eventuele behandeling kunnen krijgen. Tijdens ons verblijf heeft Sister Aba meerdere gescreende patiënten een dag later in de Eye Clinic teruggezien omdat de “white people” hadden gezegd dat ze naar de Eye Clinic in Jachie moesten gaan. Bij alle patiënten bleek het een goede verwijzing te zijn geweest. Wij waren weer blij met deze feedback.
 
-Eye Clinic teruggezien omdat de “white people” hadden gezegd dat ze naar de
-
-Eye Clinic in Jachie moesten gaan. Bij alle patiënten bleek het een goede verwijzing te zijn geweest. Wij waren weer blij met deze feedback.
-
-In Ateiku screende ik een tweeling van 4 maanden. Het meisje bleek beiderzijds congenitaal cataract te hebben, haar broertje had heldere lenzen maar bleek myoop. Als alles goed verloopt, wordt het meisje deze maand nog geopereerd
-
-(waarschijnlijk in Accra) in de hoop dat ze niet blind door het leven hoeft. Dit meisje zal levenslang op mijn netvlies blijven staan.
+In Ateiku screende ik een tweeling van 4 maanden. Het meisje bleek beiderzijds congenitaal cataract te hebben, haar broertje had heldere lenzen maar bleek myoop. Als alles goed verloopt, wordt het meisje deze maand nog geopereerd (waarschijnlijk in Accra) in de hoop dat ze niet blind door het leven hoeft. Dit meisje zal levenslang op mijn netvlies blijven staan.
 
 Ik ben dankbaar dat we ons steentje bij hebben kunnen dragen in een land waar we ons heel welkom voelden. Ik ben echt een beetje gaan houden van het land en de mensen in Ghana. Daarom hoop ik dat onze missie in de toekomst een vervolg gaat krijgen in welke vorm dan ook.
 

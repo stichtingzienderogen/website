@@ -12,31 +12,21 @@ Het is geen grap deze keer. Maar op 1 april landde ik in het gezelschap van de o
 
 contactpersoon, die een zware missie in de Krim, waar wij sinds 2001 niet meer waren geweest, tot een groot succes zou maken.
 
-Zoals altijd, ontvingen wij een uitnodiging van de Blindenbond. Ditmaal bezochten wij in hoofdzaak de sociale werkplaatsen, waar veel blinden en slechtzienden een mager loontje verdienen met eentonige arbeid. We waren werkzaam in de hoofdstad Simferopol en doorkruisen het schiereiland: we deden
+Zoals altijd, ontvingen wij een uitnodiging van de Blindenbond. Ditmaal bezochten wij in hoofdzaak de sociale werkplaatsen, waar veel blinden en slechtzienden een mager loontje verdienen met eentonige arbeid. We waren werkzaam in de hoofdstad Simferopol en doorkruisen het schiereiland: we deden Sebastopol, Bachtschisaraj, Yalta, Kerch en Evratorija aan.
 
-Sebastopol, Bachtschisaraj, Yalta, Kerch en Evratorija aan.
-
-Overal armoede. Overal mensen die graag willen zien en soms de gehele dag wachten tot ze aan de beurt zijn. Bijna overal doen we ons werk in sterk verouderde en slecht onderhouden gebouwen. De omstandigheden zijn vaak primitief, maar de mensen allerhartelijkst, gastvrij en behulpzaam. Soms worden we ontvangen met bloemen, bonbons of een fles met een lekker drankje, dat als
-
-‘medicament’ wordt aangeboden…
+Overal armoede. Overal mensen die graag willen zien en soms de gehele dag wachten tot ze aan de beurt zijn. Bijna overal doen we ons werk in sterk verouderde en slecht onderhouden gebouwen. De omstandigheden zijn vaak primitief, maar de mensen allerhartelijkst, gastvrij en behulpzaam. Soms worden we ontvangen met bloemen, bonbons of een fles met een lekker drankje, dat als ‘medicament’ wordt aangeboden…
 
 Tegen de 800 mensen hebben ons geconsulteerd; er moeten dus honderden brillen gemaakt worden, meestal met hoge sterktes. Op zondag ontvingen wij op verzoek van het Ministerie van Sociale Zaken en Welzijn een aantal vrouwen, dat zich als een soort Zonnebloem Vrijwilligers inzet voor eenzame, oude en zieke mensen. Weldadig was het weer te ervaren, hoe lief en zorgzaam mensen zijn.
 
 Nergens hebben we honger of dorst geleden. We zijn thuisgekomen met veelzeggende dankbrieven en geschenken.
 
-In Simferopol had ik een ontmoeting met de Esperanto-Club Verda Ondo. Ook in
-
-Yalta trof ik een verrassend groot aantal esperantisten. Daar werd me door Jefim
-
-Zajdman – als eerbetoon aan de activiteiten van ‘Zienderogen’ – de
+In Simferopol had ik een ontmoeting met de Esperanto-Club Verda Ondo. Ook in Yalta trof ik een verrassend groot aantal esperantisten. Daar werd me door Jefim Zajdman – als eerbetoon aan de activiteiten van ‘Zienderogen’ – de
 
 ![](/media/de-krim-2008/02.jpg)
 
 Eroschenko-medaille uitgereikt. Valsilij Eroschenko (1890 – 1952) kwam in Yalta blind ter wereld, leerde en propageerde Esperanto, legde zich toe op het Japans, waarin hij veel boeken publiceerde en groeide uit tot een vermaard vredesapostel, mensenrechtenactivist, schrijver en bevorderaar van blindenonderwijs. Enkele malen was verbanning zijn lot.
 
-Op de laatste dag van ons verblijf deelde de voorzitter van de Blindenbond ons mede, dat het de President behaagd heeft ons voor onze inzet een gouden medaille op te spelden. Daarop staat te lezen: ‘Ereburger van de Autonome
-
-Republiek De Krim’. Ook het gemeentebestuur van Simferopol liet zich niet onbetuigd en kende de medaille van erkentelijkheid toe…
+Op de laatste dag van ons verblijf deelde de voorzitter van de Blindenbond ons mede, dat het de President behaagd heeft ons voor onze inzet een gouden medaille op te spelden. Daarop staat te lezen: ‘Ereburger van de Autonome Republiek De Krim’. Ook het gemeentebestuur van Simferopol liet zich niet onbetuigd en kende de medaille van erkentelijkheid toe…
 
 Het is u bekend, dat de Stichting Zienderogen al meer dan 41 jaar de strijd aanbindt tegen de onnodige blinden slechtziendheid. Een probleem waar we steeds meer tegenaan lopen is niet, dat er geen oogartsen zijn in de landen die we bezoeken, maar dat er ondeskundig wordt geopereerd, zelfs als het een simpele staaroperatie betreft. Er meldden zich patiënten, die door onze optometristen met de oogspiegel werden ‘gezien’, en dan werd er uitgeroepen:
 
@@ -50,8 +40,4 @@ Onze beide specialisten gaan nu aan het werk om een lijst te maken van de te bes
 
 Rest mij u – vooral ook George en John! – hartelijk te danken voor alle steun.
 
-Voorlopig hebben we medailles genoeg gehad om weer flink aan het werk te gaan! Zo groet ik u allen, ook namens Vera en onze bestuursleden Cor Dekker en
-
-Daan Simoons, allerhartelijkst met een steeds terugkerend TOT ZIENS,
-
-Jacques Tuinder
+Voorlopig hebben we medailles genoeg gehad om weer flink aan het werk te gaan! Zo groet ik u allen, ook namens Vera en onze bestuursleden Cor Dekker en Daan Simoons, allerhartelijkst met een steeds terugkerend TOT ZIENS, Jacques Tuinder

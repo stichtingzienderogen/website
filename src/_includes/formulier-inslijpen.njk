@@ -1,3 +1,5 @@
+<p class="melding" id="fout" hidden>Het versturen is niet gelukt. Controleer de velden, of mail naar <a href="mailto:info@stichtingzienderogen.nl">info@stichtingzienderogen.nl</a>.</p>
+<script>if(/[?&]fout=1/.test(location.search))document.getElementById("fout").hidden=false;</script>
 <form class="formulier" action="/formulier.php" method="post">
 <input type="hidden" name="formulier" value="inslijpen">
 <label>Naam contactpersoon<input type="text" name="naam" required autocomplete="name"></label>

@@ -11,8 +11,6 @@ oud_pdf: 2024/07/2019-12_Nieuwsbrief.pdf
 
 ## geïnteresseerden
 
-
-
 Ik liep laatst op de markt en mijn vaste notenverkoper maakte de opmerking “zo alweer bijna kerst”, en inderdaad het jaar zit er, op een paar dagen na alweer op. Naast mij stond een meneer en die reageerde met het antwoord “Het lijkt wel of het steeds sneller gaat”. Ik keek hem aan en zag dat hij ongeveer mijn leeftijd had. Ik kreeg mijn pondje noten en liep al denkend naar huis, het gesprekje aan de notenkraam bleef in mijn hoofd rondspoken.
 
 Ineens moest ik denken aan mijn vader, hij maakte toen hij ouder werd ook altijd dezelfde opmerking. ”Het lijkt wel alsof het steeds sneller gaat”.
@@ -25,9 +23,7 @@ De missies die afgelopen jaar hebben plaatsgevonden zijn allen geslaagd en ik wi
 
 Als ik vraag wat het leukste van zo’n missie is, dan is daar altijd weer het antwoord van de blijde gezichten die ze zien als mensen weer goed kunnen zien. En ook de dankbaarheid van de mensen die een oogcheck ontvangen.
 
-Ik wil in deze nieuwsbrief naast een dankwoord voor een ieder die voor Stichting
-
-Zienderogen op missie gaan, ook alle mensen danken die ons financieel een warm hart toe dragen en het met hun bijdrage mogelijk maken om onze reizen te kunnen maken. Verder ook dank aan alle mensen die ons sponsoren met monturen en/of apparatuur. Tevens dank aan de bladen de Opticien en het blad Oculus om onze verslagen te publiceren; een mooi platform om onze activiteiten kenbaar te maken aan het publiek. Hoe meer mensen weten van onze activiteiten, hoe meer vrijwilligers zich aanmelden voor onze reizen.
+Ik wil in deze nieuwsbrief naast een dankwoord voor een ieder die voor Stichting Zienderogen op missie gaan, ook alle mensen danken die ons financieel een warm hart toe dragen en het met hun bijdrage mogelijk maken om onze reizen te kunnen maken. Verder ook dank aan alle mensen die ons sponsoren met monturen en/of apparatuur. Tevens dank aan de bladen de Opticien en het blad Oculus om onze verslagen te publiceren; een mooi platform om onze activiteiten kenbaar te maken aan het publiek. Hoe meer mensen weten van onze activiteiten, hoe meer vrijwilligers zich aanmelden voor onze reizen.
 
 Nieuw dit jaar is de inzet van oogartsen die met ons meegaan op missie en ons
 
@@ -78,21 +74,13 @@ Misschien komt deze plek u bekend voor?
 
 Dat kan kloppen! We hopen hier een succesvol vervolg te gaan geven aan het mooie project dat in samenwerking met Stichting Masechaba is uitgevoerd in 2016 en 2018.
 
-Verder worden er voorbereidingen getroffen voor een nieuwe reis naar
+Verder worden er voorbereidingen getroffen voor een nieuwe reis naar Indonesië, ditmaal zullen we het eiland Saparua aandoen .
 
-Indonesië, ditmaal zullen we het eiland Saparua aandoen .
-
-Naast deze wat verder gevorderde missieplannen zijn er verschillende andere reizen die nog uitgewerkt moeten worden maar waarvan de eerste contacten zijn gelegd. Zo zijn er ideeën voor reizen naar Suriname, Rwanda, Burkina Faso,
-
-Zambia, Ghana, Moldavië en Oekraïne. Kortom genoeg te doen
-
-… We hopen u daar in de loop van 2020 door middel van een volgende nieuwsbrief verder over te informeren.
+Naast deze wat verder gevorderde missieplannen zijn er verschillende andere reizen die nog uitgewerkt moeten worden maar waarvan de eerste contacten zijn gelegd. Zo zijn er ideeën voor reizen naar Suriname, Rwanda, Burkina Faso, Zambia, Ghana, Moldavië en Oekraïne. Kortom genoeg te doen … We hopen u daar in de loop van 2020 door middel van een volgende nieuwsbrief verder over te informeren.
 
 ## Spaarogen.
 
-U kunt ons ook in 2020 weer helpen door uw spaaroog te legen of een donatie te doen, zodat we ook in 2020 weer mensen een beter zicht kunnen geven. Zonder uw hulp gaat dat niet lukken. Wilt u ook een spaaroog bij u in de winkel of praktijk op de balie ? Vraag hem dan aan bij info@stichtingzienderogen.nl
-
-De mensen die al een spaaroog hebben verzoeken wij om het spaaroog af en toe te legen en de inhoud te storten op onze rekening.
+U kunt ons ook in 2020 weer helpen door uw spaaroog te legen of een donatie te doen, zodat we ook in 2020 weer mensen een beter zicht kunnen geven. Zonder uw hulp gaat dat niet lukken. Wilt u ook een spaaroog bij u in de winkel of praktijk op de balie ? Vraag hem dan aan bij info@stichtingzienderogen.nl De mensen die al een spaaroog hebben verzoeken wij om het spaaroog af en toe te legen en de inhoud te storten op onze rekening.
 
 Wij zijn u hier heel dankbaar voor.
 

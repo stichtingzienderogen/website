@@ -16,7 +16,7 @@
     w.querySelectorAll('.stip.actief').forEach(function(x){x.classList.remove('actief')});s.classList.add('actief');
     p.querySelector('h3').textContent=l+' · '+m.length+(m.length===1?' missie':' missies');
     p.querySelector('ul').innerHTML=m.map(function(x){return '<li><a href="'+x.u+'">'+x.t.replace(/</g,'&lt;')+'</a></li>'}).join('');
-    p.querySelector('.paneel-alle').href=s.getAttribute('href');p.hidden=false;p.querySelector('a').focus();
+    p.querySelector('.paneel-alle').href=s.getAttribute('href');p.hidden=false;p.querySelector('a').focus({preventScroll:true});
   });});
   p.querySelector('.paneel-sluit').onclick=function(){p.hidden=true;w.querySelectorAll('.stip.actief').forEach(function(x){x.classList.remove('actief')});};
 })();

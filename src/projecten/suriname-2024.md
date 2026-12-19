@@ -10,8 +10,6 @@ oud_pdf: 2024/07/Verslag-Suriname-2024.pdf
 
 Op uitnodiging van de Lions East Paramaribo en Varida Haarloo, orthopedist is ons team Zienderogen op 9 maart afgereisd naar Suriname voor een nieuw oogproject. Dit was voorlopig ook de laatste reis na eerdere succesvolle projecten in Suriname uitgevoerd te hebben als Stichting Zienderogen. De Lions teamleden en Varida zijn naast alle voorbereidingen om dit project mogelijk te maken, alle dagen actief geweest voor het coördineren van de logistieke ondersteuning op de verschillende locaties, lunches en diners, transporten en onze hotel accommodaties. Zo konden wij ons concentreren op het zo veel als mogelijk mensen te screenen, meten, brillen aanbieden en zorgen voor eventuele verdere zorg via oogartsen.
 
-
-
 **11-12 maart Paramaribo IMEAO school**
 
 ![](/media/suriname-2024/02.jpg)

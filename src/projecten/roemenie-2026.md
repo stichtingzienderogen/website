@@ -18,8 +18,6 @@ Na een vlotte check-in, de securitycontrole (ga de autorefractor en iCare maar v
 
 Tijdens de vlucht zat Kelly naast een man uit Roemenië. Toen ze vertelde over onze vrijwilligersmissie ontstond er een bijzonder gesprek. Hij vertelde over de grote verschillen tussen arm en rijk in zijn land. Volgens hem is de huidige rijke generatie vaak de eerste generatie binnen hun familie die welvaart heeft opgebouwd. Omdat velen zelf armoede hebben gekend, leven ze met de angst om dat opnieuw mee te maken. Daardoor zijn ze soms terughoudend om hun bezit te delen. Een interessante inkijk in de maatschappelijke uitdagingen van het land waar wij deze week te gast mogen zijn.
 
-
-
 Met ongeveer een half uur vertraging kwamen we veilig aan op de luchthaven van Boekarest. Tot onze verrassing stonden alle koffers al keurig op ons te wachten bij de bagageband. Daar werden we opgehaald door Roel, pastoor van Casa Calea, de plek waar we deze week zullen verblijven.
 
 Tijdens de rit passeerden we onder andere een kleine versie van de Arc de Triomphe, voordat we aankwamen bij Casa Calea. Onderweg leerden we dat Boekarest ook wel bekend staat als het Parijs van het Oosten, vandaar dat het station naast Casa Calea is vernoemd naar Gare du Nord.

@@ -10,29 +10,19 @@ oud_pdf: 2024/07/2011-Oekraine.pdf
 
 **De derde missie naar Oekraine, in het kader van een vruchtbaar samenwerkingsverband met de Henri Nouwenstichting, zit er weer op. Een zevental specialisten, onder wie drie studenten optometrie, is er druk aan het werk geweest om honderden mensen aan een bril te helpen.**
 
-
-
 **Zaterdag 9 april 2011**
 
 Amsterdam – Katowice
 
-Vanmorgen was het dan zover, nadat om 7 uur de wekker afging en het ochtendritueel achter de rug was, rugzak op en op naar de carpoolplek langs de
-
-A12. Nadat alle spullen in de auto van Rob ingeladen waren, op naar de eerste stop bij Hannover. Bij afrit 52 de rest van het team ontmoet (George, Leo en
-
-Roel). Na een lunch te hebben genuttigd, weer op pad naar Polen. Net toen het begon te schemeren voor de plaats Katowice een hotel opgezocht waar we hebben genoten van een maaltijd en een gezellige eerste avond.
+Vanmorgen was het dan zover, nadat om 7 uur de wekker afging en het ochtendritueel achter de rug was, rugzak op en op naar de carpoolplek langs de A12. Nadat alle spullen in de auto van Rob ingeladen waren, op naar de eerste stop bij Hannover. Bij afrit 52 de rest van het team ontmoet (George, Leo en Roel). Na een lunch te hebben genuttigd, weer op pad naar Polen. Net toen het begon te schemeren voor de plaats Katowice een hotel opgezocht waar we hebben genoten van een maaltijd en een gezellige eerste avond.
 
 **Zondag 10 april 2011**
 
 Katowice – L’viv
 
-Om 8:15 uur zat alles in de auto en konden we op weg naar een bezoekje aan
+Om 8:15 uur zat alles in de auto en konden we op weg naar een bezoekje aan Auschwitz. Dit bezoek was erg indrukwekkend! Met de indrukken van Auschwitz nog ons netvlies op naar de Oekraïense grens.
 
-Auschwitz. Dit bezoek was erg indrukwekkend! Met de indrukken van Auschwitz nog ons netvlies op naar de Oekraïense grens.
-
-Rob en Bram vertelden de verhalen van de missie van vorig jaar en hoeveel moeite ze hebben moeten doen om de grens over te mogen. Dus met de verhalen die naar boven kwamen volgde bij ons ook de zenuwen. Bij de Poolse grens een ‘oh zo, vriendelijk kijkende grenswachter ‘ (het vriendelijke gezicht moest je erbij denken). Maar na even in de paspoorten gekeken te hebben en een rondje om de auto te zijn gelopen mochten we door. Bij de Oekraïense grens moesten we ons allemaal melden bij het loket. Al onze paspoorten werden bekeken en onze namen opgenomen. Na goedkeuring en een stempeltje rijker door naar controlepost nummer twee. Bij controlepost tweede stempeltje gehaald en bij de volgende controlepost kaart met de twee stempeltjes inleveren. Na ongeveer 30 minuten waren we de grens over en dat zonder problemen; jippie! Dat hadden we niet verwacht. Bij het eerste tankstation stond
-
-Vitally ons op te wachten om ons te begeleiden naar ons onderkomen in L ‘viv.
+Rob en Bram vertelden de verhalen van de missie van vorig jaar en hoeveel moeite ze hebben moeten doen om de grens over te mogen. Dus met de verhalen die naar boven kwamen volgde bij ons ook de zenuwen. Bij de Poolse grens een ‘oh zo, vriendelijk kijkende grenswachter ‘ (het vriendelijke gezicht moest je erbij denken). Maar na even in de paspoorten gekeken te hebben en een rondje om de auto te zijn gelopen mochten we door. Bij de Oekraïense grens moesten we ons allemaal melden bij het loket. Al onze paspoorten werden bekeken en onze namen opgenomen. Na goedkeuring en een stempeltje rijker door naar controlepost nummer twee. Bij controlepost tweede stempeltje gehaald en bij de volgende controlepost kaart met de twee stempeltjes inleveren. Na ongeveer 30 minuten waren we de grens over en dat zonder problemen; jippie! Dat hadden we niet verwacht. Bij het eerste tankstation stond Vitally ons op te wachten om ons te begeleiden naar ons onderkomen in L ‘viv.
 
 Vitally is de coördinator en contactpersoon in de Oekraïne. Het was even wennen aan de weg vooral aan de staat waarin deze zich bevond. Een betere beschrijving is een ‘of the road trip ‘ met zoals Rob het mooi verwoordde met zeer, zeer, zeer open asfalt beton. De veiligste route was eigenlijk de berm naast de weg. Nadat alle spullen uit de auto’s zijn gehaald en veilig in het comfortabele hotel zijn gezet zijn we een hapje gaan eten in het restaurant om de hoek. Hier probeerden we vol goede moed ons eten te bestellen maar dit viel tegen. De obers keken ons niet aan en spraken geen andere taal. Gelukkig kwam daar onze redder in nood Vitally die de bestellingen zo geregeld had.
 
@@ -42,11 +32,7 @@ Deze eerste dag van de missie gingen we aan de slag in een geriatrische instelli
 
 Jeh, wat was dat even wennen zeg! Je verstaat de mensen niet en de ene ruikt nog frisser dan de ander (helaas niet) en dan hebben we het nog niet gehad over de geestelijke en lichamelijke toestand van de mensen.
 
-In de hal van de instelling konden de mensen zich aanmelden. Vervolgens kregen zij een briefje waar naast persoonlijke gegevens uiteindelijk ook de uitkomst van de refractie kwam te staan. Alle mensen moesten in een rij wachten (op volgnummer). De eerste screening met behulp van de automatische refractor meter (doormeten van de ogen) werd gedaan in de gang. Daarna kwamen de mensen in de ruimte waar we met twee teams de mensen bekeken en gefractioneerd werden. Met behulp van de fantastische tolken Ivanka, Olesya
-
-(zonder hen konden we dit werk nooit doen) probeerden we erachter te komen wat de klachten waren. Ivanka is docent engels in L ‘viv en Olesya is oogarts in opleiding. Na eerst met de oogspiegel het netvlies beoordeeld te hebben werd er gefractioneerd. Nadat we de uiteindelijke refractiewaarde gemeten hadden gingen de mensen terug naar de hal waar Bram en Leo hun ‘winkeltje ‘ hadden, hier werd er een montuurtje uitgezocht en afgepast. Het montuur en de refractiewaarde in een zakje en klaar om weer meegenomen te worden naar
-
-Nederland waar we de glazen slijpen en in het montuur zetten. Uiteindelijk gaan de gemaakte brillen dan weer terug naar de mensen. Om 18:30 uur zat de eerste werkdag erop, en hadden we zo’n 120 mensen gezien. Iedereen deed zijn jasje uit en we hebben de boel de boel gelaten en zijn moe maar voldaan terug gegaan naar ons overnachtingsadres.
+In de hal van de instelling konden de mensen zich aanmelden. Vervolgens kregen zij een briefje waar naast persoonlijke gegevens uiteindelijk ook de uitkomst van de refractie kwam te staan. Alle mensen moesten in een rij wachten (op volgnummer). De eerste screening met behulp van de automatische refractor meter (doormeten van de ogen) werd gedaan in de gang. Daarna kwamen de mensen in de ruimte waar we met twee teams de mensen bekeken en gefractioneerd werden. Met behulp van de fantastische tolken Ivanka, Olesya (zonder hen konden we dit werk nooit doen) probeerden we erachter te komen wat de klachten waren. Ivanka is docent engels in L ‘viv en Olesya is oogarts in opleiding. Na eerst met de oogspiegel het netvlies beoordeeld te hebben werd er gefractioneerd. Nadat we de uiteindelijke refractiewaarde gemeten hadden gingen de mensen terug naar de hal waar Bram en Leo hun ‘winkeltje ‘ hadden, hier werd er een montuurtje uitgezocht en afgepast. Het montuur en de refractiewaarde in een zakje en klaar om weer meegenomen te worden naar Nederland waar we de glazen slijpen en in het montuur zetten. Uiteindelijk gaan de gemaakte brillen dan weer terug naar de mensen. Om 18:30 uur zat de eerste werkdag erop, en hadden we zo’n 120 mensen gezien. Iedereen deed zijn jasje uit en we hebben de boel de boel gelaten en zijn moe maar voldaan terug gegaan naar ons overnachtingsadres.
 
 **Dinsdag 12 april 2011**
 
@@ -88,17 +74,13 @@ Na een dankwoord van de priester en veel verontschuldigingen voor het gedrag van
 
 Een rust/reisdag vandaag. Na een uurtje langer geslapen te hebben en heerlijk rustig ontbeten te hebben op ons gemakje alle spullen in de auto geladen.
 
-Voordat we op weg gingen naar Ternopil nog in L’viv inkopen voor thuis gedaan in een soort hypermarkt. De weg naar Ternopil viel voor het grootste gedeelte mee. Er waren stukken weg bij waar je hele wiel tot de as in verdween maar dan hadden we de berm nog! Met het lokale radiostation aan hoorden we ineens iets heel bekends, “krijg nou wat, het liedje Suzanne, van hoe heet die groep ook al weer” (een paar dagen later…. VOF de kunst). Eenmaal in Ternopil zijn we rechtstreeks naar ons verblijf en tevens werkplek gegaan. We werken de maandag in ‘Caritas’ een soort weeshuis. Hier ontmoeten we Natalia (3) die voor
-
-Caritas werkt (echt waar 3 Natalia’s, scheelt wel namen onthouden). We moesten even wennen aan de setting. In L’viv waren we verwend met een comfortabel verblijf en hier is het oud en niet geheel schoon. Maar we hebben een bed en er is een douche en wc dus dit zullen we ook wel overleven.
+Voordat we op weg gingen naar Ternopil nog in L’viv inkopen voor thuis gedaan in een soort hypermarkt. De weg naar Ternopil viel voor het grootste gedeelte mee. Er waren stukken weg bij waar je hele wiel tot de as in verdween maar dan hadden we de berm nog! Met het lokale radiostation aan hoorden we ineens iets heel bekends, “krijg nou wat, het liedje Suzanne, van hoe heet die groep ook al weer” (een paar dagen later…. VOF de kunst). Eenmaal in Ternopil zijn we rechtstreeks naar ons verblijf en tevens werkplek gegaan. We werken de maandag in ‘Caritas’ een soort weeshuis. Hier ontmoeten we Natalia (3) die voor Caritas werkt (echt waar 3 Natalia’s, scheelt wel namen onthouden). We moesten even wennen aan de setting. In L’viv waren we verwend met een comfortabel verblijf en hier is het oud en niet geheel schoon. Maar we hebben een bed en er is een douche en wc dus dit zullen we ook wel overleven.
 
 Het levert ook wel weer een hoop lol op, zo kwam het douchegordijn tot je kin en kon je er dus overheen kijken en de douchebak zakte langzaam weg.
 
 **Maandag 18 april 2011**
 
-De laatste dag van deze missie. Vanmorgen toch een beetje met gemengde gevoelens opgestaan. Het verlangen naar huis kwam om de hoek kijken en tegelijk jammer dat het al voorbij is aangezien er hier nog veel werk verzet kan worden. Vandaag veel kinderen gezien! Veel kinderen met Down syndroom met hypermetrope sterkte! In plaats van de gebruikelijke myope sterkte. Soms was het lastig om de sterkte te meten bij deze kinderen. Bij één kindje is het niet gelukt om de oogsterkte te meten. Dit kindje was te angstig en had gezien zijn nystagmus vermoedelijk een zeer slechte visus. Jammer, maar ook dat kom je tegen. Ook veel kinderen met strabismus gezien waarbij de oogarts het advies gaf om met behulp van oefeningen (welke, geen idee) het beter te krijgen. Of door middel van operatie de ogen recht te zetten zonder dat er een amblyopie-behandeling is gestart. Wrang om te zien dat deze kinderen waarschijnlijk een onbehandeld amblyoop oog zullen krijgen voor de rest van hun leven. In de hoop dat er toch iets mee gebeurt met behulp van Olesya in het
-
-Oekraïens voorstel van occlusietherapie op papier gezet. Met in het kort het advies hiermee naar de oogarts te gaan (eerst amblyopie behandelen dan opereren), hopelijk neemt de oogarts dit advies over.
+De laatste dag van deze missie. Vanmorgen toch een beetje met gemengde gevoelens opgestaan. Het verlangen naar huis kwam om de hoek kijken en tegelijk jammer dat het al voorbij is aangezien er hier nog veel werk verzet kan worden. Vandaag veel kinderen gezien! Veel kinderen met Down syndroom met hypermetrope sterkte! In plaats van de gebruikelijke myope sterkte. Soms was het lastig om de sterkte te meten bij deze kinderen. Bij één kindje is het niet gelukt om de oogsterkte te meten. Dit kindje was te angstig en had gezien zijn nystagmus vermoedelijk een zeer slechte visus. Jammer, maar ook dat kom je tegen. Ook veel kinderen met strabismus gezien waarbij de oogarts het advies gaf om met behulp van oefeningen (welke, geen idee) het beter te krijgen. Of door middel van operatie de ogen recht te zetten zonder dat er een amblyopie-behandeling is gestart. Wrang om te zien dat deze kinderen waarschijnlijk een onbehandeld amblyoop oog zullen krijgen voor de rest van hun leven. In de hoop dat er toch iets mee gebeurt met behulp van Olesya in het Oekraïens voorstel van occlusietherapie op papier gezet. Met in het kort het advies hiermee naar de oogarts te gaan (eerst amblyopie behandelen dan opereren), hopelijk neemt de oogarts dit advies over.
 
 Op een gegeven moment kwam er een klein vrolijk meisje binnen stappen. Het meisje had een heel rood gezichtje en geen wimpers en wenkbrauwen. Het bleek een huidafwijking en bloedplaatjes afwijking te hebben. Het meisje was erg vrolijk en vond het allemaal prima. Na de skia meting bleek dit hummeltje beiderzijds -16 te hebben. Moeder vroeg zich af of ze de auto’s op straat wel zag rijden… Op die vraag konden we wel een antwoord op geven. George ging op 5 meter afstand op zijn knieen zitten en zwaaide naar het meisje; geen reactie.
 

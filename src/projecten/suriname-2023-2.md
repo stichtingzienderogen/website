@@ -28,9 +28,7 @@ Het team geeft in samenwerking met Varida Haarlo (optometrist van Suriname) als 
 
 Een mooie drukke dag die dankzij de gestructureerde aanpak van inschrijven, screenen, autorefractie, uitgebreid refractioneren met eventueel aanvullend onderzoek en doorverwijzing waar nodig bij pathologie. Blije en dankbare gezichten waren en na het adviseren en uitzoeken van de “gezondheidsbril” of direct mee te nemen kant en klare leesbril. Zo sloten we de eerste mooie dankbare drukke dag, moe maar voldaan af en bereiden we ons of onder het genot van een heerlijke maaltijd op de volgende dagen. De volgende dagen stonden ook in het teken van bezoek aan scholen, het leren screenen aan de leraren en uiteraard het helpen van de mensen aan een bril of leesbril.
 
-Tijdens het meten werd en hoofdzakelijk myopie geconstateerd met ook best forse correcties
-
-Dankzij de sponsoring van diverse optiekzaken en leveranciers in monturen en leesbrillen, konden we ontzettend veel blije gezichten creëren in het uitzoeken van de brillen. De daarop volgende dagen stelde de scouting Stibula, Verzorgingstehuis Mariënburg en het LSB stadion (Lelydorp) haar locatie ter beschikking.
+Tijdens het meten werd en hoofdzakelijk myopie geconstateerd met ook best forse correcties Dankzij de sponsoring van diverse optiekzaken en leveranciers in monturen en leesbrillen, konden we ontzettend veel blije gezichten creëren in het uitzoeken van de brillen. De daarop volgende dagen stelde de scouting Stibula, Verzorgingstehuis Mariënburg en het LSB stadion (Lelydorp) haar locatie ter beschikking.
 
 ![](/media/suriname-2023-2/05.jpg)
 

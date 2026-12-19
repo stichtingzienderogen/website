@@ -8,9 +8,7 @@ oud_pdf: 2024/07/Nieuwsbrief-december-2022.pdf
 
 ## Woord van de voorzitter
 
-Ik wil beginnen met namens mezelf en het huidige bestuur, via deze nieuwsbrief, een dankwoord uit te spreken richting al onze sponsoren, vaste donateurs en de mensen die via geef.nl een donatie doen. Tevens een woord van dank aan stichting SLAH die een bedrag aan ons heeft overgemaakt. Ik wil u als lezer van deze nieuwsbrief bedanken voor uw interesse, steun en vertrouwen in Stichting
-
-Zienderogen. Graag wil ik de teamleden, die allen op vrijwillige basis, mee geweest zijn naar Suriname en Namibië bedanken voor hun inzet en betrokkenheid.
+Ik wil beginnen met namens mezelf en het huidige bestuur, via deze nieuwsbrief, een dankwoord uit te spreken richting al onze sponsoren, vaste donateurs en de mensen die via geef.nl een donatie doen. Tevens een woord van dank aan stichting SLAH die een bedrag aan ons heeft overgemaakt. Ik wil u als lezer van deze nieuwsbrief bedanken voor uw interesse, steun en vertrouwen in Stichting Zienderogen. Graag wil ik de teamleden, die allen op vrijwillige basis, mee geweest zijn naar Suriname en Namibië bedanken voor hun inzet en betrokkenheid.
 
 December is een moment om terug te kijken op afgelopen jaar.
 
@@ -26,9 +24,7 @@ Ik attendeer u via deze weg ook graag op de laatste beschikbare unieke spaarogen
 
 Stichting Zienderogen is daarnaast ook erg geholpen als u kunt helpen met het aanvullen van onze voorraad monturen. Mocht u als lezer iemand zijn of iemand kennen die beschikt over monturen dan houden wij ons van harte aanbevolen.
 
-Dan rest mij de wens uit te spreken dat wij met elkaar in 2023 net zoveel mensen
-
-Robert Bos
+Dan rest mij de wens uit te spreken dat wij met elkaar in 2023 net zoveel mensen Robert Bos
 
 **Namibië 2022**
 
@@ -51,9 +47,7 @@ Mijn interesse was gewekt en in 2019 werd ik gekozen uit de inzenders voor missi
 
 In 2020 mocht ik mee naar Saparua, en ja, dat moest ik zelf ook opzoeken op de kaart :) Helaas viel het samen met Corona, en achteraf hadden we eigenlijk verkeerd gegokt: we moesten de missie voortijdig afbreken. Toch konden we in de beperkte tijd nog ruim 300 mensen helpen. En natuurlijk ook deze missie met een positief gevoel afgesloten, blij dat we op tijd terug waren in Nederland.
 
-In 2022 werden de missies weer opgepakt, en inmiddels eigen geworden met de werkwijze van Stichting Zienderogen, werd ik weer gekozen voor een missie in
-
-Namibië. Dit keer met twee orthoptisten erbij, waardoor ik weer interessante dingen geleerd heb en bijna vergeten kennis in de praktijk mocht brengen.
+In 2022 werden de missies weer opgepakt, en inmiddels eigen geworden met de werkwijze van Stichting Zienderogen, werd ik weer gekozen voor een missie in Namibië. Dit keer met twee orthoptisten erbij, waardoor ik weer interessante dingen geleerd heb en bijna vergeten kennis in de praktijk mocht brengen.
 
 En zo ben ik via het mooie opticiensvak, na 30 jaar ervaring, een wereld ingekomen die ik niet van binnenuit kende.
 
@@ -79,19 +73,13 @@ Update Kumi door Ellen Blom:
 
 In 2019 vroeg Kumi Hospital om hulp bij het verbeteren van de oogheelkundige zorg. Een team van Stichting Zienderogen heeft een missie gecombineerd met het inventariseren van de oogheelkunde zorg. Oogoperaties werden al jaren niet meer uitgevoerd omdat oogartsen niet meer wilden werken met verouderd apparatuur, dit zou alleen maar complicaties geven.
 
-Stichting Zienderogen heeft hiervan verslag uitgebracht. Een Duitse ﬁrma (Deutsches
-
-Blindenhilfswerk) was bereid om te investeren in de OK mits er gebruik van gemaakt zou worden. Het team van Stichting Zienderogen heeft contact gelegd met 2 oogartsen.Michael was als enige werkzaam op de poli oogheelkunde. Hij was al pensioengerechtigd maar hij had nog geen opvolger. Hij was bereid om nog 2 jaar aan te blijven en een opvolger in te werken.
+Stichting Zienderogen heeft hiervan verslag uitgebracht. Een Duitse ﬁrma (Deutsches Blindenhilfswerk) was bereid om te investeren in de OK mits er gebruik van gemaakt zou worden. Het team van Stichting Zienderogen heeft contact gelegd met 2 oogartsen.Michael was als enige werkzaam op de poli oogheelkunde. Hij was al pensioengerechtigd maar hij had nog geen opvolger. Hij was bereid om nog 2 jaar aan te blijven en een opvolger in te werken.
 
 De eerste stap was de opleiding van een verpleegkundig-specialist om de oogzorg in Kumi te coördineren.
 
 Deze opleiding werd in 2019 helaas gesloten wegens de corona-epidemie, maar ging in 2021 weer van start. Verpleegkundige Amero Salume werd geselecteerd om in april 2021 met deze opleiding tot Ophthalmic Ocular Assistant (OCO) te beginnen. Voor haar als Registered Nurse duurde de OCO-training een jaar. In juni dit jaar heeft zij haar OCO-opleiding met succes afgesloten. Miss Amero Salume werkt al twintig jaar in Kumi Hospital.
 
-Zij vertelt, dat ze er kwam werken als verpleeghulp in 2002. Van 2003 tot 2005 volgde ze in het ziekenhuis te Kiwoko in Buganda de opleiding tot Enrolled Nurse ( In
-
-Nederland vergelijkbaar met MBO verpleegkunde in Nederland). Van 2009 tot 2010 sponsorde
-
-Kumi Hospital haar verdere opleiding tot Registered Nurse (HBOverpleegkundige).
+Zij vertelt, dat ze er kwam werken als verpleeghulp in 2002. Van 2003 tot 2005 volgde ze in het ziekenhuis te Kiwoko in Buganda de opleiding tot Enrolled Nurse ( In Nederland vergelijkbaar met MBO verpleegkunde in Nederland). Van 2009 tot 2010 sponsorde Kumi Hospital haar verdere opleiding tot Registered Nurse (HBOverpleegkundige).
 
 Als OCO doet ze nu zelfstandig oogonderzoek, ze
 
@@ -107,9 +95,7 @@ Onze dank gaat uit aan allen die hier een bijdrage aan geleverd hebben!
 
 ## Zuid-Afrika 2023
 
-In februari 2023 zal er een vervolg worden gegeven aan de eerdere succesvolle projecten in Bethlehem, Zuid-Afrika. In 2016 vond het eerste project hier plaats in samenwerking met Stichting Masechaba en Bert Koopman van Koopman Optiek te
-
-Purmerend. Een succesvolle editie volgde in 2018 en in 2020. Momenteel zijn de voorbereidingen in volle gang voor een 4e project op de Malut Hooglandskool. Het team dat vanuit Nederland zal afreizen is compleet en heeft de benodigde monturen en materialen inmiddels uitgezocht en klaargezet. Ook in Zuid-Afrika wordt er hard gewerkt om het project in goede banen te leiden, we zijn hen erg dankbaar voor hun inzet!
+In februari 2023 zal er een vervolg worden gegeven aan de eerdere succesvolle projecten in Bethlehem, Zuid-Afrika. In 2016 vond het eerste project hier plaats in samenwerking met Stichting Masechaba en Bert Koopman van Koopman Optiek te Purmerend. Een succesvolle editie volgde in 2018 en in 2020. Momenteel zijn de voorbereidingen in volle gang voor een 4e project op de Malut Hooglandskool. Het team dat vanuit Nederland zal afreizen is compleet en heeft de benodigde monturen en materialen inmiddels uitgezocht en klaargezet. Ook in Zuid-Afrika wordt er hard gewerkt om het project in goede banen te leiden, we zijn hen erg dankbaar voor hun inzet!
 
 ![](/media/nieuwsbrief-december-2022/07.jpg)
 

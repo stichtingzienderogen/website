@@ -10,25 +10,17 @@ oud_pdf: 2024/07/2009-Kaukasus.pdf
 
 **Een team van 2 specialisten en een medewerker waren, nog wel met een negatief reisadvies van Buitenlandse Zaken, werkzaam in Noord-Kaukasus, waar vruchtbaar op een tweetal blinden- en slechtziendenscholen gewerkt werd en op een medisch centrum waar visueel gehandicapte masseurs en fysiotherapeuten worden opgeleid**
 
-
-
 **5 oktober​ . Om 7.30 uur ontmoeten Johan Hoet (optometrist), Jeroen Mulder**
 
-(optometrist) en Jacques Tuinder (coördinator en Zienderogen-voorzitter) elkaar op Schiphol. We hebben een humanitair visum gekregen van de ambassade maar weten dat het Ministerie van Buitenlandse Zaken nog steeds een negatief reisadvies geeft. Blijkt pure onzin! Om 9.30 stijgen we op om via Moskou naar
-
-Mineralsnye-Vodi te vliegen, waar Viktor V. Podoljan ons om 19.30 uur ophaalt.
+(optometrist) en Jacques Tuinder (coördinator en Zienderogen-voorzitter) elkaar op Schiphol. We hebben een humanitair visum gekregen van de ambassade maar weten dat het Ministerie van Buitenlandse Zaken nog steeds een negatief reisadvies geeft. Blijkt pure onzin! Om 9.30 stijgen we op om via Moskou naar Mineralsnye-Vodi te vliegen, waar Viktor V. Podoljan ons om 19.30 uur ophaalt.
 
 Maken kennis met zijn vrouw Mila en (slechtziende) zwager Ruslan. We krijgen een heerlijke maaltijd voorgezet en gaan daarna het bed opzoeken.
 
 **6 oktober​ . Om 8 uur komt de chauffeur ons halen, die ons via Kislovodsk (waar**
 
-we nog wat monturen ophalen) naar Stavropol brengt. We werken daar op het
+we nog wat monturen ophalen) naar Stavropol brengt. We werken daar op het Centrum van de Blindenbond tot 20 uur. Allerhartelijkst ontvangen. Zien ongeveer 40 patiënten (veel pathologie). Krijgen een dankbrief met CD mee.
 
-Centrum van de Blindenbond tot 20 uur. Allerhartelijkst ontvangen. Zien ongeveer 40 patiënten (veel pathologie). Krijgen een dankbrief met CD mee.
-
-Helaas ontbreekt de tijd voor een rondleiding.Vertrekken in de loop van de avond naar de blindenschool in Kislovodsk, waar onze contactpersoon Anatolij
-
-Masenko ons opwacht. Ons wordt een prima appartement toegewezen. Gaan ca
+Helaas ontbreekt de tijd voor een rondleiding.Vertrekken in de loop van de avond naar de blindenschool in Kislovodsk, waar onze contactpersoon Anatolij Masenko ons opwacht. Ons wordt een prima appartement toegewezen. Gaan ca
 
 **11.30 uur slapen.**
 
@@ -60,15 +52,11 @@ We werken in het Centrum van de Blindenbond. Zeer vriendelijk door twee dames va
 
 **67 consulten. Veel moeilijke casussen, ook enkele zeer jonge kinderen, die we**
 
-niet kunnen helpen. Jeroen consulteert telefonisch een collega-specialist in
-
-Amsterdam. ’s Middags eten we gezellig samen in een klein familierestaurant van een zekere Alexander, die ook nog een baan als gedeputeerde heeft. Hij ziet slecht en vraagt naar de mogelijkheid in Nederland geopereerd te worden. We werken tot 20 uur. Zijn pas om 22 uur ‘thuis’. Het was een zeer vruchtbare, maar ook inspannende dag, zodat we doodmoe in bed vallen.
+niet kunnen helpen. Jeroen consulteert telefonisch een collega-specialist in Amsterdam. ’s Middags eten we gezellig samen in een klein familierestaurant van een zekere Alexander, die ook nog een baan als gedeputeerde heeft. Hij ziet slecht en vraagt naar de mogelijkheid in Nederland geopereerd te worden. We werken tot 20 uur. Zijn pas om 22 uur ‘thuis’. Het was een zeer vruchtbare, maar ook inspannende dag, zodat we doodmoe in bed vallen.
 
 **10 oktober​ . Om 8.30 uur beginnen we weer in ‘onze eigen’ blindenschool. Er**
 
-staat al een hele rij te wachten. Omdat we twee pasdozen hebben, werken
-
-Johan en Jeroen met succes apart, zodat het werk sneller verloopt. Tegen 18 uur zijn we klaar. Ook familieleden en vrienden komen aanlopen en vragen om een oogcontrole. Svetlana komt af en toe vragen of er nog wensen zijn. Het werk verloopt prettig, omdat we meestal op goede vertalers v/m kunnen rekenen. Om
+staat al een hele rij te wachten. Omdat we twee pasdozen hebben, werken Johan en Jeroen met succes apart, zodat het werk sneller verloopt. Tegen 18 uur zijn we klaar. Ook familieleden en vrienden komen aanlopen en vragen om een oogcontrole. Svetlana komt af en toe vragen of er nog wensen zijn. Het werk verloopt prettig, omdat we meestal op goede vertalers v/m kunnen rekenen. Om
 
 **19 uur zitten we met een aantal jongens bij de TV om naar Rusland-Duitsland te**
 
@@ -80,9 +68,7 @@ aantal mensen (Tanja, Ludmila, Anna) onder leiding van de goed Esperanto spreken
 
 **12 oktober​ . Om 7 uur vertrekken we naar Pjatigorsk, naar het Centrum waar we**
 
-ook de eerste dag gewerkt hebben. Lubo en Valentina hebben het ontbijt al klaar gezet. We werken tot 20 uur en eten weer in het familierestaurant van
-
-Alexander en Tanja. We ontmoeten weer uitzichtloze casuistiek, maar kunnen ook veel mensen van dienst zijn. Af en toe klinkt er wat vlaams in de ruimte: “Ik heb weer een lief madammeke aan een leesbrilletje kunnen helpen.” Na een verzorgde maaltijd vertrekken we tegen 21 uur naar Georgievsk, waar we twee dagen op de slechtziendenschool gaan werken. Anatolij begeleidt ons. We krijgen een plek op een grote slaapzaal, die nu niet in gebruik is. De school is gebouwd in 1960 en ziet er sjofeltjes uit.
+ook de eerste dag gewerkt hebben. Lubo en Valentina hebben het ontbijt al klaar gezet. We werken tot 20 uur en eten weer in het familierestaurant van Alexander en Tanja. We ontmoeten weer uitzichtloze casuistiek, maar kunnen ook veel mensen van dienst zijn. Af en toe klinkt er wat vlaams in de ruimte: “Ik heb weer een lief madammeke aan een leesbrilletje kunnen helpen.” Na een verzorgde maaltijd vertrekken we tegen 21 uur naar Georgievsk, waar we twee dagen op de slechtziendenschool gaan werken. Anatolij begeleidt ons. We krijgen een plek op een grote slaapzaal, die nu niet in gebruik is. De school is gebouwd in 1960 en ziet er sjofeltjes uit.
 
 **13 oktober​ . Na het ontbijt installeren wij ons op de kamer van de oogarts. We**
 
@@ -94,27 +80,19 @@ We werden goed geholpen door engelse tolken.
 
 **14 oktober​ . Gaan 8.30 uur aan het werk. Jeroen vraagt aan elk kind in het**
 
-Russisch: ‘Hoe gaat het?’, waarop elk kind antwoordt met: ‘Normaal!’ Tegen 11 uur wordt ons gevraagd het werk even te onderbreken, want de kinderen willen ons een concert aanbieden met zang, dans, ballet, atletiek en bajan muziek (hoog niveau!). Om 17.30 uur hebben we de laatste patiënt geholpen. We eten ’s avonds in een gezellig restaurant, gesponsord door Irena en Nikolaj. Het is wel erg overdadig in onze ogen. Ook Oreg (blinde muziekleraar) is aanwezig voor de gouden omlijsting met zijn gitaar. Veel plezier gemaakt. Om 11 uur gaan we naar
-
-‘huis’ na een goed bestede dag.
+Russisch: ‘Hoe gaat het?’, waarop elk kind antwoordt met: ‘Normaal!’ Tegen 11 uur wordt ons gevraagd het werk even te onderbreken, want de kinderen willen ons een concert aanbieden met zang, dans, ballet, atletiek en bajan muziek (hoog niveau!). Om 17.30 uur hebben we de laatste patiënt geholpen. We eten ’s avonds in een gezellig restaurant, gesponsord door Irena en Nikolaj. Het is wel erg overdadig in onze ogen. Ook Oreg (blinde muziekleraar) is aanwezig voor de gouden omlijsting met zijn gitaar. Veel plezier gemaakt. Om 11 uur gaan we naar ‘huis’ na een goed bestede dag.
 
 **15 oktober​ . Om 7.30 uur komt een busje om ons te brengen naar Essentuki.**
 
-Nemen afscheid van Helena, kinderen en personeel. We krijgen een mooie bedankbrief. Bij aankomst in het Technikum wacht Viktor ons op. In de middag komt ook Anna weer tolken. We werken in een heel geschikte ruimte op een
-
-Centrum voor scholing en revalidatie, met als doelgroep: grote en kleine mensen met een of meer handicaps. Er is een lijst van 80 namen opgesteld; er komen er
+Nemen afscheid van Helena, kinderen en personeel. We krijgen een mooie bedankbrief. Bij aankomst in het Technikum wacht Viktor ons op. In de middag komt ook Anna weer tolken. We werken in een heel geschikte ruimte op een Centrum voor scholing en revalidatie, met als doelgroep: grote en kleine mensen met een of meer handicaps. Er is een lijst van 80 namen opgesteld; er komen er
 
 **90! Verzorging is ook nu weer prima. Overal ontmoeten we een hartelijke**
 
-bejegening en gastvrijheid. “Kom weer gauw terug, want we krijgen hier nooit buitenlanders op bezoek!” We werken bijna aan een stuk door tot 20 uur. Veel mensen kunnen helpen. Het weer blijft prachtig en zacht. Vertrekken naar
-
-Kislovodsk, waar de kinderen ons weer verheugd opwachten. Genieten van de warme douche!
+bejegening en gastvrijheid. “Kom weer gauw terug, want we krijgen hier nooit buitenlanders op bezoek!” We werken bijna aan een stuk door tot 20 uur. Veel mensen kunnen helpen. Het weer blijft prachtig en zacht. Vertrekken naar Kislovodsk, waar de kinderen ons weer verheugd opwachten. Genieten van de warme douche!
 
 **16 oktober​ . Werken vandaag op het ‘Medisch College’, een unicum in de**
 
-Russische Federatie, een opleiding voor visueel gehandicapten in
-
-(para)medische beroepen. Hier worden masseuses en masseurs, fysiotherapeuten enz. gevormd. Er zijn meer dan 200 leerlingen; ze lijken net koks met hun witte mutsen! We kunnen heel wat studenten, ook leerkrachten aan een bril helpen. Circa 100 consulten. We werken van 8.30 – 16.30 uur.
+Russische Federatie, een opleiding voor visueel gehandicapten in (para)medische beroepen. Hier worden masseuses en masseurs, fysiotherapeuten enz. gevormd. Er zijn meer dan 200 leerlingen; ze lijken net koks met hun witte mutsen! We kunnen heel wat studenten, ook leerkrachten aan een bril helpen. Circa 100 consulten. We werken van 8.30 – 16.30 uur.
 
 Daarna gaan we wat winkelen in de stad. Morgen gaan we verder. Stappen niet te laat in bed na een vermoeiende dag!
 
@@ -128,11 +106,7 @@ Na het avondeten worden we bij Viktor afgeleverd. We zingen samen en hij speelt 
 
 **18 oktober​ . Tweede excursiedag. Het is weer prachtig weer. Alexander en Tanja**
 
-sponsoren. Met hun zoon en schoondochter rijden we naar Elbrus, de hoogste berg van Europa (5624 m). Schitterende route. Eten in een chique restaurant. In de loop van de avond zoeken we in Pjatigorsk een paar mooie hooggelegen plekjes op met prachtig uitzicht op de verlichte stad bij nacht. Tegen 21.30 uur komen we weer in Min-Vodi aan. Hebben erg genoten van deze heerlijke rustdag! N.B. Jeroen heeft medische documentatie van Alexander gekregen
-
-(hoge myopie en cataract) en gaat bekijken of hij voor een operatie naar
-
-Nederland kan worden uitgenodigd. “Het kan me niet schelen wat het kost”, liet hij zich ontvallen.
+sponsoren. Met hun zoon en schoondochter rijden we naar Elbrus, de hoogste berg van Europa (5624 m). Schitterende route. Eten in een chique restaurant. In de loop van de avond zoeken we in Pjatigorsk een paar mooie hooggelegen plekjes op met prachtig uitzicht op de verlichte stad bij nacht. Tegen 21.30 uur komen we weer in Min-Vodi aan. Hebben erg genoten van deze heerlijke rustdag! N.B. Jeroen heeft medische documentatie van Alexander gekregen (hoge myopie en cataract) en gaat bekijken of hij voor een operatie naar Nederland kan worden uitgenodigd. “Het kan me niet schelen wat het kost”, liet hij zich ontvallen.
 
 **19 oktober​ . We staan weer om 7 uur op en worden om 8 uur opgehaald om in**
 
@@ -144,12 +118,8 @@ Via een transfer in Moskou, waar we circa 6 uur op de luchthaven doorbrengen, ko
 
 In het totaal hebben wij bijna 850 mensen op ons spreekuur gehad, dat wil zeggen circa 80 consulten per dag! We kunnen dus van een geslaagde missie spreken. Alhoewel we ons werk bedoelen voor de allerarmsten, hebben we toch vrij veel mensen gezien, die moeilijk tot die categorie kunnen worden gerekend.
 
-We moeten er wel van uitgaan, dat ook sponsors, vrienden en kennissen van die en gene dankbaar ‘meeliften’… Schrijnende armoede, zoals we die tegenkomen in Balkanlanden, hebben we gemist. De bevolking schijnt wel te profiteren van de aanwezigheid van bronnen en sanatoria (toerisme). Ook nu weer, zoals in
+We moeten er wel van uitgaan, dat ook sponsors, vrienden en kennissen van die en gene dankbaar ‘meeliften’… Schrijnende armoede, zoals we die tegenkomen in Balkanlanden, hebben we gemist. De bevolking schijnt wel te profiteren van de aanwezigheid van bronnen en sanatoria (toerisme). Ook nu weer, zoals in Kaliningrad, vrij veel operabele patiënten gezien, in hoofdzaak cataract.
 
-Kaliningrad, vrij veel operabele patiënten gezien, in hoofdzaak cataract.
-
-Opvallend is, hoe corrupt de politie is. Regelmatig werden we door die
-
-‘straatrovers’, die wat willen bijverdienen, aangehouden.
+Opvallend is, hoe corrupt de politie is. Regelmatig werden we door die ‘straatrovers’, die wat willen bijverdienen, aangehouden.
 
 Jacques Tuinder

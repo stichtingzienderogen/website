@@ -12,9 +12,7 @@ oud_pdf: 2024/07/2012-2-Roemenie.pdf
 
 Op woensdag 13 juni 2012 vertrokken Leo en Erna Leenders en Hans en Maria van Rijswijk richting Roemenië voor een nieuwe Zienderogen missie.
 
-Bij aankomst in Boekarest om 16.35 werden ze opgewacht door Pastor Flaviu, die hen naar hun onderkomen bracht in Medgidia waar ze ook kennis maken met
-
-Cindy en Pastor Vasilica.
+Bij aankomst in Boekarest om 16.35 werden ze opgewacht door Pastor Flaviu, die hen naar hun onderkomen bracht in Medgidia waar ze ook kennis maken met Cindy en Pastor Vasilica.
 
 Donderdag: Om 6.45 opstaan, ontbijten en om 8.30 naar ons eerste werkadres in Mircea Voda. Hier is de kerk van Pastor Tobias. Alles klaarzetten en met behulp van 2 tolken, Claudio (zeg maar Claus) en Catalin (zeg maar Cata) beide pastor in opleiding en rond de 25 jaar. We hebben tot 14.00u. metingen gedaan, dan inpakken, lunchen en naar het volgende adres in Satu, waar we gewerkt hebben tot 20.00 u. Veel werk en uiteindelijk toch nog veel teleurgestelde mensen achtergelaten (ca 100).
 
@@ -32,15 +30,9 @@ Zaterdag: Vandaag hebben we 166 metingen kunnen doen.
 
 ![](/media/roemenie-2012-2/02.jpg)
 
-Zondag: Om 7.00 opstaan, ontbijten, om 9.45 naar de kerk waar we verwacht worden voor de dienst. Na de lunch worden we opgehaald door Elvis, een vriend van Cindy. Hij heeft ons naar Constanza gereden, daar hebben we aan het strand wat gedronken. In Constanza zien we veel luxe auto’s; de Porsches,
+Zondag: Om 7.00 opstaan, ontbijten, om 9.45 naar de kerk waar we verwacht worden voor de dienst. Na de lunch worden we opgehaald door Elvis, een vriend van Cindy. Hij heeft ons naar Constanza gereden, daar hebben we aan het strand wat gedronken. In Constanza zien we veel luxe auto’s; de Porsches, BMWs en Mercedessen staan daar in overvloed. Het was een ontspannen plezierige middag.
 
-BMWs en Mercedessen staan daar in overvloed. Het was een ontspannen plezierige middag.
-
-Maandag: Om 6.45 op, en om 9.00 beginnen. Vol, vol, vol. Er zijn zelf mensen die wel een bril hebben maar hem wegstoppen en zeggen dat ze de bril van hun man gebruiken of er soms een lenen. Onze gidsen, Simone en Monica, moeten er soms om lachen als ze dit weer moeten vertalen, maar vind het ook niet goed dat ze niet de waarheid spreken. Om 13.00 u naar het huis van Cindy voor de lunch,
-
-Vasilica eet ook mee en vertelt ons wat over de mentaliteit van de diverse typen
-
-Roemenen. Zigeuners Turken en Roemenen. Om 14.00 weer aan het werk tot
+Maandag: Om 6.45 op, en om 9.00 beginnen. Vol, vol, vol. Er zijn zelf mensen die wel een bril hebben maar hem wegstoppen en zeggen dat ze de bril van hun man gebruiken of er soms een lenen. Onze gidsen, Simone en Monica, moeten er soms om lachen als ze dit weer moeten vertalen, maar vind het ook niet goed dat ze niet de waarheid spreken. Om 13.00 u naar het huis van Cindy voor de lunch, Vasilica eet ook mee en vertelt ons wat over de mentaliteit van de diverse typen Roemenen. Zigeuners Turken en Roemenen. Om 14.00 weer aan het werk tot
 
 **18.15. Even gezellig napraten en om 19.30 hebben we de afspraak met Tobias**
 
@@ -54,13 +46,9 @@ Woensdag: Bij het opstaan om 6.45, geen water om te douchen en het toilet door t
 
 Bij de lunch hebben we ons als een stel pubers gedragen met Simone en Monica.
 
-Heerlijk slap geklets en gelachen en (alweer) heerlijk gegeten.Verder van 14.00 tot 17.35 gewerkt en totaal vandaag 160 recepten en we beginnen al iets van de taal te begrijpen sus, stanga, drepta; boven, links, rechts. We eten ’s avonds bij een ander lid van de kerk. Goed geregeld. Morgen gaan we werken in een Turkse kerk. Donderdag: We vertrokken om 8.15 met Ovidio en zijn vrouw Ana naar de
+Heerlijk slap geklets en gelachen en (alweer) heerlijk gegeten.Verder van 14.00 tot 17.35 gewerkt en totaal vandaag 160 recepten en we beginnen al iets van de taal te begrijpen sus, stanga, drepta; boven, links, rechts. We eten ’s avonds bij een ander lid van de kerk. Goed geregeld. Morgen gaan we werken in een Turkse kerk. Donderdag: We vertrokken om 8.15 met Ovidio en zijn vrouw Ana naar de Turkse kerk, helaas was het daar niet zo druk maar van de 65 metingen moeten er wel 40 brillen gemaakt worden. Hopelijk word het morgen weer drukker.
 
-Turkse kerk, helaas was het daar niet zo druk maar van de 65 metingen moeten er wel 40 brillen gemaakt worden. Hopelijk word het morgen weer drukker.
-
-Vrijdag: Om 6.00 opstaan en om 7.30 op weg naar Dobromiro, wederom met
-
-Ana en Ovidio Een prachtige rit door een mooi landschap.Veel zigeuners voor de oogmeting. Hele andere mensen, donkerder van huid. Onze lunch werd een picknick een leuke verrassing van Ana en heel erg lekker.
+Vrijdag: Om 6.00 opstaan en om 7.30 op weg naar Dobromiro, wederom met Ana en Ovidio Een prachtige rit door een mooi landschap.Veel zigeuners voor de oogmeting. Hele andere mensen, donkerder van huid. Onze lunch werd een picknick een leuke verrassing van Ana en heel erg lekker.
 
 We hadden bijna moeite om weer op te breken, maar ja de plicht roept. In het volgende dorp Valeni was de meetruimte niet groot maar wel erg warm en de mensen waren ook niet zo fris.Leo en Hans zijn ook nog op huisbezoek geweest bij een man die niet kon komen omdat er onlangs een been bij hem was afgezet.
 
@@ -74,9 +62,7 @@ Zondag: Om 7.00 op, douchen ontbijten en om 10.00 naar de kerk. Daar worden we d
 
 En natuurlijk heeft Cindy ervoor gezorgd dat er koffertje stond wat wij kunnen gebruiken ipv de gestolen koffer van Hans.
 
-Maandag 25 juni: We vertrekken om 9.30 uit het centrum, uitgezwaaid door
-
-Cindy en Vasilica en om 12.00 heeft Vlaviu ons bij het vliegveld afgezet.Om
+Maandag 25 juni: We vertrekken om 9.30 uit het centrum, uitgezwaaid door Cindy en Vasilica en om 12.00 heeft Vlaviu ons bij het vliegveld afgezet.Om
 
 **16.00 waren wij weer in Nederland terug. Met een goed gevoel over deze**
 

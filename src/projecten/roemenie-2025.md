@@ -18,8 +18,6 @@ Maandag 12 mei, 5:30 uur: vertrek vanaf Schiphol. ​ Ondanks wat overgewicht ve
 
 Bert woont al 32 jaar met zijn vrouw Margriet tussen de Roma. Beiden zijn bevlogen, betrokken en zetten zich met hart en ziel in voor de stichting Pro Romi, om het leven van de Roma-gemeenschap te verbeteren – ieder vanuit hun eigen kracht.
 
-
-
 De eerste meetdag ​ We bezochten vijf verschillende Roma-kampen, die aanvoelden als kleine dorpjes. De eerste aanblik was confronterend: hutjes en huisjes, opgebouwd uit alles wat maar beschikbaar was – veelal met vuilniszakken als materiaal. Onze werkplek lag boven op een heuvel, in een oude directiekeet die dankzij Bert en Margriet door de stichting was neergezet.
 
 ![](/media/roemenie-2025/02.jpg)

@@ -12,8 +12,6 @@ Na een eerste halfjaar met mooie projecten en veel impact, bleef het ook de afge
 
 ## Moldavië – het team is compleet!
 
-
-
 Van 4 t/m 11 oktober reist een enthousiast team van Stichting Zienderogen naar Căprești in Moldavië. De oproep voor vrijwilligers was last minute maar we zijn heel blij dat het door alle betrokken reacties is gelukt een team samen te stellen. In samenwerking met MAX Maakt Mogelijk gaan Ellen, Tom, Nelleke, Bas en Eise aan de slag bij Huize Vera, een verzorgingshuis voor ouderen.
 
 Het doel is om zoveel mogelijk bewoners te onderzoeken en hen waar mogelijk te helpen aan een passende bril. Ondertussen werken we ook verder aan de oogzorg in Moldavië. Tijdens een recent bezoek aan het Florești ziekenhuis is de eerder door Zienderogen geregelde IOLmaster officieel in gebruik genomen. Daarnaast is een nieuwe refractie-unit door Stichting Zienderogen aan het ziekenhuis geschonken.

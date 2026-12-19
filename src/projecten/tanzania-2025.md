@@ -11,8 +11,6 @@ oud_pdf: 2026/11/Reisverslag-Zienderogen-Tanzania_2025.pdf
 
 ## Introductie
 
-
-
 Vrijdag 27 juni vertrokken Astrid, Veerle, Ellen, Koen en Marije vanaf Schiphol richting Tanzania. Een kleine chaos bij het inchecken van de koffers maar snel door de douane. Na een beetje turbulente vlucht met wat lekkage komen we in het donker aan op Kilimanjaro airport. Helaas gaat de aankomst in Tanzania wat minder soepel dan gehoopt. Na ruim twee uur bij de douane moeten we tachtig leesbrillen en een pasdoos achterlaten, omdat deze onder medische hulpmiddelen vallen. De rest van de meegenomen brillen komt er gelukkig ongezien doorheen. Daarna brengt onze driver Emanuel ons naar het hotel in Arusha.
 
 ## De reis naar Haydom

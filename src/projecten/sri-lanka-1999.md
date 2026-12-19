@@ -10,13 +10,7 @@ oud_pdf: 2024/07/1999-Sri-Lanka.pdf
 
 **In samenwerking met stichting Wilde Ganzen en Kringloopwinkel Heemskerk werd 148.000 gulden bijeengehaald om te kunnen beginnen met de bouw van een internaat voor de blinde kinderen in Batticaloa**
 
-
-
-Zienderogen in de Media – Spoedige bouw blinden internaat
-
-Sri Lanka
-
-HEEMSKERK – Binnen enkele maanden kan worden begonnen met de bouw van een schoolinternaat voor blinde kinderen in Batticaloa op Sri Lanka. Die verwachting sprak voorzitter Jacques Tuinder gistermiddag uit. Hij kreeg in het raadhuis van Heemskerk een bedrag van 148.000 gulden uitgereikt door een vertegenwoordigster van de nationale actie Wilde Ganzen.
+Zienderogen in de Media – Spoedige bouw blinden internaat Sri Lanka HEEMSKERK – Binnen enkele maanden kan worden begonnen met de bouw van een schoolinternaat voor blinde kinderen in Batticaloa op Sri Lanka. Die verwachting sprak voorzitter Jacques Tuinder gistermiddag uit. Hij kreeg in het raadhuis van Heemskerk een bedrag van 148.000 gulden uitgereikt door een vertegenwoordigster van de nationale actie Wilde Ganzen.
 
 Het bedrag werd gesymboliseerd door een cheque van 140.000 gulden en een taart met opschrift 8.000 gulden.
 
@@ -24,13 +18,7 @@ De Wilde Ganzen, een initiatief van de gezamenlijke kerken, vestigt iedere week 
 
 Deze Heemskerkse stichting zet zich sinds 1966 in voor de verbetering van het lot van blinden en slechtzienden in met name de derde wereld.
 
-In de al 25 jaar bekende televisiespotjes van de Ikon werd deze keer het doel van
-
-Zienderogen belicht, gevolgd door de oproep hiervoor een bedrag te storten ten name van Wilde Ganzen. Bovendien werd in Heemskerk een oecumenische
-
-Ikon-kerkdienst gehouden en werd daar begin februari huis-aan-huis voor
-
-Zienderogen gecollecteerd.
+In de al 25 jaar bekende televisiespotjes van de Ikon werd deze keer het doel van Zienderogen belicht, gevolgd door de oproep hiervoor een bedrag te storten ten name van Wilde Ganzen. Bovendien werd in Heemskerk een oecumenische Ikon-kerkdienst gehouden en werd daar begin februari huis-aan-huis voor Zienderogen gecollecteerd.
 
 Omdat bovendien Kringloopwinkel Heemskerk een forse duit in het zakje deed en een deel van de uit de actie verkregen gelden door Wilde Ganzen nog eens verdubbeld, kon voorzitter Tuinder gisteren een forse cheque in ontvangst nemen. Ellen de Paul van Wilde Ganzen verduidelijkte: “Een actie die 40 mille oplevert, vinden we al heel wat. Dus laat staan als het ruim een ton meer wordt”.
 

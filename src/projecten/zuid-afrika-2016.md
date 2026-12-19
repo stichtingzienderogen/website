@@ -12,29 +12,21 @@ Sinds 2006 werkt stichting Masechaba Nederland samen met stichting Masechaba Zui
 
 Stichting Masechaba Nederland en Stichting Masechaba Zuid-Afrika zijn zeer erkentelijk dat Bas, Betul, Linda en Peter zich gaat inzetten om de kinderen in Bethlehem te helpen en optometrisch te controleren door oogonderzoeken te verrichten. Er worden ongeveer 1000 tot 1500 kinderen verwacht.
 
-
-
 **Op uitnodiging van stichting MaseChaba zijn wij Betül, Bas, Peter en Linda**
 
 **voor 10 dagen afgereisd naar Zuid-Afrika (Bethlehem). Stichting**
 
 MaseChaba zet zich onder leiding van Bert Koopman in voor kansarme en veelal met HIV geïnfecteerde (wees)kinderen. Tijdens deze missie hebben wij oogmetingen verricht in Maluti Hoogland Skool, wat een school is voor arme en moeilijk lerende kinderen. In de 10 dagen tijd hebben wij in totaal 1179 kinderen en volwassenen uit de omgeving gescreend, waarvan 170 een bril hebben gekregen en ook nog veel een kant en klare leesbril hebben ontvangen.
 
-Op 29 mei spreken wij om 07.30 uur af op Schiphol. Na een voorspoedige vlucht landen we om 21.30 uur in Johannesburg. Hier worden wij opgehaald door
+Op 29 mei spreken wij om 07.30 uur af op Schiphol. Na een voorspoedige vlucht landen we om 21.30 uur in Johannesburg. Hier worden wij opgehaald door Graham, die ook betrokken is bij het project. Na een autorit van 3 uur komen we aan in Bethlehem, waarbij wij ontzettend goed worden ontvangen in het gasthuis van de Maluti Hoogland Skool.
 
-Graham, die ook betrokken is bij het project. Na een autorit van 3 uur komen we aan in Bethlehem, waarbij wij ontzettend goed worden ontvangen in het gasthuis van de Maluti Hoogland Skool.
-
-De eerste ochtend komen we om 09.00 uur samen met de docenten van de
-
-Maluti Hoogland Skool om het programma te bespreken en beginnen we met het opstarten. Dankzij stichting MaseChaba hebben wij op deze school beschikking tot een oogmeet unit met een spleetlamp en een foropter. Ook zetten wij een andere kamer klaar waar de autorefractor staat, de monturen worden geplaatst en de visusmetingen en refracties plaatsvinden. Hierna beginnen we met de eerste metingen. Veel kinderen spreken Zuid-Afrikaans en Engels, maar ook hebben wij tolken voor kinderen die Sesotho spreken. Het was moeilijk om te zien hoe slecht sommige kinderen het hadden en dat er een groot contrast was tussen de kinderen. Zo hadden sommige kinderen een smartphone terwijl een deel zonder schoenen kwam. De eerste dag hebben wij al veel kinderen gezien met een hoge hypermetropie (van +8 tot +10) en ook hoge cilinders kwamen veel voor.
+De eerste ochtend komen we om 09.00 uur samen met de docenten van de Maluti Hoogland Skool om het programma te bespreken en beginnen we met het opstarten. Dankzij stichting MaseChaba hebben wij op deze school beschikking tot een oogmeet unit met een spleetlamp en een foropter. Ook zetten wij een andere kamer klaar waar de autorefractor staat, de monturen worden geplaatst en de visusmetingen en refracties plaatsvinden. Hierna beginnen we met de eerste metingen. Veel kinderen spreken Zuid-Afrikaans en Engels, maar ook hebben wij tolken voor kinderen die Sesotho spreken. Het was moeilijk om te zien hoe slecht sommige kinderen het hadden en dat er een groot contrast was tussen de kinderen. Zo hadden sommige kinderen een smartphone terwijl een deel zonder schoenen kwam. De eerste dag hebben wij al veel kinderen gezien met een hoge hypermetropie (van +8 tot +10) en ook hoge cilinders kwamen veel voor.
 
 ![](/media/zuid-afrika-2016/02.jpg)
 
 De tweede dag (dinsdag)
 
-beginnen we om 07.30 uur met de weekopening op de Maluti Hoogland
-
-Skool. Hierbij verzamelen alle kinderen in een grote zaal met een podium, waarbij de directeur (Piet)
+beginnen we om 07.30 uur met de weekopening op de Maluti Hoogland Skool. Hierbij verzamelen alle kinderen in een grote zaal met een podium, waarbij de directeur (Piet)
 
 de kinderen toespreekt over hoe zij met elkaar om moeten gaan. Deze week staat pesten onder de aandacht, wat is aangegeven met rode linten die door het schoolgebouw hangen.
 
@@ -50,13 +42,9 @@ De kinderen die een amblyopie hadden en nog in de leeftijd waren dat ze behandel
 
 Ook waren er volwassenen waarvan het netvlies was aangetast door de HIV.
 
-Zaterdagochtend ontvingen wij volwassenen uit het verzorgingshuis. Ook hun hebben wij veelal kunnen helpen met een bril of oogdruppels. Dezelfde middag hadden wij Clarens bezocht. Dit is een klein plaatsje, ongeveer 30 km van
+Zaterdagochtend ontvingen wij volwassenen uit het verzorgingshuis. Ook hun hebben wij veelal kunnen helpen met een bril of oogdruppels. Dezelfde middag hadden wij Clarens bezocht. Dit is een klein plaatsje, ongeveer 30 km van Betlehem waar je voornamelijk souvenirtjes kunt kopen. Op Zondag hadden wij een vrije dag en zijn wij met het personeel van de school wezen ‘braaien’. Hierna hebben we een mooie wandeltocht gemaakt in de Golden Gate, met een ontzettend mooie uitzicht.
 
-Betlehem waar je voornamelijk souvenirtjes kunt kopen. Op Zondag hadden wij een vrije dag en zijn wij met het personeel van de school wezen ‘braaien’. Hierna hebben we een mooie wandeltocht gemaakt in de Golden Gate, met een ontzettend mooie uitzicht.
-
-Maandag hebben wij voornamelijk de laatste kinderen van de Maluti Hoogland
-
-Skool gescreend. Ook zagen wij een meisje bij met albinisme. De visus was erg slecht, maar we hebben het toch iets beter kunnen maken met een bril en een zonnebril. De volgende dag zagen wij de kinderen van de MaseChaba day care.
+Maandag hebben wij voornamelijk de laatste kinderen van de Maluti Hoogland Skool gescreend. Ook zagen wij een meisje bij met albinisme. De visus was erg slecht, maar we hebben het toch iets beter kunnen maken met een bril en een zonnebril. De volgende dag zagen wij de kinderen van de MaseChaba day care.
 
 De leeftijd lag hierbij tussen de 3 en 6 jaar. De aankomende dagen hebben wij nog veel kinderen gezien uit de verschillende Farm Schools uit de omgeving, weeshuizen en ook weer volwassenen. Er waren hierbij veel kinderen met een nystagmus, trauma’s uit het verleden en weer hoge refractie-afwijkingen. Het was erg mooi om te zien hoe de reactie van de kinderen was wanneer wij de juiste sterkte in de pasbril zetten.
 

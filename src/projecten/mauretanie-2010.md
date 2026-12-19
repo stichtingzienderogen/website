@@ -10,15 +10,9 @@ oud_pdf: 2024/07/2010-Mauretanie.pdf
 
 **In een tijdbestek van 11 dagen hebben vier opticiens en een oogarts vele mensen gezien. Zij hebben er kennis gemaakt met wat ik wel eens benoem als B O A, zeg maar ‘onheilige drie-eenheid’, namelijk blindheid, ongeletterdheid en armoede. Nog niet eerder hebben onze mensen gewerkt in een land, waar haast niemand kan lezen en schrijven.**
 
+Met een groep van 6 personen zijnde: George de Jong, John Moen, Tom Bakx, Leo en Erna Leenders en Aliou Tandia.
 
-
-Met een groep van 6 personen zijnde: George de Jong, John Moen, Tom Bakx,
-
-Leo en Erna Leenders en Aliou Tandia.
-
-Mauretanië: 3 miljoen inwoners, daarvan wonen er 1 miljoen in de hoofdstad
-
-Nouakchott. Er zijn veel vluchtelingenkampen en sloppenwijken.
+Mauretanië: 3 miljoen inwoners, daarvan wonen er 1 miljoen in de hoofdstad Nouakchott. Er zijn veel vluchtelingenkampen en sloppenwijken.
 
 Nouakchott: Wat een drukte! Wie is wie en wie komt ons ophalen? Ze lijken allemaal zoveel op elkaar. En iedereen wil onze koffers dragen. Dan ziet Aliou kennissen staan (Aliou woont in Nederland, maar is geboren in Mauretanië) en gaan we handjes schudden en kennis maken. Een leuk en warm welkom! We worden naar buiten geloosd en onze koffers worden in de 3 auto`s geladen.
 
@@ -26,11 +20,7 @@ Vrijdag 5 maart:
 
 De wekker gaat om 06.30 uur en om 07.00 uur ontbijten we gezellig samen.
 
-Eerst een anti-malaria pilletje (hebben trouwens geen mug gezien!) en op naar onze eerste missie. Het is ongeveer 10 minuutjes rijden en het staat en ligt
-
-“zwart” van de mensen. Het is warm, stoffig en iedereen draagt lange jurken
-
-(zowel mannen als vrouwen). De jeugd is vaak gekleed in gewone Europese kledij. In het begin is het een beetje hectisch. Alles moet uitgepakt worden:
+Eerst een anti-malaria pilletje (hebben trouwens geen mug gezien!) en op naar onze eerste missie. Het is ongeveer 10 minuutjes rijden en het staat en ligt “zwart” van de mensen. Het is warm, stoffig en iedereen draagt lange jurken (zowel mannen als vrouwen). De jeugd is vaak gekleed in gewone Europese kledij. In het begin is het een beetje hectisch. Alles moet uitgepakt worden:
 
 brillen sorteren, apparatuur installeren en kijken of er stroom is!? Iedereen wil helpen, hoeveel mensen er wel niet rondlopen… We laten ze stoelen en tafels aan sjouwen, dozen openmaken, goeie lampen in het plafond draaien, mensen uitkiezen die alles noteren, etc. En dan kan het beginnen. Georg en John werken in een kamer en Leo en Erna in een andere kamer. Tom (oogarts) gaat telkens bij iedereen kijken hoe het met de ogen gesteld is.
 
@@ -38,7 +28,9 @@ Soms kunnen we helemaal niets doen en verwijst hij de mensen met onder andere ca
 
 Wat komen er veel oogziektes voor in dit warme, arme, droge en zanderige, stoffige land! Ook de slechte hygiëne is daar debet aan. Bijna iedereen heeft last van “scratched eyes”! Tom heeft het er maar wat druk mee. Maar wij ook: eerst de autorefractometer, dan uitleggen hoe het werkt, dan de test en dan (indien nodig) het montuur uitzoeken.
 
-Avec le doigt… en haut… en bas… droi… gauche… seulement le cadre… Tjonge… tjonge… Niet iedereen spreekt Frans, dus onze tolk moest weer iemand anders zoeken die dat dan weer kon vertalen. Maar we hadden resultaat en boekten die eerste dag ruim 200 oogmetingen!
+Avec le doigt… en haut… en bas… droi… gauche… seulement le cadre… Tjonge…
+
+tjonge… Niet iedereen spreekt Frans, dus onze tolk moest weer iemand anders zoeken die dat dan weer kon vertalen. Maar we hadden resultaat en boekten die eerste dag ruim 200 oogmetingen!
 
 Gewerkt tot ongeveer 19.30 uur en wat een hitte! Buiten stonden nog veel mensen te wachten, maar wij zijn op, Morgen weer een dag. Even opfrissen en dan met de auto naar een kennis van Aliou die een restaurant heeft.
 
@@ -52,9 +44,7 @@ Tom heeft vanmiddag een oog operatie gedaan: Een meisje had erg veel last van ee
 
 Tom heeft verder geen operaties gedaan ivm de hygiëne! Maar dit was voor ons wel leuk om te zien.
 
-Eventjes tussen de middag eten bij broer van Aliou en werken tot 19.00 uur. ’s
-
-Avonds werd er eten gebracht door (alweer) de broer van Aliou en rond
+Eventjes tussen de middag eten bij broer van Aliou en werken tot 19.00 uur. ’s Avonds werd er eten gebracht door (alweer) de broer van Aliou en rond
 
 **23.00uur gingen we uitgeput naar bed. ’s Nachts koelt het af naar ongeveer 26**
 
@@ -72,21 +62,15 @@ kan kopen. Het is superheet buiten, zo’n 45 graden; ik kan op mijn slippers bi
 
 We hebben hier nauwelijks bereik met onze mobiele telefoon en ’s nachts koelt het bijna niet af. Gauw even onze koffers in ons appartement zetten (ziet er trouwens erg luxe uit). En dan een sandwich eten. Erg lekker. En dan ons lekker koud pilsje. Dit hebben we zelf meegebracht omdat bier hier niet te krijgen is.
 
-Trouwens in heel Mauretanië is alcohol moeilijk verkrijgbaar omdat het een
+Trouwens in heel Mauretanië is alcohol moeilijk verkrijgbaar omdat het een Islamitisch land is.
 
-Islamitisch land is.
-
-Dinsdag 9 maart: Ontbijt om 08.00 uur, daarna gaan we naar de gouverneur van
-
-“direction régionale de l’action sanitaire”. Hij vertelt dat hij erg blij is met onze komst en hoopt dat we veel mensen kunnen helpen. Het is een gebied van
+Dinsdag 9 maart: Ontbijt om 08.00 uur, daarna gaan we naar de gouverneur van “direction régionale de l’action sanitaire”. Hij vertelt dat hij erg blij is met onze komst en hoopt dat we veel mensen kunnen helpen. Het is een gebied van
 
 **300.000 mensen, waar geen oogartsen en geen opticiens zijn. Dus er is een**
 
 hoop werk te doen. We gaan te voet naar de ruimte waar we gaan werken.
 
-Ontzettend veel mensen zitten al te wachten. We gaan alles weer uitpakken en opstellen. Het is wel warm en ontzettend stoffig, omdat alles tegenover elkaar open staat. We werken met z’n vijven in één ruimte. Tom ziet veel mensen met cataract en vaak (zelfs na een operatie) is de visus erg slecht. We zien veel
-
-Arabieren, die vroeger vaak als slaaf bij de soldaten werkten. Veel armoede.
+Ontzettend veel mensen zitten al te wachten. We gaan alles weer uitpakken en opstellen. Het is wel warm en ontzettend stoffig, omdat alles tegenover elkaar open staat. We werken met z’n vijven in één ruimte. Tom ziet veel mensen met cataract en vaak (zelfs na een operatie) is de visus erg slecht. We zien veel Arabieren, die vroeger vaak als slaaf bij de soldaten werkten. Veel armoede.
 
 Rond 11 uur krijgen we te horen dat we naar de gouverneur moeten komen.
 
@@ -98,17 +82,13 @@ Woensdag 10 maart: Ontbijt, weer buiten om 07.30 uur. Aliou krijgt een telefoont
 
 Donderdag 11 maart: Laatste dag van de oogmetingen hier in Kaedi. Om 8.30 uur naar het ziekenhuis. Het staat barstensvol. Niet te geloven! Het is de laatste dag en iedereen wil heel erg graag een oogmeting hebben. Onze eerste klant lag buiten in een hoekje te slapen. Arabier van 66 jaar. Hij ziet niets en we kunnen hem ook niet helpen; enorme staar. Wat een armoede.
 
-Wat een toestanden buiten; Iedereen staat te schreeuwen. Als het zo doorgaat en ze de mensen niet stil krijgen, dan dreigen we te stoppen. Zo kunnen we niet werken. Dat helpt; langzaam is de rust een beetje wedergekeerd. Om 18.15uur helpen we een vrouwtje wat al vanaf 05.30uur had zitten wachten. Ze was doof en hoorde haar nummer niet afroepen. We helpen haar aan een leesbril van
-
-+2.00 en als dank krijgen we a very big smile.
+Wat een toestanden buiten; Iedereen staat te schreeuwen. Als het zo doorgaat en ze de mensen niet stil krijgen, dan dreigen we te stoppen. Zo kunnen we niet werken. Dat helpt; langzaam is de rust een beetje wedergekeerd. Om 18.15uur helpen we een vrouwtje wat al vanaf 05.30uur had zitten wachten. Ze was doof en hoorde haar nummer niet afroepen. We helpen haar aan een leesbril van +2.00 en als dank krijgen we a very big smile.
 
 Zaterdag 13 maart: Ontbijt 08.30uur en daarna kwam de technisch oogheelkundig assistent (Dhr N’Gaide), aan wie we een pasdoos en topsterktemeter kado doen. Hij is hier zeer blij mee en hoopt het veel te kunnen gebruiken.
 
 Daarna brengen we een bezoek aan het oogheelkundig centrum. Dit ziet er perfect uit en men opereert hier elke dag zo’n 20 mensen gratis. Men heeft 2 chirurgen in dienst. Tom denkt erover om in de toekomst mensen uit Kaedi hier naar toe te halen en dan in dit centrum te opereren.
 
-Om ongeveer 21.30 rijden we met 3 auto’s naar het vliegveld. Bij inchecken op het vliegveld hebben we een overgewicht van 4 kilo. 2 kg is toegestaan, dus we hebben het over 500 gram per persoon! “We have worked free for the people of
-
-Mauretanië and now you asked us to pay for this 2 kg? No way. Never!”
+Om ongeveer 21.30 rijden we met 3 auto’s naar het vliegveld. Bij inchecken op het vliegveld hebben we een overgewicht van 4 kilo. 2 kg is toegestaan, dus we hebben het over 500 gram per persoon! “We have worked free for the people of Mauretanië and now you asked us to pay for this 2 kg? No way. Never!”
 
 Uiteindelijk betalen we niet en hebben we maar amper tijd om ons vliegtuig te halen. Vertrek 23.45uur; goede vluchten.
 

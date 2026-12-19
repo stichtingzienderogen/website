@@ -10,15 +10,11 @@ oud_pdf: 2024/07/2011-Gambia.pdf
 
 **Gambia, officieel de Republiek Gambia, is een land in Afrika dat grenst aan Senegal en de Atlantische Oceaan. Sinds vorig jaar is er contact tussen Stichting Rosette en Stichting Zienderogen. Uit dit contact is een missieplan ontstaan om vele mensen in Serrakunda (en omgeving) te kunnen helpen. Het team zal bestaan uit 4 opticiens en 1 oogarts.!**
 
-
-
 ## Gambia is een erg arm land waar 62% van de bevolking onder
 
 ## de armoedegrens leeft
 
-Het team bestond uit Jeroen Schoorl (oogarts), de opticiens-echtparen Hans en
-
-Maria van Rijswijk en Leo en Erna Leenders.
+Het team bestond uit Jeroen Schoorl (oogarts), de opticiens-echtparen Hans en Maria van Rijswijk en Leo en Erna Leenders.
 
 **Gambia is een erg arm land waar 62% van de bevolking onder de**
 
@@ -30,7 +26,9 @@ Maria van Rijswijk en Leo en Erna Leenders.
 
 De start was een beetje moeilijk: geen Gambiaans geld, want de pinautomaat was leeg! Dan maar aan een ober vragen of hij kan wisselen. En niemand om ons op te halen… gebeld naar Mamout. Hij had geen auto? Maar hij komt… wanneer?
 
-De ober had medelijden met ons en belde Mamout weer. Hij was onderweg… maar morgen is het hier feest en hij zat vast op de weg! Na ongeveer twee uur arriveert Mamout op de luchthaven. Eindelijk!
+De ober had medelijden met ons en belde Mamout weer. Hij was onderweg…
+
+maar morgen is het hier feest en hij zat vast op de weg! Na ongeveer twee uur arriveert Mamout op de luchthaven. Eindelijk!
 
 Om 9.00 uur komen ze ons ophalen. Zijn erg benieuwd of er vandaag veel mensen komen (het is immers nog steeds Islamitisch feest)! Allereerst onze pasdozen, autorefractor en dergelijke plaatsen en om 10.00 uur starten we. Het loopt lekker. Ondertussen komt er ook een journalist van de plaatselijke krant, die een stukje over ons wil schrijven, maar natuurlijk wil hij ook een zonnebril. De vergeten lunch wordt om 16.00 uur gebracht: rijst, ram en cola. We stoppen om
 
@@ -58,9 +56,7 @@ Vlug alles opbouwen, zodat we kunnen beginnen. Het is enorm druk en af en toe mo
 
 Vandaag 72 oogmetingen gedaan.
 
-Daarna zijn we met Mustapha richting Senegal gereden. Bij de douane hebben we de mensen uitgenodigd om naar Jiboro te komen voor een oogmeting. In
-
-Senegal zijn we vrijwel meteen omgedraaid en weer terug naar Gambia gereden.
+Daarna zijn we met Mustapha richting Senegal gereden. Bij de douane hebben we de mensen uitgenodigd om naar Jiboro te komen voor een oogmeting. In Senegal zijn we vrijwel meteen omgedraaid en weer terug naar Gambia gereden.
 
 Het is hier namelijk te gevaarlijk om rond te rijden vanwege de rebellen!
 

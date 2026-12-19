@@ -8,13 +8,7 @@ hoofdfoto: /media/marokko-2010/01.jpg
 oud_pdf: 2024/07/2010-Marokko.pdf
 ---
 
-Van woensdag 14 tot vrijdag 23 juli 2010 trokken twee optiekers met een medewerker naar Oujda (Marokko) om de nodige zien zorg te verlenen aan mensen die het niet kunnen betalen in het gewone circuit. Het betreft hier Johan
-
-Hoet uit België en Marjolein Sprangers uit Nederland. Samen met Laurent
-
-Nouwen en met behulp van plaatselijke tolken hebben zij 560 mensen gezien, oogmetingen verricht, brillen uitgedeeld of voorschriften klaargemaakt. We laten
-
-Johan Hoet aan het woord:
+Van woensdag 14 tot vrijdag 23 juli 2010 trokken twee optiekers met een medewerker naar Oujda (Marokko) om de nodige zien zorg te verlenen aan mensen die het niet kunnen betalen in het gewone circuit. Het betreft hier Johan Hoet uit België en Marjolein Sprangers uit Nederland. Samen met Laurent Nouwen en met behulp van plaatselijke tolken hebben zij 560 mensen gezien, oogmetingen verricht, brillen uitgedeeld of voorschriften klaargemaakt. We laten Johan Hoet aan het woord:
 
 In tegenstelling met de vorige missie in Rusland zagen we nu meer gewone mensen. Velen konden we helpen met voorgemonteerde leesbrillen, anderen moesten we een bril voorschrijven. We hadden deze keer minder mensen met
 

@@ -2,7 +2,7 @@
 titel: "Filipijnen 2024"
 land: "Filipijnen"
 regio: "Azië"
-datum: 2025-06-19
+datum: 2024-01-01
 samenvatting: "Op 8 maart 2024, in alle vroegte, stond er een team klaar om op missie te gaan naar de Filipijnen. Ik voel me ontzettend bevoorrecht om onderdeel uit te maken van dit team."
 hoofdfoto: /media/filipijnen-2024/01.jpg
 oud_pdf: 2024/07/Missie-Filipijnen-2024-Zienderogen.pdf
@@ -17,7 +17,7 @@ Bovendien weet je nooit helemaal wat je kan verwachten: je moet je flexibel en o
 
 ![](/media/filipijnen-2024/04.jpg)
 
-Er zijn 454 brillen op recept verstrekt. Dat waren meestal alleen vertebrillen, maar soms ook een verteen leesbril. We hebben soms ook brillen voorgeschreven bij lagere sterktes, omdat mensen een pterygium ontwikkelde. Een bril beschermt, door het UV-filter in de glazen, het oog tegen verdere groei hiervan. Ook hebben we veel mensen met ver gevorderd staar gezien. Dan kan je het een klein beetje beter maken, maar die mensen hebben dan alsnog maar een visus van 0,2. Een paar verhalen zullen me altijd bijblijven. Zoals een jong meisje, dat schuchter binnenkwam. Pas toen we bij de – 10.00 (!) kwamen, brak er een glimlach door. Of de jongen die een bril had met ongeveer S8.00. Die was alleen twee jaar geleden kapot gegaan en hij had geen geld om een nieuwe te kopen. Ook zijn broertje met rond de -6.00 hebben we aan een bril en een heldere toekomst kunnen helpen.
+Er zijn 454 brillen op recept verstrekt. Dat waren meestal alleen vertebrillen, maar soms ook een verteen leesbril. We hebben soms ook brillen voorgeschreven bij lagere sterktes, omdat mensen een pterygium ontwikkelde. Een bril beschermt, door het UV-filter in de glazen, het oog tegen verdere groei hiervan. Ook hebben we veel mensen met ver gevorderd staar gezien. Dan kan je het een klein beetje beter maken, maar die mensen hebben dan alsnog maar een visus van 0,2. Een paar verhalen zullen me altijd bijblijven. Zoals een jong meisje, dat schuchter binnenkwam. Pas toen we bij de – 10.00 (!) kwamen, brak er een glimlach door. Of de jongen die een bril had met ongeveer S- 8.00. Die was alleen twee jaar geleden kapot gegaan en hij had geen geld om een nieuwe te kopen. Ook zijn broertje met rond de -6.00 hebben we aan een bril en een heldere toekomst kunnen helpen.
 
 ![](/media/filipijnen-2024/05.jpg)
 

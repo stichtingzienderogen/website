@@ -16,13 +16,7 @@ Sinds 2016 gaat ieder jaar een team van optometristen van Zienderogen en oogarts
 
 Helemaal in het noorden van Haïti, in Passe Catabois staat een ziekenhuis gebouwd en gerund door twee Nederlanders: Rob, de manager en Annemarie, de tropenarts. We mogen tijdens de missie gebruik maken van de operatiekamer van dit ziekenhuis. Op het terrein staat ook een "lege" zee container die wij tijdelijk ombouwen tot een poli oogheelkunde.
 
-Dit jaar bestond het team uit negen vrijwillige professionals: de optometristen
-
-Willemijn Stam, Gerben Sinke en Inge Levels en de oogartsen Jos Rademakers,
-
-Cathrien Eggink, Mauk Tilanus, Hans Lemij en Ramon van Huet en
-
-Voor het eerst was er dit jaar een coassistent bij: Suzanne le Coultre deed haar oogheelkundige stage bij ons in Haïti.
+Dit jaar bestond het team uit negen vrijwillige professionals: de optometristen Willemijn Stam, Gerben Sinke en Inge Levels en de oogartsen Jos Rademakers, Cathrien Eggink, Mauk Tilanus, Hans Lemij en Ramon van Huet en Voor het eerst was er dit jaar een coassistent bij: Suzanne le Coultre deed haar oogheelkundige stage bij ons in Haïti.
 
 Lourens Noppe, die als tropenarts in Passe Catabois werkt, heeft zich in twee jaar helemaal ingewerkt in de oogheelkunde en doet elke week een oogheelkundig spreekuur. Hij was dus eigenlijk het 10e lied van het oog team
 
@@ -34,11 +28,7 @@ Omdat het een jaarlijks terugkerende missie is, (voor een reis verslag zie versl
 
 omstandigheden waarin we dit jaar werkten waren hetzelfde als vorig jaar maar het team was groter en de apparatuur uitgebreider. Dit jaar lag de focus op vier punten:
 
-· Meer en betere optometrische onderzoeken
-
-· Betere behandelingen voor glaucoom
-
-· Meer en betere cataract (staar) operaties.
+· Meer en betere optometrische onderzoeken · Betere behandelingen voor glaucoom · Meer en betere cataract (staar) operaties.
 
 · Het opstarten van een samenwerkingsverband met de bestaande optometrie en oogheelkunde in Haïti zelf.
 
@@ -50,13 +40,9 @@ Ze zei er dan meteen achteraan: dus niet in het midden! Hier moesten de mensen e
 
 Daarbij legde ze ook uit dat erg slechtziende mensen waarschijnlijk alleen een gat in het midden zien.
 
-Op onze oogpoli) werd de anamnese afgenomen door Rob, de manager van het ziekenhuis. We hebben dit jaar een lijst opgesteld met wat hij moet vragen aan de mensen. Dit omdat Rob zelf geen medische kennis of achtergrond heeft. Ook dit , het afnemen van de anamnese, verliep beter dan afgelopen jaren
+Op onze oogpoli) werd de anamnese afgenomen door Rob, de manager van het ziekenhuis. We hebben dit jaar een lijst opgesteld met wat hij moet vragen aan de mensen. Dit omdat Rob zelf geen medische kennis of achtergrond heeft. Ook dit , het afnemen van de anamnese, verliep beter dan afgelopen jaren Hierna bepaalde Suus, de co-assistent, met de auto-refractometer de oogsterkte, de oogdruk met de gesponsorde Icare tonometer door Coopervision en de pupilreacties.
 
-Hierna bepaalde Suus, de co-assistent, met de auto-refractometer de oogsterkte, de oogdruk met de gesponsorde Icare tonometer door Coopervision en de pupilreacties.
-
-De optometristen Willemijn, Gerben en Inge zaten met drieën naast elkaar en bepaalden de visus, de refractieafwijking veraf en nabij, eventuele covertest
-
-(oogsamenwerking), deden fundoscopie (het netvlies bekijken) en onderzoek met de handspleetlamp (een microscoop waarmee je het voorste deel van het oog kan bekijken).
+De optometristen Willemijn, Gerben en Inge zaten met drieën naast elkaar en bepaalden de visus, de refractieafwijking veraf en nabij, eventuele covertest (oogsamenwerking), deden fundoscopie (het netvlies bekijken) en onderzoek met de handspleetlamp (een microscoop waarmee je het voorste deel van het oog kan bekijken).
 
 Als dat nodig was, kregen de mensen een bril voorgeschreven. Was er meer onderzoek nodig b.v. bij glaucoom of cataract, dan kregen de patiënten pupilverwijdende druppels en werden zij ook gezien door de oogarts voor verdere diagnose en behandeling.
 
@@ -88,9 +74,7 @@ Hans Lemij heeft Laser Vision bereid gevonden aan ons project een SLT/Yag laser 
 
 Inmiddels is het apparaat in Nederland gerepareerd en staat hij weer in de container om terug naar Haïti te gaan.
 
-Hans Lemij had ook vier zogenoemde ‘Baerveldt protheses’ uit het
-
-Oogziekenhuis in Rotterdam meegenomen en ook geïmplanteerd. Deze protheses zorgen ervoor dat het oogkamervocht door een soort ventieltje onder het slijmvlies van het oog loopt waardoor de oogdruk omlaag gaat.
+Hans Lemij had ook vier zogenoemde ‘Baerveldt protheses’ uit het Oogziekenhuis in Rotterdam meegenomen en ook geïmplanteerd. Deze protheses zorgen ervoor dat het oogkamervocht door een soort ventieltje onder het slijmvlies van het oog loopt waardoor de oogdruk omlaag gaat.
 
 Al met al een hele mooie stap voorwaarts in de wereld van glaucoom!
 
@@ -104,17 +88,13 @@ Om cataractoperaties te kunnen doen hadden we een phaco-emulsificatie machine me
 
 Helaas bleek dit apparaat onvoldoende krachtig voor de zeer moeilijk te opereren staar van deze mensen. Daarom ondergingen de meeste staar patiënten toch de extracapsulaire techniek.
 
-In totaal waren er 143 patiënten met cataract, 55 daarvan werden geopereerd
-
-Hopelijk lukt het volgend jaar wel om de phaco goed te kunnen gebruiken zodat we meer operaties uit kunnen voeren.
+In totaal waren er 143 patiënten met cataract, 55 daarvan werden geopereerd Hopelijk lukt het volgend jaar wel om de phaco goed te kunnen gebruiken zodat we meer operaties uit kunnen voeren.
 
 **Samenwerking met oogzorg in Haïti zelf**
 
 Het zou natuurlijk mooi zijn als we het werk dat wij doen uiteindelijk kunnen overdragen aan de mensen in Haïti zelf. Dit klinkt misschien als een utopie, maar wie niet waagt, wie niet wint. En je komt verder met een toekomstdoel voor ogen.
 
-Net zoals Optometrie zich in Nederland nog altijd verder verandert, ontwikkelt
-
-Haïti zich ook op het gebied van de oogzorg. Al moet je dat vooral over een periode van 10 jaar of langer bekijken. Wellicht kunnen we daar met onze missies ook een steentje aan bijdragen.
+Net zoals Optometrie zich in Nederland nog altijd verder verandert, ontwikkelt Haïti zich ook op het gebied van de oogzorg. Al moet je dat vooral over een periode van 10 jaar of langer bekijken. Wellicht kunnen we daar met onze missies ook een steentje aan bijdragen.
 
 Met eigen ogen hebben we kunnen zien in het dorp waar we waren, dat de schoolvoorzieningen duidelijk beter zijn geworden. Dat geeft hoop.
 
@@ -124,9 +104,7 @@ Sinds 2015 probeerden we al via Luigi Bilotto contact te krijgen met de initiati
 
 Het opzetten van zo’n school vergt in zo’n land als Haïti veel doorzettingsvermogen en diplomatiek vaardigheid. Vooral Luigi is de drijvende kracht van deze opleiding.
 
-In sept 2017 zagen we via internet dat men studenten zocht voor de
-
-Optometrie opleiding. Uiteindelijk is het gelukt om afgelopen voorjaar de opleiding te starten met 17 studenten. In april, juist de tijd dat wij in Haïti waren, was de officiële opening van de optometrie school.
+In sept 2017 zagen we via internet dat men studenten zocht voor de Optometrie opleiding. Uiteindelijk is het gelukt om afgelopen voorjaar de opleiding te starten met 17 studenten. In april, juist de tijd dat wij in Haïti waren, was de officiële opening van de optometrie school.
 
 Ook weer via Luigi werden wij voor deze happening uitgenodigd, waarbij alle studenten en oogartsen aanwezig waren die wij ook graag wilde ontmoeten en spreken. Daarom zijn Jos en Willemijn naar deze opening gegaan, ook al moesten we daarvoor ons werk in Passe Catabois een paar dagen verlaten.
 

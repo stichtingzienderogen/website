@@ -3,16 +3,14 @@ titel: "Suriname 2022"
 land: "Suriname"
 regio: "Zuid-Amerika"
 datum: 2022-01-01
-samenvatting: "Van 19 mei tot 5 juni 2022 werden wij Tanja, Rob, Basma, Robert en Paul verwacht in"
+samenvatting: "Van 19 mei tot 5 juni 2022 werden wij Tanja, Rob, Basma, Robert en Paul verwacht in Suriname."
 hoofdfoto: /media/suriname-2022-2/01.jpg
 oud_pdf: 2024/07/2022-Suriname-v2.pdf
 ---
 
 Op reis met Zienderogen naar Suriname.
 
-Van 19 mei tot 5 juni 2022 werden wij Tanja, Rob, Basma, Robert en Paul verwacht in
-
-Suriname.
+Van 19 mei tot 5 juni 2022 werden wij Tanja, Rob, Basma, Robert en Paul verwacht in Suriname.
 
 Op voorhand kenden we elkaar nauwelijks tot niet, maar na afloop zijn we een hecht team geworden.
 
@@ -32,21 +30,19 @@ OS Pont Buiten was de laatste locatie die door de Lions georganiseerd was, een s
 
 Het tweede deel werd georganiseerd door Oetra Changoer en Rob Jansen, filantroop van beroep.
 
-De dagen daarop, staat Nickerie, aan de grens met Guyana, op de rol. Voornamelijk door
-
-Hindoestaanse rijstwerkers bevolkt. Bij aankomst geven we twee, op nationale TV uitgezonden, interviews.
+De dagen daarop, staat Nickerie, aan de grens met Guyana, op de rol. Voornamelijk door Hindoestaanse rijstwerkers bevolkt. Bij aankomst geven we twee, op nationale TV uitgezonden, interviews.
 
 We hebben het geweten.!!
 
 Eerste dag rond de 600 mensen, de dag daarop 1500. De uitgerukte legereenheid, bestaande uit 12 man zorgden ervoor dat de wachtende mensen niet te oververhit raakten.
 
-Iets wat gelukkig lukte. Aan het eind van de dag bleek dat we iedereen hadden kunnen helpen… petje af Salamander team!!!!
+Iets wat gelukkig lukte. Aan het eind van de dag bleek dat we iedereen hadden kunnen helpen…
+
+petje af Salamander team!!!!
 
 De volgende bestemming Jaw Jaw was in het binnenland. Twee dagen reizen waarvan het laatste stukje met een Korjaal. Dat is wel een belevenis.
 
-We waren te gast bij Bele, Surinaamse-Nederlander die veel Nederlandse gasten ontvangt in zijn zelfgebouwde hutjes. Wij sliepen ook in die hutjes en baden in de rivier. Een kerkruimte werd onze meetplek en er kwamen per dag ongeveer 150 mensen. Ook de dorpen rond Jaw
-
-Jaw kwamen, veelal per Korjaal naar ons toe. De laatste avond kregen we bezoek van de dorpskapitein, die ons uitnodigde om de vele dorpen stroomopwaarts ook op korte termijn te bezoeken.
+We waren te gast bij Bele, Surinaamse-Nederlander die veel Nederlandse gasten ontvangt in zijn zelfgebouwde hutjes. Wij sliepen ook in die hutjes en baden in de rivier. Een kerkruimte werd onze meetplek en er kwamen per dag ongeveer 150 mensen. Ook de dorpen rond Jaw Jaw kwamen, veelal per Korjaal naar ons toe. De laatste avond kregen we bezoek van de dorpskapitein, die ons uitnodigde om de vele dorpen stroomopwaarts ook op korte termijn te bezoeken.
 
 Een vervolg missie is dus mogelijk…
 

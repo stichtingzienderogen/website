@@ -12,9 +12,7 @@ Deelnemers Stichting Zienderogen: Abraham Bol, Robertus Boon en George de Jong.
 
 Deelnemers Oekraïense zijde: Natalya Mysula en Ivanka Mohyliak. Beiden werken aan de Universiteit van L’viv en voor de Henry Nouwenstichting.
 
-Verder werkte 4 jonge afgestudeerde oogartsen mee: Serhiy Vershynin, Natalya
-
-Senkiv, Anna Lenchuk en Olesia Topoinytska.
+Verder werkte 4 jonge afgestudeerde oogartsen mee: Serhiy Vershynin, Natalya Senkiv, Anna Lenchuk en Olesia Topoinytska.
 
 Op zaterdag 21 april vertrekken Bram, Rob en George naar L’viv, de auto volgeladen met instrumenten en brillen en veel goed vertrouwen om een missie succesvol af te ronden. Na 4 jaar op rij het voorbeeld te hebben gegeven in oogmeting en patiëntvriendelijkheid, zijn wij nu zover om het stokje over te dragen aan een groep lokale enthousiaste Oekraïners met het hart op de goede plaats.
 

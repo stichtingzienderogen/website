@@ -68,7 +68,7 @@ def regels_van(doc):
             if not spans:
                 continue
             tekst = " ".join(schoon(" ".join(s["text"] for s in l["spans"])) for l in b["lines"])
-            tekst = re.sub(r"(\w)- (\w)", r"\1\2", schoon(tekst))
+            tekst = re.sub(r"(\w)- ([a-zà-ÿ])", r"\1\2", schoon(tekst))
             groot = max(s["size"] for s in spans)
             vet = all(s["flags"] & 16 or "Bold" in s["font"] for s in spans)
             cursief = all(s["flags"] & 2 or "Italic" in s["font"] for s in spans)
@@ -108,7 +108,7 @@ def ocr_markdown(teksten):
             r = schoon(r)
             if not r:
                 if alinea:
-                    s = re.sub(r"(\w)- (\w)", r"\1\2", " ".join(alinea))
+                    s = re.sub(r"(\w)- ([a-zà-ÿ])", r"\1\2", " ".join(alinea))
                     if len(re.findall(r"[A-Za-zÀ-ÿ]{2,}", s)) >= 3:
                         uit.append(md_escape(s))
                     alinea = []
@@ -243,11 +243,26 @@ def naar_markdown(blokken):
     samen = []
     for r in regels:
         if samen and not samen[-1].startswith(("#", "!", "**")) and not r.startswith(("#", "!", "**")) \
-                and samen[-1] and samen[-1][-1] not in ".!?:”\"')" and (r[:1].islower() or r[:1].isdigit()):
+                and samen[-1] and samen[-1][-1] not in ".!?:;”\"')…" and (r[:1].islower() or r[:1].isdigit() or len(samen[-1]) > 40):
             samen[-1] += " " + r
         else:
             samen.append(r)
     return "\n\n".join(samen)
+
+def zinnen_herstellen(md):
+    """Alinea's die midden in een zin zijn afgebroken (pdf-regels, paginagrenzen) weer aan elkaar zetten."""
+    uit = []
+    for a in (x.strip() for x in md.split("\n\n")):
+        if not a:
+            continue
+        gewoon = lambda t: not t.startswith(("#", "!", "**", "- ", "<", "|"))
+        if uit and gewoon(uit[-1]) and gewoon(a) and uit[-1][-1] not in ".!?:;”\"')…" \
+                and (a[:1].islower() or a[:1].isdigit() or len(uit[-1]) > 40):
+            uit[-1] += " " + a
+        else:
+            uit.append(a)
+    return "\n\n".join(uit)
+
 
 def html_naar_md(h):
     h = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", "", h)
@@ -298,7 +313,7 @@ def main():
         webmap = f"/media/{slug}"
         jaar = re.search(r"(19|20)\d\d", titel)
         if not nieuws and jaar:
-            datum = f"{jaar.group(0)}-01-01" if datum.startswith(("2024-07", "2024-06")) else datum
+            datum = f"{jaar.group(0)}-01-01" if (datum.startswith(("2024-07", "2024-06")) or datum[:4] != jaar.group(0)) else datum
         wp = posts.get(slug, {})
         wp_md = html_naar_md(wp.get("content", {}).get("rendered", "")) if wp else ""
         fotos, ocr_gebruikt, body = [], False, ""
@@ -321,6 +336,7 @@ def main():
             body = body.replace(m.group(0), "", 1).strip()
         elif fotos:
             hoofdfoto, fotos = fotos[0], fotos[1:]
+        body = zinnen_herstellen(body)
         fm = ["---", f"titel: {yaml_str(titel)}"]
         if not nieuws:
             fm.append(f"land: {yaml_str("Moldavië" if "moldavie" in slug else land_uit_titel(titel))}")

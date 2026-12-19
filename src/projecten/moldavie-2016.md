@@ -10,8 +10,6 @@ oud_pdf: 2024/07/2016-Moldavie.pdf
 
 **Tijdens de missies in Moldavië werken we samen met het televisie programma “Max Maakt Mogelijk“. In een kleine week werden door het team van Stichting Zienderogen bijna 70 kansarme ouderen weer ziende gemaakt door middel van een staar operatie in het regionale ziekenhuis in Floresti.**
 
-
-
 **Bună ziua (Goedendag)!**
 
 **Op donderdag 7 juli 2016 vertrekt een Nederlands team van specialisten naar**
@@ -22,17 +20,9 @@ oud_pdf: 2024/07/2016-Moldavie.pdf
 
 **gemaakt.**
 
-Op donderdag 7 verzamelde het Phaco team zich op Schiphol. Het team bestaat uit
+Op donderdag 7 verzamelde het Phaco team zich op Schiphol. Het team bestaat uit Tom Bakx (oogarts), Frans de Vries (operatie assistent), Sandra de Gooijer (operatie assistente), Cees Roberts (anesthesist) en George de Jong (optometrist). Het doel is om een week lang staar (cataract) te opereren in Floresti in Moldavië in samenwerking met Max maakt Mogelijk. Vluchtnr 362 brengt ons naar Boekarest en vandaar met een klein propeller vliegtuigje naar Chisinau. We worden opgewacht door Doina en Ruslan en Sla, zij rijden ons 2 uur maar Balti waar ons hotel is.
 
-Tom Bakx (oogarts), Frans de Vries (operatie assistent), Sandra de Gooijer (operatie assistente), Cees Roberts (anesthesist) en George de Jong (optometrist). Het doel is om een week lang staar (cataract) te opereren in Floresti in Moldavië in samenwerking met
-
-Max maakt Mogelijk. Vluchtnr 362 brengt ons naar Boekarest en vandaar met een klein propeller vliegtuigje naar Chisinau. We worden opgewacht door Doina en Ruslan en
-
-Sla, zij rijden ons 2 uur maar Balti waar ons hotel is.
-
-Inchecken en direct op weg naar het Regionale ziekenhuis in Floresti. Tom en ik hebben in april al het vooronderzoek gedaan en er staan 73 oude Moldaviërs op de lijst om voor een cataract phaco emulsificatie operatie in aanmerking te komen. Bij deze vorm van opereren wordt de oude lens (de staar) met een soort van stofzuiger uit het oog gezogen waarna een nieuwe heldere implant kan worden geplaatst. Deze operatie hoeft maar 10 minuten te duren en is de meest uitgevoerde operatie in de Westerse
-
-Wereld.
+Inchecken en direct op weg naar het Regionale ziekenhuis in Floresti. Tom en ik hebben in april al het vooronderzoek gedaan en er staan 73 oude Moldaviërs op de lijst om voor een cataract phaco emulsificatie operatie in aanmerking te komen. Bij deze vorm van opereren wordt de oude lens (de staar) met een soort van stofzuiger uit het oog gezogen waarna een nieuwe heldere implant kan worden geplaatst. Deze operatie hoeft maar 10 minuten te duren en is de meest uitgevoerde operatie in de Westerse Wereld.
 
 Na het in orde maken van de operatiekamer lopen Tom en George een rondje over de poli. De oogpoli bevindt zich op de begane grond van het door omroep Max verbouwde ziekenhuis. We zien nog even snel 45 ouderen en zetten een paar schrijnende gevallen nog extra op de operatielijst. Het doel van deze missie is om de lokale ziekenhuismedewerkers te leren hoe te opereren en hoe te anestheseren (verdoven).
 
@@ -46,13 +36,9 @@ Maar Tom is een uitstekende operateur. In de 6 dagen is dat slechts twee keer vo
 
 Ieder dag opereerden we 14 oudjes en donderdagmorgen hebben we de laatste 4 gedaan en waren rond 10 uur klaar. 69 oude Moldavische inwoners hebben we gelukkig kunnen maken met weer helder zicht. Na het opruimen van de operatiekamer opruimen gingen we naar Soroca, in het noorden van Moldavië tegen de Oekraïense grens (zie kaart), om geopereerde mensen thuis te bezoeken.
 
-Na door blije mensen te zijn gezoend en zelfs de voeten gekust werden zijn we tevreden afgereisd naar het hotel en de volgende dag met zijn allen weer terug naar
+Na door blije mensen te zijn gezoend en zelfs de voeten gekust werden zijn we tevreden afgereisd naar het hotel en de volgende dag met zijn allen weer terug naar Nederland gevlogen. Een zeer indrukwekkende reis met ook veel lachmomenten.
 
-Nederland gevlogen. Een zeer indrukwekkende reis met ook veel lachmomenten.
-
-Mijn dank als voorzitter van de stichting Zienderogen gaat uit naar ‘ons team’; Tom,
-
-Cees, Frans, Sandra, Doina en Ruslan. Doina en Ruslan zijn twee duizendpoten met een enorm geduld en hebben zich waanzinnig ingezet om deze week te laten slagen. Wij hebben ze in ons team en in ons hart opgenomen.
+Mijn dank als voorzitter van de stichting Zienderogen gaat uit naar ‘ons team’; Tom, Cees, Frans, Sandra, Doina en Ruslan. Doina en Ruslan zijn twee duizendpoten met een enorm geduld en hebben zich waanzinnig ingezet om deze week te laten slagen. Wij hebben ze in ons team en in ons hart opgenomen.
 
 ![](/media/moldavie-2016/02.jpg)
 

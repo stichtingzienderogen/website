@@ -130,7 +130,7 @@ main{display:block}
 .paneel-alle{font-size:.92rem;font-weight:600}
 .paneel-sluit{position:absolute;right:.6rem;top:.5rem;border:0;background:none;font-size:1.6rem;line-height:1;cursor:pointer;color:var(--grijs)}
 .wereld-uitleg{text-align:center;color:var(--grijs);font-size:.92rem;margin:.8rem auto 0}
-@media (max-width:700px){.wereld-paneel{position:static;width:auto;margin-top:1rem;max-height:none}}
+@media (max-width:700px){.wereld-paneel{position:relative;right:auto;top:auto;width:auto;margin-top:1rem;max-height:none}}
 
 /* kaarten */
 .raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.5rem}
@@ -190,7 +190,7 @@ main{display:block}
 .verslag-lijf{max-width:var(--breed);margin:0 auto;padding:clamp(2rem,5vw,3.5rem) 1.25rem;display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:clamp(2rem,5vw,4rem);grid-template-areas:"tekst zij"}
 .tekst-inhoud{grid-area:tekst;max-width:var(--tekstbreed)}
 .verslag-zij{grid-area:zij;align-self:start;position:sticky;top:90px;display:flex;flex-direction:column;gap:1rem}
-@media (max-width:900px){.verslag-lijf{grid-template-columns:1fr;grid-template-areas:"tekst" "zij"}.verslag-zij{position:static}}
+@media (max-width:900px){.verslag-lijf{grid-template-columns:minmax(0,1fr);grid-template-areas:"tekst" "zij"}.verslag-zij{position:static}}
 .zij-kaart{border:1px solid var(--lijn);border-radius:var(--rond);padding:1.1rem 1.2rem;background:#fff}
 .zij-kaart h2{font-size:1rem;margin:0 0 .6rem;text-transform:uppercase;letter-spacing:.08em;color:var(--grijs)}
 .zij-kaart dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.3rem .8rem;font-size:.95rem}
@@ -268,7 +268,9 @@ h2{clear:both}
 .voet-steun p{margin:0;max-width:60ch;color:#e2e8f0}
 .voet-steun strong{color:#fff}
 .voet-binnen{max-width:var(--breed);margin:0 auto;padding:2.5rem 1.25rem 3rem;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
-@media (max-width:820px){.voet-binnen{grid-template-columns:1fr 1fr}}
+@media (max-width:820px){.voet-binnen{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.voet-binnen>*{min-width:0}.voet h2{overflow-wrap:anywhere}
+html,body{overflow-x:clip}
 .voet-logo{width:220px;margin-bottom:1rem}
 .voet h2{color:#fff;font-size:.95rem;margin:0 0 .7rem;text-transform:uppercase;letter-spacing:.08em}
 .voet ul{list-style:none;margin:0;padding:0}

@@ -10,13 +10,7 @@ oud_pdf: 2024/07/2009-Oekraine.pdf
 
 **Op uitnodiging van de Henri Nouwen Stichting vertrok een team van specialisten, per auto, naar het oosten van de Oekraine om aldaar honderden mensen aan een bril-op-maat te helpen. Deze derde Oekraine missie was fysiek zwaar, maar ook erg emotioneel, want we zagen veel armoe en ellende. Vooral bezoeken aan kindertehuizen en psychiatrische inrichtingen laten vreselijke beelden op ons netvlies achter.**
 
-
-
-Op uitnodiging van Laurent Nouwen, voorzitter-secretaris van de Henri Nouwen
-
-Stichting (HNS) trokken twee teams van Zienderogen naar Lviv en
-
-Ivano-Frankowsk om, gebruik makend van het netwerk van die stichting, honderden arme mensen aan een bril-op-maat te helpen.
+Op uitnodiging van Laurent Nouwen, voorzitter-secretaris van de Henri Nouwen Stichting (HNS) trokken twee teams van Zienderogen naar Lviv en Ivano-Frankowsk om, gebruik makend van het netwerk van die stichting, honderden arme mensen aan een bril-op-maat te helpen.
 
 **19/05.**
 
@@ -56,17 +50,13 @@ Dit werk kunnen wij niet doen zonder de onvermoeibare inzet van onze begeleiders
 
 We gebruiken een brillendoos en pas bril. Wij gebruiken de Landot ringen kaart op 5 a 6 meter afstand.
 
-Ongeveer 30 kinderen gezien en ook 10 personeelsleden. Door de limitaties van de kinderen moesten wij gebruik maken van een groot model Landot ring om enigszins een indicatie te krijgen van wat de kinderen zagen. Na de lunch en veel bedankjes, om 1400 uur terug naar het hotel.Vandaar naar het andere team in
-
-Lviv voor een ontmoeting bij de Blindenbond en een afscheidsborrel.
+Ongeveer 30 kinderen gezien en ook 10 personeelsleden. Door de limitaties van de kinderen moesten wij gebruik maken van een groot model Landot ring om enigszins een indicatie te krijgen van wat de kinderen zagen. Na de lunch en veel bedankjes, om 1400 uur terug naar het hotel.Vandaar naar het andere team in Lviv voor een ontmoeting bij de Blindenbond en een afscheidsborrel.
 
 Gezamenlijk gegeten, veel plezier gehad,was ontspannend en ook nodig, en wederom in het klooster geslapen.
 
 **24/05. Zondag vrij! Beide teams met de begeleiders stad rondleiding en veel**
 
-kerken bezocht. Aansluitend een barbecue en om 1800 uur weer terug naar
-
-Ivano Frankivst.
+kerken bezocht. Aansluitend een barbecue en om 1800 uur weer terug naar Ivano Frankivst.
 
 **25/05. Vandaag staat een meisjes internaat op het programma, Groot instituut**
 
@@ -94,11 +84,9 @@ en getankt maar pas om 2000 uur aan de Duitse grens. Het zat er voor die dag wee
 
 **28/05. Toch nog een lange weg te gaan, 950 kilometer, wel over veel beter**
 
-wegen. Via Dresden, Leipzig, Magdeburg, Hannover, Bremen, Groningen naar
+wegen. Via Dresden, Leipzig, Magdeburg, Hannover, Bremen, Groningen naar Harlingen, de thuisbasis van Leo .Na een cola, de reis voortgezet naar Jisp, met veel dank aan de uitstekende chauffeurs.
 
-Harlingen, de thuisbasis van Leo .Na een cola, de reis voortgezet naar Jisp, met veel dank aan de uitstekende chauffeurs.
-
-Petje af voor het mooie werk van de Henri Nouwen Stichting in WestOekraïne!
+Petje af voor het mooie werk van de Henri Nouwen Stichting in West- Oekraïne!
 
 Dank aan de medewerkers v/m van de Henri Nouwen Stichting voor hun inzet tijdens onze missie!
 

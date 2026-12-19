@@ -26,9 +26,7 @@ Er staan nog meer missies op stapel en we hopen op een voorspoedige organisatie 
 
 Hieruit blijkt dat de onrust in de wereld zeker ook veel invloed heeft op ons werk. We willen er scherp op toezien dat de teams veilig zijn en ervoor zorgdragen dat hen niets kan en mag overkomen. We zullen in de toekomst meer garanties van ontvangende partijen en organisaties vragen om een missie door te laten gaan. Dit maakt het voor ons bestuur, maar ook voor de besturen van andere organisaties, er niet makkelijker op om mensen uit te zenden naar ontwikkelingslanden.
 
-Dichter bij huis is Frank Koole nog steeds actief om binnenkomende vluchtelingen van een scherp zicht te voorzien. Hij gaat opvangcentra langs en biedt hen oogheelkundigen oogmeetkundig advies en verstrekt brillen op sterkte en wordt hierbij ondersteund door onze
-
-Stichting.
+Dichter bij huis is Frank Koole nog steeds actief om binnenkomende vluchtelingen van een scherp zicht te voorzien. Hij gaat opvangcentra langs en biedt hen oogheelkundigen oogmeetkundig advies en verstrekt brillen op sterkte en wordt hierbij ondersteund door onze Stichting.
 
 Voor nu wens ik u allen een mooi voorjaar en goede zomer toe en we spreken elkaar weer in het najaar.
 
@@ -36,15 +34,13 @@ Voor nu wens ik u allen een mooi voorjaar en goede zomer toe en we spreken elkaa
 
 Ook in 2019 wil Stichting Zienderogen zich opnieuw wereldwijd inzetten voor de allerarmsten blinden en slechtzienden.
 
-In deze nieuwsbrief willen wij met jullie terugblikken op ons begin van 2019. Aan het begin van 2019 keken we uit naar alvast twee geplande mooie missies naar Ambon en
-
-Haïti. Dat niet alles altijd gaat zoals wij graag zouden willen blijkt uit deze nieuwsbrief.
+In deze nieuwsbrief willen wij met jullie terugblikken op ons begin van 2019. Aan het begin van 2019 keken we uit naar alvast twee geplande mooie missies naar Ambon en Haïti. Dat niet alles altijd gaat zoals wij graag zouden willen blijkt uit deze nieuwsbrief.
 
 In het voorwoord zijn de problemen in Ambon al genoemd. Wij blijven vol goede moed en zien dit als leermoment voor een volgende missie. Hier onder meer informatie.
 
 ![](/media/nieuwsbrief-2019/03.jpg)
 
-## Missie Ambon 116 februari.
+## Missie Ambon 1- 16 februari.
 
 4 optometristen en orthoptisten zijn op 1 februari naar dit mooie land afgereisd. Vol goede moed en met veel zin. Bij aankomst in Jakarta begon ons eerste probleem. De koffers met in totaal 600 recept brillen werden niet vrijgegeven door de douane. Ook onze koffers met kant en klare brillen en onze pasdozen mochten niet mee het land in.
 
@@ -70,9 +66,7 @@ U kunt ons ook in 2019 weer helpen door uw
 
 spaaroog te legen of een donatie te doen, zodat we ook in 2019 weer mensen een beter zicht kunnen geven. Zonder uw hulp gaat dat niet lukken. Wilt u ook een spaaroog bij u in de winkel of praktijk op de balie ?
 
-Vraag hem dan aan bij ​ info@stichtingzienderogen.nl
-
-De mensen die al een spaaroog hebben verzoeken wij om het spaaroog af en toe te legen en de inhoud te storten op onze rekening.
+Vraag hem dan aan bij ​ info@stichtingzienderogen.nl De mensen die al een spaaroog hebben verzoeken wij om het spaaroog af en toe te legen en de inhoud te storten op onze rekening.
 
 Wij zijn u hier heel dankbaar voor​ .
 

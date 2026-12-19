@@ -3,28 +3,18 @@ titel: "Mauritanië 2013"
 land: "Mauritanië"
 regio: "Afrika"
 datum: 2013-01-01
-samenvatting: "Robert-Jan Korteland, Robert Bos, Leo Copini, Patrick van Werkhoven, Aliou"
+samenvatting: "Op uitnodiging van ONG Actions gaat een team van Stichting Zienderogen Robert-Jan Korteland, Robert Bos, Leo Copini, Patrick van Werkhoven, Aliou Tandia en Kim Wijnen aan het werk in de Zuidelijke…"
 hoofdfoto: /media/mauritanie-2013/01.jpg
 oud_pdf: 2024/07/2013-Mauritanie.pdf
 ---
 
-Op uitnodiging van ONG Actions gaat een team van Stichting
-
-Zienderogen
-
-Robert-Jan Korteland, Robert Bos, Leo Copini, Patrick van Werkhoven, Aliou
-
-Tandia en Kim Wijnen aan het werk in de Zuidelijke Sahara-steden Kaedi &
-
-Seilibaby.
+Op uitnodiging van ONG Actions gaat een team van Stichting Zienderogen Robert-Jan Korteland, Robert Bos, Leo Copini, Patrick van Werkhoven, Aliou Tandia en Kim Wijnen aan het werk in de Zuidelijke Sahara-steden Kaedi & Seilibaby.
 
 Zaterdag 23 maart 2013 begon onze missie naar het Afrikaanse Mauritanië.
 
 Vanaf Schiphol (via Casablanca) aangekomen in Nouakchott, werden we ontvangen door Jacob van de ONG actions. Dit is de stichting waar wij mee samenwerken in Mauritanië. Helaas liepen we wat vertraging op bij het vliegveld in Nouakchott: We kregen onze koffers met brillen niet mee van de douane.
 
-Na een lange discussie mochten we tot onze spijt de koffers nog steeds niet meenemen en moesten we ze op het vliegveld in een magazijn achterlaten. Dit betekende voor ons geen brillen, dus geen missie. De volgende dag zouden we de koffers als het goed is wel meekrijgen. Zondag zijn Jacob en Yakhare van de
-
-ONG actions Mauritanië de koffers gaan halen op het vliegveld. Dit ging niet zonder slag of stoot en het duurde uren voordat ze de koffers mee kregen. Zelfs de minister van financiën moest er nog aan te pas komen. Uiteindelijk hadden we de koffers pas rond 16.00 terug. Hierdoor hebben we best wat vertraging opgelopen. Na lang wachten werden de auto’s in geladen en waren we rond
+Na een lange discussie mochten we tot onze spijt de koffers nog steeds niet meenemen en moesten we ze op het vliegveld in een magazijn achterlaten. Dit betekende voor ons geen brillen, dus geen missie. De volgende dag zouden we de koffers als het goed is wel meekrijgen. Zondag zijn Jacob en Yakhare van de ONG actions Mauritanië de koffers gaan halen op het vliegveld. Dit ging niet zonder slag of stoot en het duurde uren voordat ze de koffers mee kregen. Zelfs de minister van financiën moest er nog aan te pas komen. Uiteindelijk hadden we de koffers pas rond 16.00 terug. Hierdoor hebben we best wat vertraging opgelopen. Na lang wachten werden de auto’s in geladen en waren we rond
 
 **17.00 onderweg naar Kaedi. Tijdens deze rit komen we veel checkpoints tegen.**
 
@@ -36,35 +26,21 @@ Vlakbij onze auberge ligt het hospitaal waar we 2 ruimtes tot onze beschikking h
 
 We zien erg veel mensen met een slechte visus, vaak zelfs blind. Dit komt door de vele oog aandoeningen in dit land. De grootste vijand voor de ogen in dit land is UV-straling door de -altijd schijnendezon. Zo zien we veel mensen met cataract dat in dit land een epidemie lijkt. Vaak zijn mensen van rond de 30 hierdoor al slechtziend zijn. Wij beseffen ons hoe dankbaar wij mogen zijn dat zo’n operatie in Nederland in 6 minuten gedaan wordt. Ook cornea dystrofie, glaucoom en maligne tumoren komen hier we hier veel tegen. Er is hier in Kaedi geen mogelijkheid om deze mensen te helpen Hiervoor moeten ze naar de hoofdstad Nouakchott 430 kilometer verderop. Het is erg frustrerend dat wij deze mensen niet kunnen helpen en meestal hebben ze te weinig geld om deze lange afstanden af te leggen. Het enige wat wij kunnen doen is een bril of zonnebril voorschrijven. Zo waren we de tweede dag in Kaedi al door onze zonnebrillen voorraad heen. Er waren nog zoveel mensen om te helpen met een zonnebril, dus hebben we onze voorraad aangevuld door zonnebrillen te kopen bij de lokale markt. Robert kocht alle brillen van een ‘marktkoopman’ op. De man sprong letterlijk een gat in de lucht en zijn werkdag kon niet meer stuk!
 
-Uiteraard moesten we ook nog langs bij de directeur van het hospital in Kaedi, om vervolgens bij de gouverneur van district Kaedi langs te gaan. Hier werden we verwelkomd en werd er een praatje gehouden over onze activiteiten hier in
-
-Mauritanië.
+Uiteraard moesten we ook nog langs bij de directeur van het hospital in Kaedi, om vervolgens bij de gouverneur van district Kaedi langs te gaan. Hier werden we verwelkomd en werd er een praatje gehouden over onze activiteiten hier in Mauritanië.
 
 ![](/media/mauritanie-2013/02.jpg)
 
 De laatste dag in Kaedi kregen we te horen dat er stukje over Zienderogen in de lokale krant had gestaan en dat was erg positief. Na 3 lange meetdagen, waarin wij tot 21.00 uur doorwerkte, hebben we hier in Kaedi totaal 612 mensen kunnen helpen.
 
-Vandaag zullen we verder gaan reizen naar Selibaby. We zijn naar de rivier de
+Vandaag zullen we verder gaan reizen naar Selibaby. We zijn naar de rivier de Senegal geweest waar we de wasserette van Kaedi zagen. Een tiental mannen waren kleding aan het wassen in de rivier. Onderweg kwamen wij stenen makers tegen en zijn we op een markt en veemarkt geweest. We hebben een kijkje bij de mensen thuis kunnen nemen. We werden uitgenodigd bij het ouderlijk huis van Aliou. Aliou Tandia woont in Nederland en zorgt al een aantal jaren voor goed lopende missies, door contacten met ONG actions en het regelen van bescheiden bij de ambassade. De mensen zijn zo gastvrij en hartelijk! Ook al hebben ze het zelf niet breed, je moet wat eten en krijgt altijd verse ‘muntthee’. Na een autorit van 260 kilometer (3 uur) komen we rond 19.30 aan in Seli Baby. Selibaby is de armste regio van Mauritanië. We worden hier ontvangen met wat te drinken. De kamers zijn o.k., maar een toilet is hier niet gebruikelijk. Hier moeten we gebruik maken van ‘het gat in de grond’. Going back to basics!
 
-Senegal geweest waar we de wasserette van Kaedi zagen. Een tiental mannen waren kleding aan het wassen in de rivier. Onderweg kwamen wij stenen makers tegen en zijn we op een markt en veemarkt geweest. We hebben een kijkje bij de mensen thuis kunnen nemen. We werden uitgenodigd bij het ouderlijk huis van Aliou. Aliou Tandia woont in Nederland en zorgt al een aantal jaren voor goed lopende missies, door contacten met ONG actions en het regelen van bescheiden bij de ambassade. De mensen zijn zo gastvrij en hartelijk! Ook al hebben ze het zelf niet breed, je moet wat eten en krijgt altijd verse ‘muntthee’. Na een autorit van 260 kilometer (3 uur) komen we rond 19.30 aan in Seli Baby. Selibaby is de armste regio van Mauritanië. We worden hier ontvangen met wat te drinken. De kamers zijn o.k., maar een toilet is hier niet gebruikelijk. Hier moeten we gebruik maken van ‘het gat in de grond’. Going back to basics!
-
-In de ochtend gaan we naar onze nieuwe werkplek in het hospital in Selibaby, waar al veel mensen staan te wachten op het ogen team. Nog meer ellende, nog meer cataract en nog veel meer slechtziende mensen bezoeken ons waar in de verste verte geen sprake is van ziekenhuishygiëne… Deze mensen zouden eigenlijk naar de oogarts in Nouakchott moeten, maar dit is bijna 700 kilometer verderop. De mensen hebben hier geen geld voor. Gelukkig kunnen we ook veel mensen helpen met een bril, zo ook een van oudste bewoners (100 jaar) van
-
-Selibaby. Ook heeft Patrick een jongetje bevrijdt van een hordeolum
-
-(ingekapseld bultje onderste ooglid), dat was een hele opluchting voor hem.
+In de ochtend gaan we naar onze nieuwe werkplek in het hospital in Selibaby, waar al veel mensen staan te wachten op het ogen team. Nog meer ellende, nog meer cataract en nog veel meer slechtziende mensen bezoeken ons waar in de verste verte geen sprake is van ziekenhuishygiëne… Deze mensen zouden eigenlijk naar de oogarts in Nouakchott moeten, maar dit is bijna 700 kilometer verderop. De mensen hebben hier geen geld voor. Gelukkig kunnen we ook veel mensen helpen met een bril, zo ook een van oudste bewoners (100 jaar) van Selibaby. Ook heeft Patrick een jongetje bevrijdt van een hordeolum (ingekapseld bultje onderste ooglid), dat was een hele opluchting voor hem.
 
 De gouverneur van de regio Seli Baby is ook nog langs geweest in het hospitaal en was erg onder de indruk van het werk wat we hier verrichten. Met de problemen die wij aan gaven zou hij contact kunnen opnemen met de verantwoordelijke minister van Mauritanië. Hopelijk kan dit in ons voordeel werken om de mensen hier in de toekomst nog beter te kunnen helpen. De tweede dag in Selibaby staat er weer een hele rij met mensen te wachten op ons. Vandaag hebben we tot laat doorgewerkt met z’n allen tot ongeveer 21.00 en hebben we ongeveer 250 mensen kunnen helpen. ’s Avonds zijn we uitgenodigd bij de broer van Aliou om te genieten van een heerlijke Afrikaanse maaltijd.
 
-Vandaag is alweer de laatste werkdag. Omdat we weer terug moeten reizen via
+Vandaag is alweer de laatste werkdag. Omdat we weer terug moeten reizen via Kaedi naar de hoofdstad Nouakchott, werken we tot 13.00 uur. In totaal hebben we in Seli Baby 634 mensen onderzocht. Aan het eind van deze ochtend komt er een journaliste om een interview met ons te houden over ons werk bij Stichting Zienderogen. Welke oogheelkundige problemen er aanwezig zijn in dit land en wat er preventief aan gedaan kan worden.
 
-Kaedi naar de hoofdstad Nouakchott, werken we tot 13.00 uur. In totaal hebben we in Seli Baby 634 mensen onderzocht. Aan het eind van deze ochtend komt er een journaliste om een interview met ons te houden over ons werk bij Stichting
-
-Zienderogen. Welke oogheelkundige problemen er aanwezig zijn in dit land en wat er preventief aan gedaan kan worden.
-
-Na de 3 uur durende autorit door de woestijn komen we rond 19.00 weer aan in
-
-Kaedi. Onderweg hebben we weer veel ezels, schapen, geiten, dromedarissen en Mercedes 190 D's gezien. Afval opruimen is niet bepaald een hobby van de gemiddelde inwoner van Mauritanië. Overal zie je afval en kadavers langs de weg. Na het avondeten gaan we naar ons verblijf, slapen op twee verschillende locaties. Robert&Robert en ik gaan naar onze auberge en besluiten om de nacht door te brengen op het dak. Hier lagen we op een matrasje onder de mooiste sterrenhemel ooit en hebben geweldige vallende sterren gezien: “Under African skies”.
+Na de 3 uur durende autorit door de woestijn komen we rond 19.00 weer aan in Kaedi. Onderweg hebben we weer veel ezels, schapen, geiten, dromedarissen en Mercedes 190 D's gezien. Afval opruimen is niet bepaald een hobby van de gemiddelde inwoner van Mauritanië. Overal zie je afval en kadavers langs de weg. Na het avondeten gaan we naar ons verblijf, slapen op twee verschillende locaties. Robert&Robert en ik gaan naar onze auberge en besluiten om de nacht door te brengen op het dak. Hier lagen we op een matrasje onder de mooiste sterrenhemel ooit en hebben geweldige vallende sterren gezien: “Under African skies”.
 
 De volgende ochtend vertrekken we richting de hoofdstad Nouakchott. We hebben weer een lange autorit voor de boeg (6 uur) en komen rond 15.00 aan.
 

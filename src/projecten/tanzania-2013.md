@@ -8,13 +8,7 @@ hoofdfoto: /media/tanzania-2013/01.jpg
 oud_pdf: 2024/07/2013-Tanzania.pdf
 ---
 
-Tanzania zal altijd speciaal plekje hebben in de harten van het Stichting Zienderogen bestuur. De laatste missie van Jacques (juni 2011) was namelijk naar dit Oost-Afrikaanse land. Vier specialisten gaan op uitnodiging van Base for Education Dissemination aan het werk in diverse steden rondom het Victoriameer
-
-
-
-Het is alweer bijna twee jaar geleden dat Jacques Tuinder een week na zijn laatste missie in Tanzania plotseling kwam te overlijden. Extra bijzonder dus om deze missie een vervolg te geven. We reisden, op uitnodiging van de organisatie
-
-BED, met z’n vieren (Bram Bol, Rob Boon, George de Jong en Peter Ribbens) af naar Tanzania in oost Afrika.
+Tanzania zal altijd speciaal plekje hebben in de harten van het Stichting Zienderogen bestuur. De laatste missie van Jacques (juni 2011) was namelijk naar dit Oost-Afrikaanse land. Vier specialisten gaan op uitnodiging van Base for Education Dissemination aan het werk in diverse steden rondom het Victoriameer Het is alweer bijna twee jaar geleden dat Jacques Tuinder een week na zijn laatste missie in Tanzania plotseling kwam te overlijden. Extra bijzonder dus om deze missie een vervolg te geven. We reisden, op uitnodiging van de organisatie BED, met z’n vieren (Bram Bol, Rob Boon, George de Jong en Peter Ribbens) af naar Tanzania in oost Afrika.
 
 Op 13 april vertrokken we ’s avonds om 21.00 uur van Schiphol om na een reis van zo’n 12 uur te landen, met een klein toestel van Precision Air, op het vliegveld van Mwanza in het noorden van Tanzania. We werden opgehaald door een delegatie van vier heren en, na al het papierwerk i.v.m. een zoek geraakte koffer, konden we eindelijk op weg naar onze slaapplaats om de bagage weg brengen en ons zelf even op te frissen. Na de lunch hebben we het kantoor van de organisatie alvast omgebouwd tot oogmeet kamer zodat we morgen gelijk aan de slag kunnen.
 
@@ -30,9 +24,7 @@ de andere zijde van de prachtig baai van het Victoria meer.
 
 Het werd echter 10 uur voor onze gehuurde Land Cruiser (klinkt mooier dat het was) eindelijk arriveerde en we via een oversteek met de veerboot zo rond 13.00 aankwamen in Sengerema. Onze hotelkamers bleken ondertussen aan andere verhuurd, waardoor we genoodzaakt werden op zoek te gaan naar een andere slaapplaats. Na enkele teleurstellingen vonden we uiteindelijk een hotelletje dat nog voldoende kamers vrij had. Niet helemaal zoals ze in de “reisfolders”
 
-beschreven worden maar er stond een bed. Snel de bagage uitladen en op weg naar de werkplek. Het bleek dat we zo’n 2 uur met onze oude Land Cruiser over slecht begaanbare wegen moesten rijden om rond 15.30 aan te komen in
-
-Nyehunge.(qua uitspraak kwam “nieuw hondje” nog het dichts in de buurt) We konden toch nog zo’n 50 mensen meten in 2 uur, daarna werd het te donker en moesten we terug naar het hotel.
+beschreven worden maar er stond een bed. Snel de bagage uitladen en op weg naar de werkplek. Het bleek dat we zo’n 2 uur met onze oude Land Cruiser over slecht begaanbare wegen moesten rijden om rond 15.30 aan te komen in Nyehunge.(qua uitspraak kwam “nieuw hondje” nog het dichts in de buurt) We konden toch nog zo’n 50 mensen meten in 2 uur, daarna werd het te donker en moesten we terug naar het hotel.
 
 De volgende dag opnieuw 2 uur over zandpaden met verschrikkelijke hobbels naar Nyehunge. Voor het gebouw stonden al veel mensen te wachten, snel beginnen dus. Om 5 uur hadden we rond de 230 mensen gemeten en zo nodig voorzien van een nieuwe bril. Ook waren er veel mensen (zo’n 20%) met cataract of andere oogafwijking. Deze mensen werden gelijk genoteerd door een meegereisde medewerkster van het ziekenhuis in Sengerema.
 
@@ -56,11 +48,7 @@ geeft steeds meer problemen onderweg waardoor het onzeker wordt of we er wel kun
 
 Vandaag 2 kleine kinderen, één met een uitpuilend oog door een extreem hoge druk en een jongen met naar alle waarschijnlijkheid een tumor achter het oog.
 
-Beide zijn met spoed naar het ziekenhuis in Sengerema gegaan. De kosten voor de reis zijn gesponsord door de Stichting Zienderogen
-
-Vandaag naar Kapunzo, een nieuwe bestemming, 10 minuten minder ver dan de vorige. We gaan hier één dag meten om morgen weer terug te gaan naar
-
-Mwanza. Afgezien van een snelle lunch hebben we hier zeven uur achter elkaar door gemeten.
+Beide zijn met spoed naar het ziekenhuis in Sengerema gegaan. De kosten voor de reis zijn gesponsord door de Stichting Zienderogen Vandaag naar Kapunzo, een nieuwe bestemming, 10 minuten minder ver dan de vorige. We gaan hier één dag meten om morgen weer terug te gaan naar Mwanza. Afgezien van een snelle lunch hebben we hier zeven uur achter elkaar door gemeten.
 
 Aan de kleding van de mensen te oordelen was dit het armste dorp waar we tot nu toe gemeten hebben. Ongeveer 170 oogmetingen hebben we vandaag kunnen doen en een groot aantal daarvan hebben een goede bril uitgezocht.
 
@@ -68,8 +56,6 @@ Vermoeid maar voldaan zijn we voor de laatste keer naar het hotel gereden, om da
 
 De volgende morgen op audiëntie bij de gouverneur van Sengerema. Verslag uitbrengen van wat we gedaan hebben en wat we allemaal zijn tegengekomen aan oogproblemen. Daarna in de Land Cruiser naar Mwanza . Om 11 uur kwamen we aan in ons hotel om gelijk door te rijden naar een dorp net buiten de stad. Onderweg liep onze auto vast aan grond maar met vereende krachten hebben we hem los gekregen. In het dorp was de kerk onze meetruimte alleen was het daar te donker. Dan maar buiten meten onder de Mango tree. In drie uur tijd alle mensen kunnen meten, zo’n 50 in totaal.
 
-De laatste werkdag is aangebroken, 8 uur ‘s morgens weg werd 8.30 maar deze keer was het maar 15 minuten rijden. Bovenop een heuveltop met prachtig uitzicht naar beide kanten hebben we de oogmeetruimte ingericht in een half open gebouw wat als kerk gebruikt wordt. 110 mensen hebben we vandaag gemeten wat het totaal op zo’n 1280 metingen brengt. Rond 15.00 was iedereen gemeten en vertrokken we weer richting hotel. Morgen vliegen we naar
-
-Nairobi om vandaar terug te vliegen naar Amsterdam.
+De laatste werkdag is aangebroken, 8 uur ‘s morgens weg werd 8.30 maar deze keer was het maar 15 minuten rijden. Bovenop een heuveltop met prachtig uitzicht naar beide kanten hebben we de oogmeetruimte ingericht in een half open gebouw wat als kerk gebruikt wordt. 110 mensen hebben we vandaag gemeten wat het totaal op zo’n 1280 metingen brengt. Rond 15.00 was iedereen gemeten en vertrokken we weer richting hotel. Morgen vliegen we naar Nairobi om vandaar terug te vliegen naar Amsterdam.
 
 Peter Ribbens; 30 april 2013

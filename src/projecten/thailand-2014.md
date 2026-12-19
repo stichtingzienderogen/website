@@ -10,25 +10,15 @@ oud_pdf: 2024/07/2014-Thailand.pdf
 
 **Op uitnodiging van Stichting ORA vertrekken John Moen, Erna en Leo Leenders en George de Jong naar Thailand om daar optometrische hulp te bieden en brillen te verstrekken in verschillende vluchtelingenkampen.**
 
-
-
 ## Missie vluchtelingenkampen Thailand van 18 januari t/m 2
 
 ## februari 2014.
 
-Deelnemers: George de Jong, John Moen en Leo en Erna Leenders
+Deelnemers: George de Jong, John Moen en Leo en Erna Leenders Doel van de missie: Werken in vluchtelingenkampen bij de grens met Birma met George de Jong, John Moen en Leo Leenders. Erna Leenders zou eigenlijk ook mee gaan, maar had problemen met haar linkeroog. Omdat men in een afgelegen gebied ging werken, was dit te riskant! We hadden Tjeerd Bouwma bereid gevonden om ons de laatste week te helpen. De eerste week niet, omdat hij geen kamp pas had.
 
-Doel van de missie: Werken in vluchtelingenkampen bij de grens met Birma met
+Vertrek op 18 januari 2014: Schiphol- Dubai-Bangkok met Emirates. Daarna met Bangkok airlines naar Chiang Mai. Het is 6 uur later dan in Nederland. Op 20 januari om 10 uur gesproken met Tjeerd (Nederlandse opticien).
 
-George de Jong, John Moen en Leo Leenders. Erna Leenders zou eigenlijk ook mee gaan, maar had problemen met haar linkeroog. Omdat men in een afgelegen gebied ging werken, was dit te riskant! We hadden Tjeerd Bouwma bereid gevonden om ons de laatste week te helpen. De eerste week niet, omdat hij geen kamp pas had.
-
-Vertrek op 18 januari 2014: SchipholDubai-Bangkok met Emirates. Daarna met
-
-Bangkok airlines naar Chiang Mai. Het is 6 uur later dan in Nederland. Op 20 januari om 10 uur gesproken met Tjeerd (Nederlandse opticien).
-
-We hebben overleg gehad over eventuele hulp vanuit Nederland voor zijn
-
-Optiek-project. `s-Middags vertrokken met minibusje en na 3 uur rijden kwamen we aan in Mae Sariang. Wat gegeten en gedronken en dan slapen in hotel.
+We hebben overleg gehad over eventuele hulp vanuit Nederland voor zijn Optiek-project. `s-Middags vertrokken met minibusje en na 3 uur rijden kwamen we aan in Mae Sariang. Wat gegeten en gedronken en dan slapen in hotel.
 
 **21 januari: `s-Morgens vroeg wakker. We vertrokken met drie Toyota`s Hilux**
 
@@ -42,9 +32,7 @@ Brrrrrr en we hadden het al zo koud.
 
 ![](/media/thailand-2014/02.jpg)
 
-Dus maar een beetje water door de ogen en de rest laat maar zitten. Het ontbijt om 7 uur was rijst met ei en groenten. Zeer drukke dag met metingen. Tussen de middag een kleine pauze en daarna weer hard werken tot 17 uur. Daarna eten en beetje wassen. Men noemt het Mandiën. Als men de betekenis in het woordenboek opzoekt krijg je: je staat naast een grote betegelde bak met water en een bakje. Je gooit grote scheppen water over je heen en kan zelfs je haren wassen. Nou, dat was hier niet het geval. We stonden naast een grote betonnen bak op een betonnen vieze vloer. Dus het was vlug het nodige wassen en die haren laat maar zitten. Ondertussen hoorden we het geknor van een varken
-
-(onze buurman). We sliepen weer in dezelfde hut. Leo had een slaapzak op het harde matje gelegd en een leeg waterflesje gevuld met warm water, wat als kruikje diende.
+Dus maar een beetje water door de ogen en de rest laat maar zitten. Het ontbijt om 7 uur was rijst met ei en groenten. Zeer drukke dag met metingen. Tussen de middag een kleine pauze en daarna weer hard werken tot 17 uur. Daarna eten en beetje wassen. Men noemt het Mandiën. Als men de betekenis in het woordenboek opzoekt krijg je: je staat naast een grote betegelde bak met water en een bakje. Je gooit grote scheppen water over je heen en kan zelfs je haren wassen. Nou, dat was hier niet het geval. We stonden naast een grote betonnen bak op een betonnen vieze vloer. Dus het was vlug het nodige wassen en die haren laat maar zitten. Ondertussen hoorden we het geknor van een varken (onze buurman). We sliepen weer in dezelfde hut. Leo had een slaapzak op het harde matje gelegd en een leeg waterflesje gevuld met warm water, wat als kruikje diende.
 
 **23 januari: Ontbijt, werken, eten en slapen. Weer veel mensen gezien!**
 
@@ -66,13 +54,9 @@ Mae Sariang. Leo gaat met Berdien (Nederlandse vrijwilligster) een kind ophalen 
 
 ![](/media/thailand-2014/03.jpg)
 
-vluchtelingen etensbonnen voor bv rijst van de
+vluchtelingen etensbonnen voor bv rijst van de UNHCR. Wij hebben eindelijk weer een echt bed……..heerlijk geslapen!
 
-UNHCR. Wij hebben eindelijk weer een echt bed……..heerlijk geslapen!
-
-Maandag 27 januari: Vroeg opstaan i.v.m. vertrek naar
-
-Mae Hong Son. Tjeerd komt niet, hij heeft afgemeld met een dubbele longontsteking. We werden opgehaald met een klein busje en kwamen rond 12 uur aan. Snel iets eten en vertrek naar een werkplek in een kerk. Dit was dicht bij een open vluchtelingenkamp d.w.z. dat de mensen naar ons toe mogen komen vanuit het kamp. Dit viel echter een beetje tegen. We hebben tot 16 uur gewerkt en daarna kwam er niemand meer. Men zei dat ze vandaag niet van het kamp af mochten, maar waarom niet…..? We zijn in een restaurantje gaan eten en nadat Leo weer alles in zijn dagboek geschreven had en de aantal metingen geteld waren, gingen we om 23 uur slapen.
+Maandag 27 januari: Vroeg opstaan i.v.m. vertrek naar Mae Hong Son. Tjeerd komt niet, hij heeft afgemeld met een dubbele longontsteking. We werden opgehaald met een klein busje en kwamen rond 12 uur aan. Snel iets eten en vertrek naar een werkplek in een kerk. Dit was dicht bij een open vluchtelingenkamp d.w.z. dat de mensen naar ons toe mogen komen vanuit het kamp. Dit viel echter een beetje tegen. We hebben tot 16 uur gewerkt en daarna kwam er niemand meer. Men zei dat ze vandaag niet van het kamp af mochten, maar waarom niet…..? We zijn in een restaurantje gaan eten en nadat Leo weer alles in zijn dagboek geschreven had en de aantal metingen geteld waren, gingen we om 23 uur slapen.
 
 Dinsdag 28 januari: Toch op tijd opgestaan en maar afwachten, hoeveel mensen we vandaag gaan zien. Ook nu was de opkomst minder dan verwacht. Jammer, maar het zij zo!
 
@@ -82,9 +66,7 @@ Woensdag 29 januari: Vandaag was de jeugd aan de beurt. In totaal hebben we
 
 mensen aan een leesbril konden helpen.
 
-Donderdag 30 januari: Op tijd vertrokken naar een dorpje aan de grens met
-
-Birma. Hiervoor moesten we met een bootje een rivier oversteken met alle brillen en apparatuur. Hier wonen de Karen, het volk van de langnekken. We hebben hier in een open gebouw (soort kiosk) midden in het centrum gewerkt. Dit was echt behelpen: rommelig, geen wachtruimte en erg warm. Om 12 uur snel iets gegeten en weer met het bootje terug en met het busje naar het volgende langnek-dorp. Hier had een mevrouw haar woonruimte ter beschikking gesteld.
+Donderdag 30 januari: Op tijd vertrokken naar een dorpje aan de grens met Birma. Hiervoor moesten we met een bootje een rivier oversteken met alle brillen en apparatuur. Hier wonen de Karen, het volk van de langnekken. We hebben hier in een open gebouw (soort kiosk) midden in het centrum gewerkt. Dit was echt behelpen: rommelig, geen wachtruimte en erg warm. Om 12 uur snel iets gegeten en weer met het bootje terug en met het busje naar het volgende langnek-dorp. Hier had een mevrouw haar woonruimte ter beschikking gesteld.
 
 Dus snel twee oogmeetruimtes gemaakt. Het was er druk en ook rommelig. De mensen zaten allemaal binnen. In totaal hebben we vandaag, ondanks al het reizen, toch nog 100 oog metingen kunnen doen.
 
@@ -92,9 +74,7 @@ Vrijdag 31 januari: Om 9 uur naar het vliegveld van Mae Hong Son. We vliegen om 
 
 Zaterdag 1 februari: Om 9 uur afscheid van Astrid en Berdien (onze begeleidsters). Om 9.30 uur een afspraak met Tjeerd Bouwma. We hebben hem een aantal spullen geschonken o.a. een pasdoos, Landolt letterkaart, zonnebrillen en het restant monturen. Deze dag zijn we nog met familie van George op stap geweest.
 
-Zondag 2 februari: Chiang Mai / Bangkok / Dubai en om 12.40 landen we in
-
-Amsterdam.
+Zondag 2 februari: Chiang Mai / Bangkok / Dubai en om 12.40 landen we in Amsterdam.
 
 Conclusie: we zijn blij dat we veel mensen hebben kunnen helpen op de kampen.
 

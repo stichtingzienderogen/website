@@ -3,16 +3,12 @@ titel: "Oekraïne 2010"
 land: "Oekraïne"
 regio: "Europa"
 datum: 2010-01-01
-samenvatting: "Op zaterdag 17 april 2010 vertrokken Bram Bol, George de Jong, John Moen,"
+samenvatting: "Op zaterdag 17 april 2010 vertrokken Bram Bol, George de Jong, John Moen, Rob Boon, Leo Copini en Robert-Jan Korteland op uitnodiging van de Henri Nouwen Stichting voor een missie naar de Oekraïne."
 hoofdfoto: /media/oekraine-2010/01.jpg
 oud_pdf: 2024/07/2010-Oekraine.pdf
 ---
 
-Op zaterdag 17 april 2010 vertrokken Bram Bol, George de Jong, John Moen,
-
-Rob Boon, Leo Copini en Robert-Jan Korteland op uitnodiging van de Henri
-
-Nouwen Stichting voor een missie naar de Oekraïne. In 12 dagen heeft het team honderden mensen geholpen aan een bril-op-maat in onder andere verzorgingstehuizen, gevangenissen en kindertehuizen.
+Op zaterdag 17 april 2010 vertrokken Bram Bol, George de Jong, John Moen, Rob Boon, Leo Copini en Robert-Jan Korteland op uitnodiging van de Henri Nouwen Stichting voor een missie naar de Oekraïne. In 12 dagen heeft het team honderden mensen geholpen aan een bril-op-maat in onder andere verzorgingstehuizen, gevangenissen en kindertehuizen.
 
 Rond 8.00 uur staat Roman met Ivanka voor de deur om ons te begeleiden naar de eerste ‘onderzoekslocatie’. Er voor de deur en in de portiek staat een groep mensen klaar om ons te verwelkomen. Meteen uitpakken. “Mannen, hier gaan we refractioneren. Dit is 6 meter, hier Snellen ringen kaarten, daar zitten de patiënten. In de andere ruimte doen we de vooronderzoeken en schrijven we bestaande gegevens uit. Hier stallen we monturen uit. Hier de kant en klaar tjes, hier de zonnebrillen en hier de correctiebrillen”.
 
@@ -22,9 +18,7 @@ Snel nog een kop koffie en laat iedereen maar binnen. Wat een rij mensen.
 
 Kinderen, ouderen, jongeren. Mensen nemen plaats in de ‘wachtruimte’ totdat ze aan de beurt zijn. Ik heb nog nooit zo veel objectieve metingen verricht met de skiascoop als vandaag. Bij veel mensen kom je oogziektes of degeneraties tegen, die niet verholpen kunnen worden. Dit is best triest, maar voordat we begonnen zei Bram tegen mij: “Robert-Jan, doe goed en kijk niet om, dat moet je constant in je achterhoofd houden”. Dat heb ik vandaag zeker gedaan. Een lange dag met vele indrukken, na weinig slaap en een lange heenreis, maar wat voelt dit goed!
 
-Dinsdag 20 april. Vandaag staat een rehabilitatiecentrum voor kinderen op het programma. Het andere team ging weer naar de Charity foundation. Het liep in
-
-Kolomyya helemaal vol met gehandicapten, zieke, mongoloïde, half-verlamde kinderen. Triest om te zien. We hadden een kleine ruimte. Benauwd, maar comfortabel genoeg om goede metingen te kunnen verrichten. We stalden de monturen weer uit en maakten alles gereed om te meten en te screenen. Wat een ellende! Wat een stank soms. Er kon geen raam open en we werken door tot
+Dinsdag 20 april. Vandaag staat een rehabilitatiecentrum voor kinderen op het programma. Het andere team ging weer naar de Charity foundation. Het liep in Kolomyya helemaal vol met gehandicapten, zieke, mongoloïde, half-verlamde kinderen. Triest om te zien. We hadden een kleine ruimte. Benauwd, maar comfortabel genoeg om goede metingen te kunnen verrichten. We stalden de monturen weer uit en maakten alles gereed om te meten en te screenen. Wat een ellende! Wat een stank soms. Er kon geen raam open en we werken door tot
 
 **15.00 uur. Toen hadden we enorm veel gedaan, maar er stonden nog veel**
 
@@ -36,9 +30,7 @@ Johnny doet de objectieve metingen met de Retinomax, stelt de brillen en handelt
 
 ![](/media/oekraine-2010/02.jpg)
 
-die ik deed waren met de skiascopie methode. In het begin lastig, omdat ik dit zo weinig doe in Nederland. Je merkt gewoon dat je er weer snel handig in wordt. Ik ben blij dat ik dit geleerd heb. Veel van de kinderen en gehandicapte volwassenen kunnen niet praten en hebben niet het intellect om überhaupt te begrijpen wat er gaande is. Een dag vol chaos, joelende kinderen, emoties en een goed gevoel! Ik zit nu in de auto op weg terug naar het hotel. Er staan hier veel ouderwetse waterpompen in de tuinen van de mensen en er lopen veel zwerfhonden langs de weg. De huizen zijn vervallen, de gordijnen smerig. Als je zo terug naar het hotel rijd, begin je te snappen, waarom veel van deze mensen stinken en smerige handen en vette haren hebben. De levensstandaard in
-
-Nederland is zoveel hoger! Vreemd dat ik er niet aan moet denken een dag over te slaan zonder te douchen. Wat staat ons allemaal nog te wachten deze missie.
+die ik deed waren met de skiascopie methode. In het begin lastig, omdat ik dit zo weinig doe in Nederland. Je merkt gewoon dat je er weer snel handig in wordt. Ik ben blij dat ik dit geleerd heb. Veel van de kinderen en gehandicapte volwassenen kunnen niet praten en hebben niet het intellect om überhaupt te begrijpen wat er gaande is. Een dag vol chaos, joelende kinderen, emoties en een goed gevoel! Ik zit nu in de auto op weg terug naar het hotel. Er staan hier veel ouderwetse waterpompen in de tuinen van de mensen en er lopen veel zwerfhonden langs de weg. De huizen zijn vervallen, de gordijnen smerig. Als je zo terug naar het hotel rijd, begin je te snappen, waarom veel van deze mensen stinken en smerige handen en vette haren hebben. De levensstandaard in Nederland is zoveel hoger! Vreemd dat ik er niet aan moet denken een dag over te slaan zonder te douchen. Wat staat ons allemaal nog te wachten deze missie.
 
 Ik weet één ding: Ik ga weer terug naar Nederland met een rugzak vol emotionele en professionele ervaring.
 
@@ -76,9 +68,7 @@ Er was één gevangene bij die meer rechten had en zat daar 8 jaar voor het vero
 
 Handen helemaal vol met inkt. Interessant was, dat we het gebouw niet meer uit konden. We konden niet naar buiten om even in de zon te gaan zitten. Het was er koud en vochtig. Gedurende de dag werden de bewaarders en officieren steeds milder. Het eis was gebroken toen de platte petten afgingen. Aan het einde van de dag kregen we van de directeur een toespraak, een bedankje en een paar, door gevangen gemaakte schilderijen. Opvallend is dat dit pas de tweede keer is dat wij persoonlijk bedankt worden voor onze diensten.
 
-Donderdag 29 april. Vanmorgen om 07.00 uur lekker ontbeten (Dat weten de
-
-Duitsers wel te bereiden) en om 7.30 uur in de auto gestapt. Zonder problemen rijden we tot 09.15 uur door, tanken en drinken een kop koffie in de restauratie van het tankstation. Hit the road again to Holland!
+Donderdag 29 april. Vanmorgen om 07.00 uur lekker ontbeten (Dat weten de Duitsers wel te bereiden) en om 7.30 uur in de auto gestapt. Zonder problemen rijden we tot 09.15 uur door, tanken en drinken een kop koffie in de restauratie van het tankstation. Hit the road again to Holland!
 
 Zonder verdere problemen rijden we nog uren door en nemen op een bepaald moment afscheid. Beide teams rijden via een andere route Nederland binnen.
 

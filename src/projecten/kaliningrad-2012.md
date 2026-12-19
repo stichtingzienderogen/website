@@ -10,8 +10,6 @@ oud_pdf: 2024/07/2012-Kaliningrad.pdf
 
 **Op verzoek van de Blindenbond uit Kaliningrad gaan Robert Bos, Frank Koole (oogarts), Rob Rijnja en Karel de Vries op 25 september via Riga naar Kaliningrad. Een vervolg op een werkbezoek in 2008 en 2010**
 
-
-
 ## Kort verslag werkbezoek van de Stichting Zienderogen te
 
 ## Heemskerk aan Jantarnyj / Kaliningrad in Rusland van 25-09
@@ -20,13 +18,9 @@ oud_pdf: 2024/07/2012-Kaliningrad.pdf
 
 **Inleiding.**
 
-Op verzoek van de Stichting Zienderogen gaan Robert Bos (opticien), Frank
+Op verzoek van de Stichting Zienderogen gaan Robert Bos (opticien), Frank Koole (oogarts), Rob Rijnja (optometrist) en Karel de Vries (low vision specialist)
 
-Koole (oogarts), Rob Rijnja (optometrist) en Karel de Vries (low vision specialist)
-
-op 25 september via Riga naar Kaliningrad. Dit op verzoek van de Invalidenbond/
-
-Blindenbond aldaar. Een vervolg op een werkbezoek in 2008 en 2010.
+op 25 september via Riga naar Kaliningrad. Dit op verzoek van de Invalidenbond/ Blindenbond aldaar. Een vervolg op een werkbezoek in 2008 en 2010.
 
 **Start.**
 
@@ -48,9 +42,7 @@ Bij een persoon was de oogdruk veel te hoog. Frank heeft bij een supermarkt met 
 
 De zaterdagmiddag hebben wij vrij gehouden om wat van de omgeving te gaan zien. Toen zijn we onder anderen in Rauschen naar een orgelconcert te gaan.
 
-Zondag 30 september: 49 pers., bezoek van 2 oogartsen en assistenten uit
-
-Kaliningrad. Aan hen hebben we laten zien wat we doen. Karel geeft een presentatie met behulp van onze tolk over Low Vision. 1-10 60 pers., 2-10 65 pers. bekeken en opgemeten.
+Zondag 30 september: 49 pers., bezoek van 2 oogartsen en assistenten uit Kaliningrad. Aan hen hebben we laten zien wat we doen. Karel geeft een presentatie met behulp van onze tolk over Low Vision. 1-10 60 pers., 2-10 65 pers. bekeken en opgemeten.
 
 Op woensdag 3 oktober hebben we in Kaliningrad een bezoek gebracht aan de volgende 5 locaties:
 
@@ -84,11 +76,7 @@ het Centrum rond gekeken. Het weer zat reuze mee en was het goed vertoeven in de
 
 **Low Vision.**
 
-Elke dag waren er personen die een laag gezichtsvermogen hadden waar zelfs een sterke leesbril onvoldoende was om te kunnen lezen. Met een zelfgemaakte
-
-Russische leesproef werd de noodzakelijke vergroting bepaald. We hebben personen kunnen helpen met een vergrootglas en/of een standloep. (11x) Bij 2 personen was de noodzakelijke vergroting die ze nodig hadden boven de 10x
-
-Die konden we niet helpen omdat die een beeldschermloep nodig hadden om weer te kunnen lezen. Een beeldschermloep kan van 4-40x vergroting. Twee andere personen wilden niet met een optisch hulpmiddel gaan werken.
+Elke dag waren er personen die een laag gezichtsvermogen hadden waar zelfs een sterke leesbril onvoldoende was om te kunnen lezen. Met een zelfgemaakte Russische leesproef werd de noodzakelijke vergroting bepaald. We hebben personen kunnen helpen met een vergrootglas en/of een standloep. (11x) Bij 2 personen was de noodzakelijke vergroting die ze nodig hadden boven de 10x Die konden we niet helpen omdat die een beeldschermloep nodig hadden om weer te kunnen lezen. Een beeldschermloep kan van 4-40x vergroting. Twee andere personen wilden niet met een optisch hulpmiddel gaan werken.
 
 **Conclusie.**
 

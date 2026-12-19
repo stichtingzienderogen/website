@@ -25,12 +25,12 @@ function wereldkaart(projecten) {
   const bezocht = new Set(Object.keys(per).map((l) => PLAATSEN[l].land).filter(Boolean));
   const vormen = landen.map((f) => `<path d="${pad(f)}"${bezocht.has(f.properties.name) ? ' class="bezocht"' : ""}/>`).join("");
   const stippen = Object.entries(per)
-    .sort((a, b) => b[1].length - a[1].length)
+    .sort((a, b) => b[1].length - a[1].length) // grote eerst, kleine erbovenop
     .map(([l, lijst]) => {
       const [x, y] = proj(PLAATSEN[l].xy);
-      const r = (4.5 + Math.sqrt(lijst.length) * 2.6).toFixed(1);
+      const r = (3.6 + Math.sqrt(lijst.length) * 1.7).toFixed(1);
       lijst.sort((a, b) => b.j - a.j);
-      return `<a class="stip" href="/projecten/?land=${encodeURIComponent(l)}" data-land="${esc(l)}" data-missies='${esc(JSON.stringify(lijst))}' aria-label="${esc(l)}: ${lijst.length} ${lijst.length === 1 ? "missie" : "missies"}"><circle class="halo" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(+r + 5).toFixed(1)}"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r}"/><title>${esc(l)} (${lijst.length})</title></a>`;
+      return `<a class="stip" href="/projecten/?land=${encodeURIComponent(l)}" data-land="${esc(l)}" data-missies='${esc(JSON.stringify(lijst))}' aria-label="${esc(l)}: ${lijst.length} ${lijst.length === 1 ? "missie" : "missies"}"><circle class="halo" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(+r + 3).toFixed(1)}"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r}"/><title>${esc(l)} (${lijst.length})</title></a>`;
     })
     .join("");
   return `<svg class="kaart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Wereldkaart met de bestemmingen van onze missies"><g class="landen">${vormen}</g><g class="stippen">${stippen}</g></svg>`;
@@ -43,7 +43,7 @@ const MAANDEN = ["januari", "februari", "maart", "april", "mei", "juni", "juli",
 export default function (cfg) {
   cfg.addPassthroughCopy({ "src/assets": "assets" });
   cfg.addPassthroughCopy({ "src/favicon.png": "favicon.png" });
-  cfg.addPassthroughCopy({ "src/.htaccess": ".htaccess" });
+  cfg.addPassthroughCopy({ "src/formulier.php": "formulier.php" });
 
   cfg.addPassthroughCopy({ "src/media": "media" });
   // Foto's worden getoond zoals ze zijn (de originelen van de stichting). Nieuwe uploads verkleint de bouwstap op GitHub
@@ -77,7 +77,7 @@ export default function (cfg) {
   cfg.addTransform("fotos", function (html) {
     if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) return html;
     const figuur = (img) => {
-      const t = img.match(/\stitle="([^"]*)"/);
+      const t = img.match(/\stitle="([^"]*)"/) || img.match(/\salt="([^"]+)"/);
       const kaal = img.replace(/\stitle="[^"]*"/, "");
       return `<figure>${kaal}${t && t[1] ? `<figcaption>${t[1]}</figcaption>` : ""}</figure>`;
     };

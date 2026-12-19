@@ -3,26 +3,20 @@ titel: "Uganda 2023"
 land: "Oeganda"
 regio: "Afrika"
 datum: 2023-01-01
-samenvatting: "Met Johan Bergen, Robert Bos en Marianne Klaassen en Gabrielle van der Kamp"
+samenvatting: "Met Johan Bergen, Robert Bos en Marianne Klaassen en Gabrielle van der Kamp (Otuke.)"
 hoofdfoto: /media/uganda-2023-2/01.jpg
 oud_pdf: 2024/07/2023-Uganda.pdf
 ---
 
-Met Johan Bergen, Robert Bos en Marianne Klaassen en Gabrielle van der Kamp
-
-(Otuke.)
+Met Johan Bergen, Robert Bos en Marianne Klaassen en Gabrielle van der Kamp (Otuke.)
 
 Zondag 19-3
 
-Vroeg opgestaan om met de taxi naar Schiphol te gaan. Daar kwamen ook Johan,
-
-Robert en Gabrielle.
+Vroeg opgestaan om met de taxi naar Schiphol te gaan. Daar kwamen ook Johan, Robert en Gabrielle.
 
 Ingecheckt werd alles gevraagd van visa en gele koorts. Gelukkig hadden we bij ons alle koffers ingecheckt door de douane en wachten totdat onze vlucht ging.
 
-Tussenstop in Ruwanda om door te vliegen naar Entebbe. Daar aangekomen weer door de beveiliging en daar werd ons van alles gevraagd. Gabrielle had de nodige papieren en we werden opgewacht door Mozes. Met de 4x4 midden in de nacht naar ons hotel in
-
-Kampala. Kort nachtje.
+Tussenstop in Ruwanda om door te vliegen naar Entebbe. Daar aangekomen weer door de beveiliging en daar werd ons van alles gevraagd. Gabrielle had de nodige papieren en we werden opgewacht door Mozes. Met de 4x4 midden in de nacht naar ons hotel in Kampala. Kort nachtje.
 
 Maandag 20-3
 
@@ -38,9 +32,7 @@ Gabrielle stond in de winkel, Robert deed het vooronderzoek en Johan en ik ginge
 
 Woensdag 22-3
 
-Wederom naar Barlonyo gegaan en daar de mensen gezien van de groepen Bedi
-
-Agonya, Bedi Mar en Awe I can.
+Wederom naar Barlonyo gegaan en daar de mensen gezien van de groepen Bedi Agonya, Bedi Mar en Awe I can.
 
 Eerst alles klaar gezet om daarna na de inschrijving de mensen te onderzoeken. We hebben een nieuwe strategie afgesproken: Robert en ik doen het voor onderzoek en vragen wat hun probleem is. Johan is aan het refractioneren. Wat je wel meteen merkt bij de mensen is dat ze enorm accommoderen dus heel veel min, maar na vragen en zelfs de visus zonder bril kom je er toch achter dat ze veraf meestal goed zien en dat ze een leesbril nodig hebben. Met briefje en sterkte gingen ze naar Gabrielle om een leesbril uit te zoeken.
 
@@ -54,9 +46,7 @@ De bevolking wachtte ons al op. Rustig zittend onder the mango tree. Die ochtend
 
 Vrijdag 24-3
 
-Op weg naar district Ogur, daar de groepen Acen Adiro, Badi en Papi, Bedo Abeda en
-
-Kuc Odwogo gezien.
+Op weg naar district Ogur, daar de groepen Acen Adiro, Badi en Papi, Bedo Abeda en Kuc Odwogo gezien.
 
 We gingen eerst naar de spaargroep van Gabrielle om daar 30 geiten af te leveren.
 
@@ -72,13 +62,9 @@ Onderweg gingen Rowena en Johan oefenen voor zondag omdat we dan naar de kerk gi
 
 Heel leuk en gezellig in de 4x4.
 
-Johan refractioneert Robert en ik doen het vooronderzoek, Gabrielle in het winkeltje en
+Johan refractioneert Robert en ik doen het vooronderzoek, Gabrielle in het winkeltje en Rowena doet eerst de visus zonder correctie. Nu bijna een week bezig en het gaat steeds beter. We worden een geoliede machine.
 
-Rowena doet eerst de visus zonder correctie. Nu bijna een week bezig en het gaat steeds beter. We worden een geoliede machine.
-
-Veel mensen hebben een leesbril nodig, maar ook enkele gewoon een bril voor in de verte. Maar wat je ook veel ziet zijn trauma ogen,
-
-Ook krijg je vaak de vraag te horen last van tranen corpus alienum gevoel, pijn rood.
+Veel mensen hebben een leesbril nodig, maar ook enkele gewoon een bril voor in de verte. Maar wat je ook veel ziet zijn trauma ogen, Ook krijg je vaak de vraag te horen last van tranen corpus alienum gevoel, pijn rood.
 
 Maar dat is te begrijpen als je alles met een brommer doet zonder bescherming voor je ogen dus geen bril maar ook geen helm met scherm. Zo gaat dat hier. Onverharde wegen, veel stof, vuil ed.
 
@@ -92,15 +78,11 @@ Johan en Rowena hebben hun lied gezongen wat iedereen heel erg leuk vond.
 
 Maandag 27-3
 
-Vertrek naar Alebtong, groepen Orib Cing Woro en Ryenko, Apit Pe Nyek,Gen Tici
-
-Je leert hier heel veel. Het is oogheelkunde bij de basis maar je kijkt ook naar de bevolking. Je scant hun even , kijkt naar hun handen, hun voeten en je weet eigenlijk al dit wordt een leesbril maar je hebt ook leraren of verpleegkundigen en die hebben dan toch ook nog een vertebril nodig.
+Vertrek naar Alebtong, groepen Orib Cing Woro en Ryenko, Apit Pe Nyek,Gen Tici Je leert hier heel veel. Het is oogheelkunde bij de basis maar je kijkt ook naar de bevolking. Je scant hun even , kijkt naar hun handen, hun voeten en je weet eigenlijk al dit wordt een leesbril maar je hebt ook leraren of verpleegkundigen en die hebben dan toch ook nog een vertebril nodig.
 
 Dinsdag 28-3
 
-Vertrek naar Okwang, groepen Mak Aber, Gum Pe Rom en Ageno Rwot
-
-Daar werd een hele grote groep onderzocht. Ook kregen sommigen een veiligheidsbril of zonnebril maar de meesten toch een leesbril. Wat doet dat je goed als ze een leesbril opzetten en dan glimlachen en vertellen hoe ik het wel zie. Hoe mooi is dat.
+Vertrek naar Okwang, groepen Mak Aber, Gum Pe Rom en Ageno Rwot Daar werd een hele grote groep onderzocht. Ook kregen sommigen een veiligheidsbril of zonnebril maar de meesten toch een leesbril. Wat doet dat je goed als ze een leesbril opzetten en dan glimlachen en vertellen hoe ik het wel zie. Hoe mooi is dat.
 
 En hier doen we het voor.
 
@@ -128,11 +110,7 @@ Uganda wat ben je mooi maar wat een verdriet heb je meegemaakt.
 
 Op een school zag ik dit gedicht en dat zegt alles over dit mooie en ingewikkelde land.
 
-We yong women and men of Uganda Are matching along the path of education
-
-Singing and dancing with joy together Unithing for a better Uganda
-
-We are the pillers of tomorrow's Uganda Let's rise now embrace true knowledge.
+We yong women and men of Uganda Are matching along the path of education Singing and dancing with joy together Unithing for a better Uganda We are the pillers of tomorrow's Uganda Let's rise now embrace true knowledge.
 
 Geschreven door Marianne Klaassen.
 

@@ -12,13 +12,7 @@ oud_pdf: 2024/07/2016-Oekraine.pdf
 
 ## L’viv
 
-
-
-Op de vroege ochtend van zondag 25 september hebben we afgesproken op
-
-Schiphol. We moeten om 9.50 uur boarden dus drinken we eerst gezellig een kop koffie met een appelpunt. De eerste grapjes worden gemaakt en ik heb zin in het avontuur dat ons te wachten staat. We moeten een tussenlanding maken op
-
-Warschau en vliegen dan vanuit daar weer door naar Lviv in de Oekraïne.
+Op de vroege ochtend van zondag 25 september hebben we afgesproken op Schiphol. We moeten om 9.50 uur boarden dus drinken we eerst gezellig een kop koffie met een appelpunt. De eerste grapjes worden gemaakt en ik heb zin in het avontuur dat ons te wachten staat. We moeten een tussenlanding maken op Warschau en vliegen dan vanuit daar weer door naar Lviv in de Oekraïne.
 
 Gelukkig weet George te regelen dat we na de landing direct met een busje door kunnen naar het vliegtuig wat op ons staat te wachten. Goed geregeld.
 

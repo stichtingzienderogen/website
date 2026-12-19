@@ -10,33 +10,19 @@ oud_pdf: 2024/07/2016-2-Roemenie-.pdf
 
 **Op uitnodiging van Erik Merx (stichting ORA) vertrekken Roel Huiskens, John Moen, Leo en Erna Leenders naar de regio Constanta aan de zwarte zee. Erik een verzoek gekregen van de christelijke organisatie Stepping stone Missions om onder de zigeuners aan het werk te gaan. Na een succesvolle missie in 2012, reizen ze nu ook af naar Medgidia, maar gaan daar vervolgens in de omgeving aan het werk.**
 
-
-
 Dag 1 zondag 29/5/16
 
 Voor mij is het de eerste missie met Zienderogen, voor Leo en Erna is het inmiddels al de 15e keer. John Moen zou ook mee gegaan zijn op deze missie, maar moest helaas verstek laten gaan vanwege gezondheidsredenen.
 
-Opgehaald van Boekarest Airport door 2 jonge mannen, waarvan 1 (pastor
+Opgehaald van Boekarest Airport door 2 jonge mannen, waarvan 1 (pastor Klaus) meteen herkend wordt door Leo en Erna van hun laatste missie naar Roemenië , 4 jaar geleden (missie Roemenië 2012). Hij draagt nog met trots zijn Marco Polo bril die toen is aangemeten.
 
-Klaus) meteen herkend wordt door Leo en Erna van hun laatste missie naar
-
-Roemenië , 4 jaar geleden (missie Roemenië 2012). Hij draagt nog met trots zijn
-
-Marco Polo bril die toen is aangemeten.
-
-Na 2 uur rijden komen we aan in Medgidia (40.000 inwoners) bij het Community
-
-Centre waar we zullen verblijven. Het ziet er allemaal prima uit en de jonge hartelijke mensen die aanwezig zijn leiden ons trots rond. Het is een voormalig staats gebouw, van waaruit vroeger de bouw van het kanaal gecoördineerd werd. Het gebouw is door de Amerikaanse Cindy Getchman volledig gerenoveerd en doet dienst doet als peuteren kleuterschool, bibliotheek, apotheek onder de vlag van de orthodox Christelijke religie en haar organisatie
-
-“Stepping Stone Missions”. Met name kleuters en peuters van Roma uit de directe omgeving worden hier begeleid in persoonlijke hygiëne en onderwijs, zaken die voor hen niet vanzelfsprekend zijn.
+Na 2 uur rijden komen we aan in Medgidia (40.000 inwoners) bij het Community Centre waar we zullen verblijven. Het ziet er allemaal prima uit en de jonge hartelijke mensen die aanwezig zijn leiden ons trots rond. Het is een voormalig staats gebouw, van waaruit vroeger de bouw van het kanaal gecoördineerd werd. Het gebouw is door de Amerikaanse Cindy Getchman volledig gerenoveerd en doet dienst doet als peuteren kleuterschool, bibliotheek, apotheek onder de vlag van de orthodox Christelijke religie en haar organisatie “Stepping Stone Missions”. Met name kleuters en peuters van Roma uit de directe omgeving worden hier begeleid in persoonlijke hygiëne en onderwijs, zaken die voor hen niet vanzelfsprekend zijn.
 
 ![](/media/roemenie-2016/02.jpg)
 
 Dag 2 maandag 30/5/16
 
-Bij het voormalig ziekenhuisje (5 jaar geleden gesloten door de regering) staan al een paar mensen te wachten. Ons
-
-“winkeltje” opgezet en meteen beginnen. Het grote aantal wachtende klanten brengt als snel het besef dat er weinig tijd is om te treuzelen, tenslotte zullen alle mensen aan het einde van de dag geholpen moeten zijn.
+Bij het voormalig ziekenhuisje (5 jaar geleden gesloten door de regering) staan al een paar mensen te wachten. Ons “winkeltje” opgezet en meteen beginnen. Het grote aantal wachtende klanten brengt als snel het besef dat er weinig tijd is om te treuzelen, tenslotte zullen alle mensen aan het einde van de dag geholpen moeten zijn.
 
 Leo en Erna screenen met de auto refractometer, vragen naar problemen voor veraf en nabij, en meten bestaande brillen door. Mensen worden meteen geholpen met een standaard leesbril of doorgestuurd naar mij. Ik neem de visus zonder correctie en zet de auto refractometer waarden in de pasbril, en refractioneer verder uit. Opvallend veel mensen met lage tot zeer lage visus, veel cataract, waarvan we weten dat t van behandelen meestal niet zal komen vanwege de kosten. Dus dan maar de visus zoveel mogelijk opkrikken, bv. van 0,1 naar 0,4, daar krullende mondhoeken al behoorlijk van omhoog. Ook mensen met een visus van 0,3 zonder afstand visusklachten, die niet autorijden. Het wordt duidelijk dat de mensen hun ogen hier heel anders gebruiken dan in onze maatschappij het geval is. Geen IPads, weinig verkeer, veel mensen die het dorp nooit uit komen etc. Heel bijzonder om deze mensen van zo dichtbij, in geur en kleur, mee te maken. Communicatie met de klanten loopt goed via de assistenten en vertaler. De oogst van vandaag: 80 metingen, 25 recept brillen en 22 standaard leesbrillen aangemeten.
 
@@ -44,9 +30,7 @@ Overmorgen komen we hier weer terug.
 
 Dag 3 dinsdag 31/5/16
 
-’s Middags trekt een jongen van 9 jaar de aandacht van Leo, een van zijn ogen staat helemaal naar binnen en de jongen ziet er uit alsof hij het er ook psychisch nogal zwaar mee heeft. Zijn ouders zijn niet in staat om de evt. medische behandeling te betalen. We maken foto’s, Leo wil contact gaan leggen met een oogarts die hij kent, om te kijken of er mogelijkheden zijn om deze jongen in
-
-Nederland te laten behandelen. Arme mensen hier, ze hebben te eten en een dak boven hun hoofd, maar daar is alles wel mee gezegd. Deze mensen zijn overal blij mee, stellen nauwelijks eisen aan het montuur. Onze winkel heeft weer goed gedraaid: 85 metingen, 31 recept brillen en 35 leesbrillen aangemeten.
+’s Middags trekt een jongen van 9 jaar de aandacht van Leo, een van zijn ogen staat helemaal naar binnen en de jongen ziet er uit alsof hij het er ook psychisch nogal zwaar mee heeft. Zijn ouders zijn niet in staat om de evt. medische behandeling te betalen. We maken foto’s, Leo wil contact gaan leggen met een oogarts die hij kent, om te kijken of er mogelijkheden zijn om deze jongen in Nederland te laten behandelen. Arme mensen hier, ze hebben te eten en een dak boven hun hoofd, maar daar is alles wel mee gezegd. Deze mensen zijn overal blij mee, stellen nauwelijks eisen aan het montuur. Onze winkel heeft weer goed gedraaid: 85 metingen, 31 recept brillen en 35 leesbrillen aangemeten.
 
 Dag 4 woensdag 2/6/16
 
@@ -70,11 +54,7 @@ Cindy (de initiatiefneemster van t community center) kwam even hi zeggen, een ge
 
 Dag 7 zaterdag 4/6/16
 
-Naar het plaatsje in het Oosten: Mircea Voda, een kerkje, weer met een schilderachtig toilet in de achtertuin, een dubbele deze keer. Vandaag assisteren
-
-Nicoletta, een rechtenstudente en Mirella, de aangenomen dochter van Cindy ons. Twee leuke betrokken meiden die goed
-
-Engels spreken, werkt perfect. Een meisje met pruillipje steelt ons hart. Een aantal van onze klanten heeft wel een bril, maar laat hem vooral in de tas laten zitten… Leo legt uit dat de bril “op de neus” beter functioneert dan “in de box”.
+Naar het plaatsje in het Oosten: Mircea Voda, een kerkje, weer met een schilderachtig toilet in de achtertuin, een dubbele deze keer. Vandaag assisteren Nicoletta, een rechtenstudente en Mirella, de aangenomen dochter van Cindy ons. Twee leuke betrokken meiden die goed Engels spreken, werkt perfect. Een meisje met pruillipje steelt ons hart. Een aantal van onze klanten heeft wel een bril, maar laat hem vooral in de tas laten zitten… Leo legt uit dat de bril “op de neus” beter functioneert dan “in de box”.
 
 Aardig productie gemaakt vandaag: 99 metingen gedaan, 12 recept brillen en 21 leesbrillen verkocht. Veel mensen blij gemaakt, daar doen we het
 
@@ -88,9 +68,7 @@ Ruim voor 10.00 komen we bij de kerk aangelopen, ontvangst met koffie en thee en
 
 Morgen en overmorgen gaan we hier in Medgidia aan het werk, hier in het community-center. Volgens Leo en Erna zal het publiek hier anders zijn dan in de echte kleine dorpjes waar we al geweest zijn. Tot onze schrik beginnen de monturen een beetje op te raken.. We besluiten om zuiniger te gaan doen, alleen brillen voor te schrijven aan mensen die het echt nodig hebben en het niet kunnen betalen.
 
-Dag 9+10 maandag 6/6/16 en dinsdag 6/7/16
-
-Gelukkig vinden we toch nog een doos met monturen tussen onze spullen, waardoor de schaarste ineens voorbij is. Gisteren en vandaag hebben we 240 mensen gezien, resulterend in 40 recept brillen en 58 leesbrillen.
+Dag 9+10 maandag 6/6/16 en dinsdag 6/7/16 Gelukkig vinden we toch nog een doos met monturen tussen onze spullen, waardoor de schaarste ineens voorbij is. Gisteren en vandaag hebben we 240 mensen gezien, resulterend in 40 recept brillen en 58 leesbrillen.
 
 Dag 11 woensdag 8/6/16
 

@@ -3,22 +3,18 @@ titel: "Moldavië 2019"
 land: "Moldavië"
 regio: "Europa"
 datum: 2019-01-01
-samenvatting: "In alle vroegte vertrokken wij vandaag als een team opticiens en optometristen namens"
+samenvatting: "In alle vroegte vertrokken wij vandaag als een team opticiens en optometristen namens Stichting Zienderogen op uitnodiging van Max maakt Mogelijk naar Moldavië."
 hoofdfoto: /media/moldavie-2019/01.jpg
 oud_pdf: 2024/07/2019-Moldavie.pdf
 ---
 
-In alle vroegte vertrokken wij vandaag als een team opticiens en optometristen namens
-
-Stichting Zienderogen op uitnodiging van Max maakt Mogelijk naar Moldavië. Om bij de allerarmsten in dat land oogmetingen te doen, en waar mogelijk hun zicht te verbeteren met een bril. Daar waar we onderweg bij de douane een opgestoken duim kregen, na uitleg te hebben gegeven over de opzichtige handbagage + inhoud (koffers met grote rode kruizen erop???), wachtte ons bij aankomst in Moldavië een onaangename verrassing.
+In alle vroegte vertrokken wij vandaag als een team opticiens en optometristen namens Stichting Zienderogen op uitnodiging van Max maakt Mogelijk naar Moldavië. Om bij de allerarmsten in dat land oogmetingen te doen, en waar mogelijk hun zicht te verbeteren met een bril. Daar waar we onderweg bij de douane een opgestoken duim kregen, na uitleg te hebben gegeven over de opzichtige handbagage + inhoud (koffers met grote rode kruizen erop???), wachtte ons bij aankomst in Moldavië een onaangename verrassing.
 
 Onze apparatuur, pasdozen en
 
 ![](/media/moldavie-2019/02.jpg)
 
-meegebrachte gedoneerde brillen kwamen ‘illegaal’ het land binnen en kon handelswaar zijn. De in landstaal keurig opgestelde brief van Stichting
-
-Max maakt Mogelijk mocht niet baten:
+meegebrachte gedoneerde brillen kwamen ‘illegaal’ het land binnen en kon handelswaar zijn. De in landstaal keurig opgestelde brief van Stichting Max maakt Mogelijk mocht niet baten:
 
 de strenge douaniers waren onvermurwbaar. Tijdens onze voorspoedig verlopen en relaxte reis hadden we gepland om meteen bij aankomst naar de bestemming te rijden om het toegewezen lokaal alvast in te richten.
 
@@ -64,9 +60,7 @@ Wat voor sterkte zit erin??? -6.00
 
 Note to self: misschien een idee om een bril detector te plaatsen. Gelukkig kunnen we er smakelijk om lachen!
 
-Tussen de bedrijven door is er deze dag ook nog een cameraploeg aanwezig van
-
-Omroep Max, inclusief Jan Slagter zelf. We zijn erg benieuwd wat ervan overblijft en verheugen ons op de uitzending, waarschijnlijk eind juli dit jaar!
+Tussen de bedrijven door is er deze dag ook nog een cameraploeg aanwezig van Omroep Max, inclusief Jan Slagter zelf. We zijn erg benieuwd wat ervan overblijft en verheugen ons op de uitzending, waarschijnlijk eind juli dit jaar!
 
 Moldavië mei 2019 rest van de week
 

@@ -28,9 +28,7 @@ Eenmaal aangekomen bij het huis waar we de mensen gingen screenen stonden er al 
 
 Eenmaal door de menigte heen richtten we onze ruimte in. De taken waren al snel verdeeld: Leo deed alle voormetingen, Michael, Rob & Jeroen deden de metingen en onderzoeken, Bram zorgde voor de monturen.
 
-Een team die vanaf de eerste minuut zo op elkaar was ingespeeld dat het liep als een trein. Dan bedoel ik wel de Nederlandse trein en niet de slome trein van
-
-Moldavië. Dat bleek wel aan het eindresultaat te zien. In 8 dagen hadden we
+Een team die vanaf de eerste minuut zo op elkaar was ingespeeld dat het liep als een trein. Dan bedoel ik wel de Nederlandse trein en niet de slome trein van Moldavië. Dat bleek wel aan het eindresultaat te zien. In 8 dagen hadden we
 
 **1089(!) mensen gescreend.**
 

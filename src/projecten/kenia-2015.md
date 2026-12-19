@@ -10,17 +10,9 @@ oud_pdf: 2024/07/2015-Kenia.pdf
 
 **Op uitnodiging van Stichting Oloonkolin gaan 4 specialisten aan het werk voor de, misschien wel bekendste Afrikaanse stam, de Maasai. Van oudsher waren de Maasai nomaden, die met hun kuddes vee rond trokken door Oost-Afrika. Sinds enkele decennia, echter, is geleidelijk aan hun traditionele levenswijze een eind gekomen door steeds verdere verdeling van gronden, waardoor de Maasai niet langer ongehinderd kunnen rondtrekken. Veel Maasai hebben zich dan ook inmiddels gevestigd in nederzettingen en dorpen, onder meer in het gebied Trans Mara, wat ligt in het zuidwestelijk deel van Kenya, Narok county, midden in de Rift Valley (een provincie in Kenia). In het gebied Trans Mara leven bijna driehonderdduizend Maasai.**
 
+Op zondag 1 februari hebben Rob Boon, Kim Driessen, Megan Klooster en ik (Maikel Vermeer) om half 5 ’s ochtends afgesproken op luchthaven Schiphol. Na een overstap in Zürich, landde ons vliegtuig om 19:15 lokale tijd in Nairobi. Bij het betreden van de terminal werd er van iedere passagier een thermische scan gemaakt, een inefficiënte methode volgens mij, maar het creëert in ieder geval een gevoel van veiligheid.
 
-
-Op zondag 1 februari hebben Rob Boon, Kim Driessen, Megan Klooster en ik
-
-(Maikel Vermeer) om half 5 ’s ochtends afgesproken op luchthaven Schiphol. Na een overstap in Zürich, landde ons vliegtuig om 19:15 lokale tijd in Nairobi. Bij het betreden van de terminal werd er van iedere passagier een thermische scan gemaakt, een inefficiënte methode volgens mij, maar het creëert in ieder geval een gevoel van veiligheid.
-
-Zelf was ik bang dat het alarm af zou gaan; ik had niet stiekem ebola hemorragische koorts, maar wel heel wat moeite met acclimatiseren, vanwege de drie lagen winterkleding die ik nog droeg. Buiten werden we begroet door
-
-Vivian, David en Eeric, ieder van een andere partij, die ons werk en verblijf in
-
-Oloonkolin mogelijk maakten.
+Zelf was ik bang dat het alarm af zou gaan; ik had niet stiekem ebola hemorragische koorts, maar wel heel wat moeite met acclimatiseren, vanwege de drie lagen winterkleding die ik nog droeg. Buiten werden we begroet door Vivian, David en Eeric, ieder van een andere partij, die ons werk en verblijf in Oloonkolin mogelijk maakten.
 
 ![](/media/kenia-2015/02.jpg)
 
@@ -36,13 +28,9 @@ Het was inmiddels zaterdag. Dankzij de goede voorbereiding van het lokale team, 
 
 Opmerkelijk om te zien hoe verschillende levensstijlen van mensen de ogen kunnen beïnvloeden.
 
-Maandag vertrokken we naar Emarti, waar we op de heenweg getuigen waren van een aframmeling van een schoolklas, die buiten voor de school in een grote rij op de grond lagen. Dat zijn helaas de minder mooie dingen, die je tijdens zo’n verder prachtige reis ook te zien krijgt. De kinderen die anders altijd lachen, voor ons zongen en dansten begonnen massaal te brullen bij het verschijnen van
+Maandag vertrokken we naar Emarti, waar we op de heenweg getuigen waren van een aframmeling van een schoolklas, die buiten voor de school in een grote rij op de grond lagen. Dat zijn helaas de minder mooie dingen, die je tijdens zo’n verder prachtige reis ook te zien krijgt. De kinderen die anders altijd lachen, voor ons zongen en dansten begonnen massaal te brullen bij het verschijnen van Megan in haar witte doktersjas. Een beetje doordat Megan blank is, maar vooral omdat ze dachten dat ze spuiten zouden krijgen, bleek achteraf.
 
-Megan in haar witte doktersjas. Een beetje doordat Megan blank is, maar vooral omdat ze dachten dat ze spuiten zouden krijgen, bleek achteraf.
-
-De laatste twee dagen hebben we in Kirindon aan huis gewerkt, wat een welverdiende rust gaf. Even hadden we hoop de laatste dag onze 2000ste screening te doen. Het zijn er uiteindelijk 1878 geworden. Een geweldig aantal, waarvoor iedereen gedurende acht dagen hard heeft gewerkt. Ook onze drie tolken, waarvan we later deze dag afscheid hebben genomen. We hebben in
-
-Oloonkolin een hoop leesen zonnebrillen achtergelaten. Maar ook kennis over oog gezondheid en de bijbehorende noodzaak van fatsoenlijke ooghygiëne.
+De laatste twee dagen hebben we in Kirindon aan huis gewerkt, wat een welverdiende rust gaf. Even hadden we hoop de laatste dag onze 2000ste screening te doen. Het zijn er uiteindelijk 1878 geworden. Een geweldig aantal, waarvoor iedereen gedurende acht dagen hard heeft gewerkt. Ook onze drie tolken, waarvan we later deze dag afscheid hebben genomen. We hebben in Oloonkolin een hoop leesen zonnebrillen achtergelaten. Maar ook kennis over oog gezondheid en de bijbehorende noodzaak van fatsoenlijke ooghygiëne.
 
 Zoveel onwetende mensen die zich hebben gemeld met droge prikkelende ogen, wat simpelweg door al het zand, fijnstof, de wind en zonlicht veroorzaakt wordt.
 
@@ -58,9 +46,7 @@ Daar hebben wij afscheid genomen van David en Kemboi, onze verdraaid goede chauf
 
 Bedankt stichting Zienderogen!
 
-Links naar rechts; Vivian, David, Wilson (tolk), dokter Duncan, Rob, Megan,
-
-Maikel, Kim, Daniel (tolk) en selfie koning Emanuel (tolk)
+Links naar rechts; Vivian, David, Wilson (tolk), dokter Duncan, Rob, Megan, Maikel, Kim, Daniel (tolk) en selfie koning Emanuel (tolk)
 
 Het volledige verslag, geschreven door Megan, Maikel Vermeer, 14 maart 2015
 

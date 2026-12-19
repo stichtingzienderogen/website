@@ -12,8 +12,4 @@ Veel aandacht ging uit naar het land, dat we ‘het Armenhuis van Europa’ noem
 
 **145.000 euro. “Zienderogen” heeft besloten zich hiervoor sterk te maken. Er is**
 
-een beroep gedaan op ‘Wilde Ganzen’. We hielpen ook met p.c.’s, braillepapier, muziekinstrumenten en geleidestokken. Veel hulp ging uit naar ons Optisch
-
-Centrum ‘Osman Kazazi’ in Barbullush. Er kwam een koninklijke gift binnen, die het mogelijk maakte een flinke generator te kopen, want grote delen van de winter zit Albanië zonder stroom! Omdat de inslijpmachine het begaf, moesten we een forse uitgave doen van bijna negenduizend euro. In verband met de corruptie tijdens de burgemeestersverkiezing heeft er zich in de woonplaats van
-
-Helene en Dick Wesselingh heel wat afgespeeld! Maandenlang is het er onrustig geweest en waren mobiele eenheden overal zichtbaar aanwezig. Anarchie en chaos lijken er onuitroeibaar!
+een beroep gedaan op ‘Wilde Ganzen’. We hielpen ook met p.c.’s, braillepapier, muziekinstrumenten en geleidestokken. Veel hulp ging uit naar ons Optisch Centrum ‘Osman Kazazi’ in Barbullush. Er kwam een koninklijke gift binnen, die het mogelijk maakte een flinke generator te kopen, want grote delen van de winter zit Albanië zonder stroom! Omdat de inslijpmachine het begaf, moesten we een forse uitgave doen van bijna negenduizend euro. In verband met de corruptie tijdens de burgemeestersverkiezing heeft er zich in de woonplaats van Helene en Dick Wesselingh heel wat afgespeeld! Maandenlang is het er onrustig geweest en waren mobiele eenheden overal zichtbaar aanwezig. Anarchie en chaos lijken er onuitroeibaar!

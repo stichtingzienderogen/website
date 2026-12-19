@@ -3,7 +3,7 @@ titel: "Zambia 2018"
 land: "Zambia"
 regio: "Afrika"
 datum: 2018-01-01
-samenvatting: "Deelnemers : Robert Bos en George de Jong. Periode 29 nov t/m 9 dec 2018"
+samenvatting: "![](/media/zambia-2018/02.jpg)\n![](/media/zambia-2018/03.jpg)\n![](/media/zambia-2018/04.jpg)\n![](/media/zambia-2018/05.jpg)\n![](/media/zambia-2018/06.jpg)"
 hoofdfoto: /media/zambia-2018/01.jpg
 oud_pdf: 2024/07/2018-Zambia.pdf
 ---
@@ -16,9 +16,7 @@ oud_pdf: 2024/07/2018-Zambia.pdf
 
 ## Macha Mission Hospital in Zambia.
 
-Deelnemers : Robert Bos en George de Jong. Periode 29 nov t/m 9 dec 2018
-
-Vertrek 20.40 via Nairobi naar Livingstone in Zambia. Het vliegtuig lande 9.50 op de luchthaven en daar stond Henri onze taxichauffeur en deze bracht ons, na een rit van ruim 2 uur, naar Choma (sjooma ). Daar stond oogarts Samuël Verkerk ons op te wachten. Nog even wat boodschappen gedaan en toen naar Macha. Weer ruim een uur rijden en daar werden we ontvangen door Tamara Verkerk en hun 4 kinderen.
+Deelnemers : Robert Bos en George de Jong. Periode 29 nov t/m 9 dec 2018 Vertrek 20.40 via Nairobi naar Livingstone in Zambia. Het vliegtuig lande 9.50 op de luchthaven en daar stond Henri onze taxichauffeur en deze bracht ons, na een rit van ruim 2 uur, naar Choma (sjooma ). Daar stond oogarts Samuël Verkerk ons op te wachten. Nog even wat boodschappen gedaan en toen naar Macha. Weer ruim een uur rijden en daar werden we ontvangen door Tamara Verkerk en hun 4 kinderen.
 
 Het was rond pakjesavond, dus hadden we cadeautjes voor de kinderen meegenomen en kaas voor Samuel en Tamara. Blij met de ballen, auto en kleurschriften waren ze.
 
@@ -34,9 +32,7 @@ Het enige nadeel is dat we nog een keer terug moeten om dat te plaatsen en op te
 
 Toen de ﬁnanciën ter sprake kwamen, bleek dat er voor de optiek zaak geen budget was, maar wel een grote noodzaak. Wij als bestuurders van Zienderogen hebben toen besloten om de inrichting te adopteren.
 
-Ontwerpen en tekeningen gemaakt, deze gaan we hier uitwerken en bestellen bij Ikea,
-
-Samuel en Tamara. Weten dat er nog een container naar Zambia gaat en hier kunne de benodigde materialen mee liften.
+Ontwerpen en tekeningen gemaakt, deze gaan we hier uitwerken en bestellen bij Ikea, Samuel en Tamara. Weten dat er nog een container naar Zambia gaat en hier kunne de benodigde materialen mee liften.
 
 ![](/media/zambia-2018/07.jpg)
 

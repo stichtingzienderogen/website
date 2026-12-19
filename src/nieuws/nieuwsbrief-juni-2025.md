@@ -1,7 +1,7 @@
 ---
 titel: "Nieuwsbrief Juni 2025"
 datum: 2025-06-24
-samenvatting: "Als nieuwe voorzitter van Stichting Zienderogen is dit waar ik mij samen met het bestuur en de vele vrijwilligers die op missie gaan, belangeloos voor wil inzetten."
+samenvatting: "- One of the values of life is good vision - Als nieuwe voorzitter van Stichting Zienderogen is dit waar ik mij samen met het bestuur en de vele vrijwilligers die op missie gaan, belangeloos voor…"
 hoofdfoto: /media/nieuwsbrief-juni-2025/01.jpg
 oud_pdf: 2025/11/nieuwsbrief-juni-2025.pdf
 ---
@@ -12,9 +12,7 @@ oud_pdf: 2025/11/nieuwsbrief-juni-2025.pdf
 
 **Woord van de voorzitter**
 
-- One of the values of life is good vision -
-
-Als nieuwe voorzitter van Stichting Zienderogen is dit waar ik mij samen met het bestuur en de vele vrijwilligers die op missie gaan, belangeloos voor wil inzetten. Meer dan 40 jaar ben ik in verschillende functies in de optiek actief geweest bij Bausch&Lomb en Essilor Group. Hier heb ik met opticiens en collega’s in binnenen buitenland veel mooie herinneringen gemaakt. Ik wilde weer graag mijn energie inzetten voor een nieuw project bij voorkeur met een link naar de optiek. Dus toen George de Jong mij vroeg hem op te volgen als voorzitter van Stichting Zienderogen, paste dit precies in mijn idee hier de komende tijd mijn ervaring en contacten in te brengen.
+- One of the values of life is good vision - Als nieuwe voorzitter van Stichting Zienderogen is dit waar ik mij samen met het bestuur en de vele vrijwilligers die op missie gaan, belangeloos voor wil inzetten. Meer dan 40 jaar ben ik in verschillende functies in de optiek actief geweest bij Bausch&Lomb en Essilor Group. Hier heb ik met opticiens en collega’s in binnenen buitenland veel mooie herinneringen gemaakt. Ik wilde weer graag mijn energie inzetten voor een nieuw project bij voorkeur met een link naar de optiek. Dus toen George de Jong mij vroeg hem op te volgen als voorzitter van Stichting Zienderogen, paste dit precies in mijn idee hier de komende tijd mijn ervaring en contacten in te brengen.
 
 Vorig jaar ben ik meegereisd naar Suriname voor een fantastisch project in samenwerking met de lokale Lions en orthoptist Varida Haarlo. Hier heb ik gezien hoe wij vanuit onze stichting met de vrijwilligers het verschil maken voor de vele volwassenen en kinderen voor goed zicht .
 
@@ -60,9 +58,7 @@ Het gemiddelde inkomen ligt hier op zo’n 1.000 euro per jaar. Het enorme verzo
 
 ## Giften / Donaties
 
-Afgelopen periode hebben wij niet alleen via projecten hulp mogen bieden, wij ontvangen als stichting ook regelmatig hulp in de vorm van zeer bruikbare en welkome materialen. Zo hebben wij via Bartjan van Kleij van Kempkes Optiek in Gouda 75 mooie monturen ontvangen. Daarnaast ontvingen wij een grote partij met brillen van Wan Karef Optical Company na het overlijden van Hans
-
-Tersteege.
+Afgelopen periode hebben wij niet alleen via projecten hulp mogen bieden, wij ontvangen als stichting ook regelmatig hulp in de vorm van zeer bruikbare en welkome materialen. Zo hebben wij via Bartjan van Kleij van Kempkes Optiek in Gouda 75 mooie monturen ontvangen. Daarnaast ontvingen wij een grote partij met brillen van Wan Karef Optical Company na het overlijden van Hans Tersteege.
 
 Met deze monturen kunnen wij mensen tijdens de toekomstige projecten ontzettend blij maken. Ook hebben wij vier 90D lenzen mogen ophalen bij Bergman Clinics Lelystad, op de polikliniek werden deze lenzen vervangen voor nieuwe exemplaren. Voor onze stichting zijn deze tweedehands lenzen nog heel bruikbaar en waardevol! Fantastisch dat men ons in deze gevallen weet te vinden. Op onze beurt hebben wij recent een Icare tonometer gedoneerd aan de oogafdeling van het Ndala Hospital Tanzania.
 

@@ -3,14 +3,12 @@ titel: "Malawi 2023"
 land: "Malawi"
 regio: "Afrika"
 datum: 2023-01-01
-samenvatting: "Op uitnodiging van Matunkha Centre zijn wij (van links naar rechts; Veerle"
+samenvatting: "Op uitnodiging van Matunkha Centre zijn wij (van links naar rechts; Veerle (optometrist), Hilde (opticien), Ellen (orthoptist) en Melanie (optometrist))"
 hoofdfoto: /media/malawi-2023-2/01.jpg
 oud_pdf: 2024/07/2023-Malawi.pdf
 ---
 
-Op uitnodiging van Matunkha Centre zijn wij (van links naar rechts; Veerle
-
-(optometrist), Hilde (opticien), Ellen (orthoptist) en Melanie (optometrist))
+Op uitnodiging van Matunkha Centre zijn wij (van links naar rechts; Veerle (optometrist), Hilde (opticien), Ellen (orthoptist) en Melanie (optometrist))
 
 afgereisd naar Rumphi, in het noorden van Malawi.
 
@@ -22,27 +20,17 @@ Zaterdag 8 april begon het avontuur! Voordat we het vliegtuig instapten zei Hild
 
 Een stewardess pikte dit op en vervolgens werd Hilde als een koningin behandeld. Bij aankomst in Malawi bleek er helaas één koffer kwijt.
 
-Zondag 9 april werden we opgehaald door Tiem. De eerste nacht verbleven we in de hoofdstad
-
-Lilongwe. Om acht uur ontbeten en om negen uur in de auto voor de laatste etappe naar
-
-Rumphi. Een autorit van zes uur door een prachtig groen landschap. De weg was deels goed en deels hobbelig met gaten in de weg. Af en toe passeer je een dorp met Afrikaanse bedrijvigheid.
+Zondag 9 april werden we opgehaald door Tiem. De eerste nacht verbleven we in de hoofdstad Lilongwe. Om acht uur ontbeten en om negen uur in de auto voor de laatste etappe naar Rumphi. Een autorit van zes uur door een prachtig groen landschap. De weg was deels goed en deels hobbelig met gaten in de weg. Af en toe passeer je een dorp met Afrikaanse bedrijvigheid.
 
 Om vier uur met ons team, Ineke en Tiem aangekomen bij Matunkha Centre: onze vaste slaap stek voor de komende twee weken en eerste locatie voor de eerste werkdagen. We zijn met een warme deken ontvangen.
 
-Maandag 10 april (2e paasdag), deze dag konden we nog niet aan de slag in verband met
-
-Pasen. Na de koffie zijn we naar het dorpje Rumphi gelopen. Alleen maar vriendelijke en lieve mensen. ‘s Middags werd onze werkplek ingericht, want we konden niet wachten om te mogen beginnen.
+Maandag 10 april (2e paasdag), deze dag konden we nog niet aan de slag in verband met Pasen. Na de koffie zijn we naar het dorpje Rumphi gelopen. Alleen maar vriendelijke en lieve mensen. ‘s Middags werd onze werkplek ingericht, want we konden niet wachten om te mogen beginnen.
 
 ![](/media/malawi-2023-2/03.jpg)
 
-Dinsdag 11 april, vandaag onze eerste werkdag! We konden eindelijk aan de slag. De dag om zeven uur gestart met een gezamenlijke opening van de dag. Bidden en zingen met het personeel en schoolkinderen van
+Dinsdag 11 april, vandaag onze eerste werkdag! We konden eindelijk aan de slag. De dag om zeven uur gestart met een gezamenlijke opening van de dag. Bidden en zingen met het personeel en schoolkinderen van Matunkha Centre. We werden welkom geheten en voorgesteld. Om half acht ontbeet en om kwart over acht konden we dan eindelijk beginnen. We moesten allemaal even onze draai vinden, maar al gauw liep het gesmeerd.
 
-Matunkha Centre. We werden welkom geheten en voorgesteld. Om half acht ontbeet en om kwart over acht konden we dan eindelijk beginnen. We moesten allemaal even onze draai vinden, maar al gauw liep het gesmeerd.
-
-Mede dankzij de hulp van Thomas (manager), Duncan,
-
-Gertrude en Maria (vertalers).
+Mede dankzij de hulp van Thomas (manager), Duncan, Gertrude en Maria (vertalers).
 
 Om vier uur hadden we een afspraak met de directeur van het nabijgelegen ziekenhuis. De optometrist schoof ook aan. We hebben het over onze Stichting en onze missie gehad, maar ook over een eventueel vervolg. Er is heel veel behoefte en werk aan de winkel in Malawi. De chauffeur die ons kwam ophalen bracht ons nog even naar het naaiatelier van zijn vrouw Precious en om kwart over zes konden we aanschuiven bij het diner. We kregen gezelschap van Jan die de verloren koffer had meegenomen vanaf het vliegveld. Na het eten werden alle voorgeschreven brillenglazen ingevoerd bij kaarslicht, want opeens viel voor het eerst de stroom uit.
 
@@ -58,7 +46,9 @@ Vrijdag 14 april, vandaag hebben we de dagopening overgeslagen, omdat we om zeve
 
 ging weer allemaal op zijn Afrikaans dus het werd kwart over acht.
 
-De reis naar Kongo was erg ‘’bumpy’’. Maar afgezien van de weg hebben we weer genoten van alles wat je onderweg te zien krijgt; lachende en zwaaiende mensen, mooie natuur, tabaksplantages, veel vrouwen met van alles en nog wat op hun hoofd, opgepoetste motoren en fietsende taxi’s.
+De reis naar Kongo was erg ‘’bumpy’’. Maar afgezien van de weg hebben we weer genoten van alles wat je onderweg te zien krijgt;
+
+lachende en zwaaiende mensen, mooie natuur, tabaksplantages, veel vrouwen met van alles en nog wat op hun hoofd, opgepoetste motoren en fietsende taxi’s.
 
 Op locatie hadden we de beschikking over drie klaslokalen, maar die bleken te donker om een fatsoenlijke bril aan te meten, dus besloten we de refractie buiten te doen. Dit ging goed tot de lunchpauze, daarna fikte je af. De wachtruimte, de screening en de winkel waren gelukkig wel binnen. Rond half drie werd het rustig en hadden we tijd om onze vertalers Duncan, Gertrude en Maria wat Hollandse cultuur bij te brengen. Toch erg grappig om met Afrikanen “Van links……naar rechts……” te gaan.
 
@@ -84,9 +74,7 @@ Aan het eind van acht dagen hard werken, hebben wij 1112 oogmetingen uitgevoerd.
 
 Dank aan Tiem Selles, Ineke Selles en Team Matunkha voor het warme welkom en het geweldige verblijf.
 
-Dank aan het werk team (Duncan, Maria, Gertrude, Matandalo, mister Malanga en
-
-Thomas) voor het organiseren, helpen, vertalen etc.
+Dank aan het werk team (Duncan, Maria, Gertrude, Matandalo, mister Malanga en Thomas) voor het organiseren, helpen, vertalen etc.
 
 Dank aan de familie Gans voor de leesbrillen.
 

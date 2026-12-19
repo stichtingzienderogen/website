@@ -1,0 +1,14 @@
+---
+permalink: /.htaccess
+eleventyExcludeFromCollections: true
+---
+# Voor de eigen (Apache-)hosting van de stichting. Wordt bij elke bouw opnieuw gemaakt.
+ErrorDocument 404 /404.html
+Options -Indexes
+<IfModule mod_alias.c>
+# Oude pdf-reisverslagen en -nieuwsbrieven doorsturen naar hun nieuwe webpagina
+{%- for item in collections.projecten.concat(collections.nieuws) %}{% if item.data.oud_pdf %}
+Redirect 301 /wp-content/uploads/{{ item.data.oud_pdf }} {{ item.url }}{% endif %}{% endfor %}
+# Oude jaarverslagen naar de nieuwe plek
+RedirectMatch 301 ^/wp-content/uploads/.*[Jj]aarverslag-(20[0-9][0-9])\.pdf$ /media/jaarverslagen/jaarverslag-$1.pdf
+</IfModule>

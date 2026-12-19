@@ -12,21 +12,13 @@ oud_pdf: 2024/07/2011-Tanzania.pdf
 
 NAAM CURSUS
 
-
-
 **Woensdag 1 juni**
 
-Rond 18.30 uur arriveren de 5 mensen van de Tanzania-missie (Saskia
-
-Gerritsma, Wim Schouten, Jan Albert Jongkees, Jacques Tuinder en Christien
-
-Kiewiet de Jonge) op Schiphol. De vliegtijd blijkt mee te vallen, via Nairobi arriveren we om ongeveer 10.00 uur donderdagochtend in Mwanza, Tanzania.
+Rond 18.30 uur arriveren de 5 mensen van de Tanzania-missie (Saskia Gerritsma, Wim Schouten, Jan Albert Jongkees, Jacques Tuinder en Christien Kiewiet de Jonge) op Schiphol. De vliegtijd blijkt mee te vallen, via Nairobi arriveren we om ongeveer 10.00 uur donderdagochtend in Mwanza, Tanzania.
 
 **Donderdag 2 juni**
 
-We worden door een delegatie van onder andere mensen van de blindenbond en esperantisten opgehaald, bij elkaar ongeveer 10 man. In een groene safari-jeep leggen we het ene na het andere officiële bezoek af. We beginnen bij het kantoor van de blindenbond, hier ontmoeten we voorzitter Selestin
-
-Kaluhawhe en zijn assistente Joy (die beiden blind zijn).
+We worden door een delegatie van onder andere mensen van de blindenbond en esperantisten opgehaald, bij elkaar ongeveer 10 man. In een groene safari-jeep leggen we het ene na het andere officiële bezoek af. We beginnen bij het kantoor van de blindenbond, hier ontmoeten we voorzitter Selestin Kaluhawhe en zijn assistente Joy (die beiden blind zijn).
 
 Daarna rijden we door naar een dokterspost waar we het tweede gastenboek tekenen en ons weer moeten voorstellen. Dan naar het districtskantoor, waar we ook weer worden verwelkomd en men over onze missie wil horen. Vervolgens gaan we door naar het kantoor van de plaatsvervangende gouverneur, waar we alweer een praatje krijgen, ons voorstellen en tekenen in het gastenboek.
 
@@ -50,9 +42,7 @@ De organisatie hebben we iets veranderd, het gaat veel beter zo. De mensen moest
 
 **8.00 uur ontbijt. We gaan naar de kerk van de pinkstergemeente. We zitten van**
 
-9.00 tot 13.00…!! uur in de kerk. Bijna alles is in het Swahili. Er wordt gezongen en gedanst, wij worden naar voren geroepen en krijgen één voor één de microfoon in onze handen gedrukt om iets te zeggen. Een voorganger uit
-
-Oeganda preekt gelukkig in het Engels, halleluja! Helaas heeeel erg hard! Ook zijn vertaler schreeuwt hem na, het lijkt wel een toneelstuk voor slechthorenden.
+9.00 tot 13.00…!! uur in de kerk. Bijna alles is in het Swahili. Er wordt gezongen en gedanst, wij worden naar voren geroepen en krijgen één voor één de microfoon in onze handen gedrukt om iets te zeggen. Een voorganger uit Oeganda preekt gelukkig in het Engels, halleluja! Helaas heeeel erg hard! Ook zijn vertaler schreeuwt hem na, het lijkt wel een toneelstuk voor slechthorenden.
 
 Jacques steekt overduidelijk zijn vingers in zijn oren.
 
@@ -62,9 +52,7 @@ Na de lunch, alweer bij de pizzeria, gaan we zonder Wim (hij blijft thuis om al 
 
 We gaan naar het ziekenhuis in Mwanza. Er staat een giga aantal mensen te wachten. We vinden een ruimte onder een afdak en richten het gauw in. De mensen gaan enorm dringen en bekvechten om als eerste aan de beurt te zijn.
 
-We moeten regelmatig vragen om stilte. Wim is het ook zat en geeft een keer een flinke brul, met een kort resultaat. Ook Saskia en Christien kunnen het niet laten om elkaar af en toe af te snauwen “Regel jij het of ik ?” Gelukkig blijft Jan
-
-Albert ten alle tijden rustig, Jacques doet af en toe een hazenslaapje bij de leeskaart. We eten (weer kip met rijst) op de werkvloer en na een half uur gaan we snel verder totdat het donker wordt. Uiteindelijk hebben we 173 mensen gezien. Op de terugweg bedenken we dat we de inrichting morgen anders gaan doen.
+We moeten regelmatig vragen om stilte. Wim is het ook zat en geeft een keer een flinke brul, met een kort resultaat. Ook Saskia en Christien kunnen het niet laten om elkaar af en toe af te snauwen “Regel jij het of ik ?” Gelukkig blijft Jan Albert ten alle tijden rustig, Jacques doet af en toe een hazenslaapje bij de leeskaart. We eten (weer kip met rijst) op de werkvloer en na een half uur gaan we snel verder totdat het donker wordt. Uiteindelijk hebben we 173 mensen gezien. Op de terugweg bedenken we dat we de inrichting morgen anders gaan doen.
 
 ![](/media/tanzania-2011/02.jpg)
 
@@ -94,11 +82,7 @@ Het bezoek aan de gevangenis gaat niet door, want het blijkt dat toestemming daa
 
 Na het ontbijt worden we opgehaald door Jayrous en Nicos om stof te kopen op de markt. We willen zorgen voor nieuwe uniformpjes voor de kinderen van het weeshuis. We zoeken katoen, dat lijkt ons toch prettiger dragen, maar dat kunnen we niet vinden. De tijd dringt, Jacques stelt voor de stof in Nederland, via de kringloopwinkel te regelen.
 
-Dan vertrekken we naar het vliegveld. Wim heeft zich een uurtje vergist waardoor we gelijk mogen instappen. Dat scheelt ons twee uur wachten. In Dar es Salaam moeten we echter 9 uur wachten op de vlucht met de KLM naar
-
-Amsterdam. Gelukkig heeft Wim zijn laptop bij zich zodat we al aan dit verslag kunnen beginnen. Om 23.00 uur vertrekken we en 8 uur later landen we op
-
-Schiphol.
+Dan vertrekken we naar het vliegveld. Wim heeft zich een uurtje vergist waardoor we gelijk mogen instappen. Dat scheelt ons twee uur wachten. In Dar es Salaam moeten we echter 9 uur wachten op de vlucht met de KLM naar Amsterdam. Gelukkig heeft Wim zijn laptop bij zich zodat we al aan dit verslag kunnen beginnen. Om 23.00 uur vertrekken we en 8 uur later landen we op Schiphol.
 
 Zou het ons lukken in 2012 weer een missie voor elkaar te krijgen, het zou fantastisch zijn als we met één of meerdere oogartsen terug kunnen gaan…
 

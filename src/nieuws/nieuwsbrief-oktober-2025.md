@@ -1,7 +1,7 @@
 ---
 titel: "Nieuwsbrief Oktober 2025"
 datum: 2025-10-24
-samenvatting: "Wat fijn dat we u via deze nieuwsbrief weer mogen meenemen in onze projecten van 2025."
+samenvatting: "- One of the values of life is good vision - Wat fijn dat we u via deze nieuwsbrief weer mogen meenemen in onze projecten van 2025."
 hoofdfoto: /media/nieuwsbrief-oktober-2025/01.jpg
 oud_pdf: 2025/11/Nieuwsbrief-Oktober-2025.pdf
 ---
@@ -12,9 +12,7 @@ oud_pdf: 2025/11/Nieuwsbrief-Oktober-2025.pdf
 
 **Woord van de voorzitter**
 
-- One of the values of life is good vision -
-
-Wat fijn dat we u via deze nieuwsbrief weer mogen meenemen in onze projecten van 2025. Stichting Zienderogen zet zich nog altijd in om mensen met een visuele beperking, die geen toegang hebben tot een eenvoudige correctie, te helpen aan een bril. Vaak in Afrika en Azië, maar ook in Europa is er nog veel behoefte aan onze ondersteuning.
+- One of the values of life is good vision - Wat fijn dat we u via deze nieuwsbrief weer mogen meenemen in onze projecten van 2025. Stichting Zienderogen zet zich nog altijd in om mensen met een visuele beperking, die geen toegang hebben tot een eenvoudige correctie, te helpen aan een bril. Vaak in Afrika en Azië, maar ook in Europa is er nog veel behoefte aan onze ondersteuning.
 
 Zo hebben we dit jaar prachtige projecten uitgevoerd in Namibië, Tanzania, Roemenië en Moldavië. Dankzij deze inzet kunnen nu opnieuw veel volwassenen en kinderen genieten van beter zicht – en daarmee hun sociale leven en ontwikkeling verder verbeteren. In deze nieuwsbrief leest u de ervaringen van de deelnemers die voor zoveel mensen een écht verschil hebben gemaakt.
 

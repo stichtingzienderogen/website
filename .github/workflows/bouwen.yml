@@ -56,7 +56,9 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add src/media
             git commit -qm "Nieuwe foto's verkleind tot maximaal 2400 pixels"
-            git push -q origin HEAD:main
+            # lukt het niet (er is net iets anders opgeslagen), dan bouwen we toch met de verkleinde foto's;
+            # de volgende keer worden ze opnieuw meegenomen
+            git push -q origin HEAD:main || echo "verkleinde foto's niet bewaard, volgende keer opnieuw"
           fi
 
       - uses: actions/setup-node@v4
