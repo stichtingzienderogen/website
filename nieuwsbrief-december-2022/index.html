@@ -63,6 +63,7 @@
 
     <div class="tekst-inhoud">
       
+      
       <h2>Woord van de voorzitter</h2>
 <p>Ik wil beginnen met namens mezelf en het huidige bestuur, via deze nieuwsbrief, een dankwoord uit te spreken richting al onze sponsoren, vaste donateurs en de mensen die via geef.nl een donatie doen. Tevens een woord van dank aan stichting SLAH die een bedrag aan ons heeft overgemaakt. Ik wil u als lezer van deze nieuwsbrief bedanken voor uw interesse, steun en vertrouwen in Stichting Zienderogen. Graag wil ik de teamleden, die allen op vrijwillige basis, mee geweest zijn naar Suriname en Namibië bedanken voor hun inzet en betrokkenheid.</p>
 <p>December is een moment om terug te kijken op afgelopen jaar.</p>
@@ -189,6 +190,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -197,6 +199,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

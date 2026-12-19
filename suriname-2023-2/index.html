@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/suriname-2023-2/01.jpg" alt="" loading="eager"></figure>
+      
       <figure><img src="/media/suriname-2023-2/02.jpg" alt=""></figure>
 <p>We gaan opnieuw naar Suriname. Een half jaar geleden hebben we na afronding van 1 van de grootste missies besloten om een vervolg te geven aan ons bezoek hier. Hieruit bleek dat er veel slecht zicht is op de scholen. Tijdens dit bezoek hebben we veel contacten opgedaan en al vrij snel was het vervolg besproken.</p>
 <p>Na diverse vergaderingen met het huidige bestuur, de optometriste Varida uit Suriname en de Lions Club Paramaribo is het plan de campagne gemaakt hoe de volgende missie zal worden ingezet. In deze missie bezoeken we een aantal scholen, waar onder andere weer veel kinderen gemeten zullen worden. Prioriteit tijdens deze bezoeken, zal het geven van training in screenings aan de leraren door het team. Het doel hiervan is om zoveel mogelijk oogheelkundige afwijkingen vroegtijdig op te sporen, hiermee voorkom je leerachterstanden en uiteindelijk slechtziendheid bij kinderen.</p>
@@ -207,6 +208,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -215,6 +217,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

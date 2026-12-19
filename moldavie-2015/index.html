@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/moldavie-2015/01.jpg" alt="" loading="eager"></figure>
+      
       <p><strong>Tijdens deze missie werken we samen met het televisie programma “Max Maakt Mogelijk“. Moldavië kent een grote hoeveelheid zeer slechtziende ouderen met ernstige oogproblemen. Hulp is hard nodig, zodat de ouderen eindelijk geholpen kunnen worden aan hun veelal verwaarloosde oogaandoeningen. De specialisten van Stichting Zienderogen gaan samenwerken met de oogartsen in de nieuw geopende oogpoli om de ouderen te voorzien van een bril-op-maat nadat ze zijn behandeld/ geopereerd. Voor meer informatie verwijzen we graag naar de Projectpagina van Max Maakt Mogelijk: Oogproject Moldavië.</strong></p>
 <h2>Bună ziua (Goedendag)!</h2>
 <p>Op zondag 29 maart 2015 vertrekken 5 specialisten (George de Jong, Bram Bol, Rob Boon, Maaike Jansen en Harriëtte Sietsma) voor Stichting Zienderogen en Stichting ‘Max Maakt Mogelijk‘ naar Moldavië, één van de armste landen van Europa.</p>
@@ -220,6 +221,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -228,6 +230,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

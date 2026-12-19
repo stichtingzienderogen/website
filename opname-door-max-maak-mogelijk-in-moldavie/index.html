@@ -72,6 +72,15 @@
 
     <div class="tekst-inhoud">
       
+      
+<div class="video" data-video="osRJDbmB8uw">
+  <button type="button" class="video-start" aria-label="Video afspelen: Opname door Max Maak Mogelijk in Moldavië">
+    <span class="video-titel">Opname door Max Maak Mogelijk in Moldavië</span>
+    <span class="video-knop" aria-hidden="true">▶</span>
+  </button>
+  <p class="video-uitleg">De video komt van YouTube. Pas als u op afspelen klikt, maakt uw browser verbinding met YouTube.</p>
+</div>
+
       <p><strong>Tv uitzending over de vliegende Opticiens door Max Maakt Mogelijk</strong></p>
 
 
@@ -190,6 +199,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -198,6 +208,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

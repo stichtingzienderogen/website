@@ -63,6 +63,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/nieuwsbrief-februari-2025/01.jpg" alt="" loading="eager"></figure>
+      
       <p><strong>Woord van de voorzitter</strong></p>
 <p>Langere tijd is het stil geweest vanaf deze zijde, toch gaat Stichting Zienderogen nog steeds voortvarend. Er zijn in 2024 drie missies geweest. We hebben vele mensen blij kunnen maken met een nieuwe bril met hun eigen sterkte. Mensen met eenvoudige leesproblemen hebben een kant en klare leesbril van een zeer goede kwaliteit gekregen. Drie landen werden bezocht door drie teams: de Filipijnen, Suriname en als laatste Malawi. Ongeveer 4200 mensen hebben tijdens deze projecten een oogmeting gehad. In dit woordje wil ik mijn speciale dank uitspreken aan Leo en Erna Leenders. Zij waren onderdeel van het team in Suriname in 2024 en deze reis was voor dit echtpaar de 20 e missie. Leo en Erna zijn Zienderogen-gangers van het eerste uur. Hun eerste missies deden zij met Jacques Tuinder in de Oostbloklanden Roemenië en Bulgarije, toen nog onder zeer primitieve omstandigheden. In die tijd sliepen de missiegangers bij mensen thuis, waar het eten zeer simpel was en er meestal geen gelegenheid was om te douchen. Zij hebben laten weten dat de reis naar Suriname hun laatste missie is geweest. Tijdens deze reis is Rob van Groeningen, ons nieuwste bestuurslid, voor het eerst mee geweest op reis om het werk van Stichting Zienderogen met eigen ogen te zien. Ons bestuurslid Linda is vorig jaar bevallen van een geweldige zoon. Ellen en Linda zijn in november (op eigen kosten) naar de ESIO geweest, het 4th European Society for International Opthalmogly congres in Genève en hebben daar inspirerende voordrachten gehoord en mooie contacten gelegd. Jurjen heeft een deel van zijn magazijn bij Optiek XL ter beschikking gesteld en is met zijn zakelijke kennis wederom een waardevolle aanvulling geweest in het bestuur. Terugkomend op de missies; alle reizen van 2024 zijn volledig afgerond. De brillen voor de Filipijnen zijn met een contactpersoon persoonlijk vanuit Nederland meegenomen en ter plekke uitgedeeld. Vanuit Zambia kwam de vraag om monturen op te sturen naar de door ons ingerichte optiekwinkel van het ziekenhuis in Mascha, hier zullen we zeker in tegemoetkomen. De oogartsen Frank Koole en Jos Rademakers zijn druk met het verstrekken van correctiebrillen voor de ongedocumenteerden in Amsterdam en Nijmegen. Zij doen dit onder auspiciën van onze stichting. Zij doen de metingen en wij verzorgen de monturen en de glazen. Dit is een zeer goede samenwerking. Vooruitkijkend naar de reizen voor komend jaar zijn we nog in overleg met diverse mensen. Recent is de oproep voor een project in Namibië verstuurd. Daarnaast zijn we bezig met projecten in Tanzania en Roemenië en Angola. We krijgen regelmatig vragen of we nog oude gebruikte brillen nodig hebben. Helaas moeten we deze mensen keer op keer teleurstellen en vertellen dat we alleen met nieuwe brillen werken. Dit heeft uiteraard wel een goede reden; met gebruikte brillen lopen we het risico dat deze eerder stuk gaan dan wanneer we gebruik maken van nieuwe monturen. Ook kunnen we efficiënter en nauwkeuriger werken door mensen een nieuwe, op maat gemaakte bril aan te bieden. Recent ontvingen wij nog een mooi aantal monturen van Van Loon Oogmode te Baarn. Elias Hossevoort uit Arnhem schonk de stichting een Retinomax, monturen en foto's met herinneringen aan de reizen met Jacques Tuinder naar onder andere Sri Lanka. Wij willen via deze nieuwsbrief al onze donateurs en sponsors weer danken voor hun bijdragen en ook nieuwe donateurs aansporen om onze projecten te steunen. Veel dank ook aan de opticiens die op vrijwillige basis brillen voor ons slijpen. Aan de opticiens die een spaaroog hebben is het verzoek om de spaarogen te legen en de inhoud aan ons over te maken. U allen dankend verblijf ik en we streven ernaar u op kortere termijn weer op de hoogte te houden… Met vriendelijk groet, Mede namens Ellen Blom, Linda Lokhorst, Rob van Groeningen en Jurjen Veldhoen, George de Jong, voorzitter</p>
 <p><strong>Projecten 2024</strong></p>
@@ -155,6 +156,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -163,6 +165,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

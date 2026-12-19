@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/roemenie-2007-1/01.jpg" alt="" loading="eager"></figure>
+      
       <p><strong>Met een team van drie specialisten werden, in een zeer arm deel van Roemenie, honderden mensen aan een bril-op-maat geholpen.</strong></p>
 <p>Daartoe uitgenodigd door de Blindenbond in Baia Mare Daartoe uitgenodigd door de Blindenbond in Baia Mare, vertrekken op 15 maart Sjors de Jong en John Moen (opticiens-optometristen) met Zienderogen Voorzitter Jacques Tuinder naar Roemenië. Ditmaal met een tot de nok gevulde Landrover, twee reisdagen heen en twee reisdagen terug. Het gaat om een afstand van ca.1800 km. Overnachtingen vonden in de buurt van Boedapest plaats.</p>
 <p><strong>16 maart​ . Om ongeveer 17 uur ontmoeten we onze (Esperanto sprekende)</strong></p>
@@ -226,6 +227,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -234,6 +236,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

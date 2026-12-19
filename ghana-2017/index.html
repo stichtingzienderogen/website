@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/ghana-2017/01.jpg" alt="zijn wij Vera, Sjieuwke, Johan en Ellen namens The Optical Foundation en" loading="eager"><figcaption>zijn wij Vera, Sjieuwke, Johan en Ellen namens The Optical Foundation en</figcaption></figure>
+      
       <p><strong>Stichting The Optical Foundation heeft goede contacten met de oogkliniek in Kumasi. Ghana is een van de kleinste en armste landen in Afrika en heeft groot gebrek aan artsen en specifiek specialisten zoals oogartsen, optometristen en orthoptisten. Hierdoor hebben de meeste kinderen en docenten op de basisschool nog nooit een oogonderzoek gehad. Onbehandelde oogafwijkingen op jonge leeftijd kan leiden tot leerachterstanden en zelfs analfabetisme. Als men al een oogmeting gehad heeft, kunnen ze een bril vaak niet betalen. Samen gaan de The Optical Foundation en Stichting Zienderogen de uitdaging aan om de mensen in en rondom Kumasi te meten en ze te voorzien van een bril indien nodig.</strong></p>
 <h2>Op uitnodiging van Sister Aba (oprichtster van een oogkliniek)</h2>
 <p>Stichting Zienderogen op vrijdag 17 februari afgereisd naar Jachie in Ghana.</p>
@@ -222,6 +223,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -230,6 +232,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

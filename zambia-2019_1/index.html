@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       
+      
       <p>Verslag van missie Zambia van 29 juni t/m 9 juli 2019 Om onze eerste reis een vervolg te geven en onze belofte om een optiekwinkel te doneren en neer te zetten, waar te maken vertrokken Robert Bos en George de Jong op 29 juni naar Zambia. Na een reis van 36 uur zijn we aangekomen bij het Mascha Hospitaal . De nieuwbouw was klaar en gereed om ingericht te worden. Omdat in Nederland alles was uitgedacht en met Ikea kasten en bladen en verdere benodigdheden en overvolle koffers vanuit Nederland, die we meegedragen hebben ( bijna 96 kg), waren we in staat om snel te beginnen.</p>
 <p>Alle Ikea materiaal was per container verscheept, echter door de overstroming in Mozambique duurde de trip van de materialen langer dan we hadden gepland.</p>
 <p>We hadden april bedacht ,maar het werd juni. Na een nachtrust zijn we vroeg begonnen om de werkplaats gestalte te geven. Dit verliep zeer spoedig en na een 1 ½ dag ploeteren was de werkplaats klaar. De werkplaats stond en de apparaten aangesloten, klaar om te draaien . Robert Bos had alles zeer professioneel voorbereid en alles liep zoals we dat op onze vorige missie van december 2018 bedacht hadden. Met de hulp van Amos, de opticien en zijn assistent Wellborn en Tamara Verkerk waren we in staat om in 4 dagen een optiekzaak uit de Zambiaanse grond te stampen. Op de vijfde dag een teleurstelling, want de opticien Amos moest door Eye For Zambia voor meermalig drankgebruik ontslagen worden. Wellborn de assistent die nog niet klaar is voor het vak was nu de aangewezen man om door te gaan. Echter zijn capaciteiten waren nog niet voldoende.</p>
@@ -175,6 +176,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -183,6 +185,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

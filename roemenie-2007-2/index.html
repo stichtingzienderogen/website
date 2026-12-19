@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/roemenie-2007-2/01.jpg" alt="" loading="eager"></figure>
+      
       <p><strong>Uitgenodigd door de heer Dinica, voorzitter van de raad van de kinderbescherming regio Constanta, vertrokken op 14 april vier optometristen voor een humanitaire missie naar Roemenië.</strong></p>
 <p>Uitgenodigd door de heer P. Dinica, voorzitter van de raad van de kinderbescherming regio Constanta, vertrokken op 14 april Monique van Veen, Pauline Heus (beiden optometrist en orthoptist), Sander Sterk en Jeroen Mulder (beiden optometrist) voor een humanitaire missie naar Roemenië.</p>
 <p>Na een korte vlucht, Boekarest is slechts 2 uur vliegen van Amsterdam, werden we van het vliegveld gehaald door een oude bekende. Olgun is de manager van een kindertehuis voor geestelijk gehandicapte kinderen in Techirghiol (dorpje vlakbij Constanta). Dit kindertehuis is gebouwd door stichting Breath en voetbalclub Sparta uit Rotterdam. In maart 2006 zijn de ogen van de kinderen van Kinderdorp Sparta gemeten en dat bleek niet voor niets; 7 van de 17 kinderen hadden een forse sterkte nodig die Zienderogen kon verzorgen. Dit was ook de reden dat er besloten werd om dit jaar de samenwerking uit te breiden zodat we alle kinderen in de regio Constanta konden zien.</p>
@@ -206,6 +207,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -214,6 +216,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/thailand-2017/01.jpg" alt="" loading="eager"></figure>
+      
       <p><strong>Het project is in samenwerking met Lanna Ta Dee. Met onze zusterorganisatie hebben we al vele missies in Thailand uitgevoerd. Tjeerd Bouma, oprichter van Lanna Ta Dee heeft in november 2016 een verkenning gedaan naar mogelijkheden voor een oogmissie in het door oorlog geteisterde land. Er is groot tekort aan oogartsen in Birma, er is slechts één arts per 300,000 mensen. Onder omstandigheden kunnen patiënten gratis medische hulp krijgen maar niet voor medicijnen of brillen. Om deze reden gaan veel mensen niet voor oogonderzoek naar het ziekenhuis omdat ze de kosten van een bril niet kunnen dragen.De directrice van het ziekenhuis heeft ons benadert of we hen kunnen helpen met het uitvoeren van refracties, doen van optometrische onderzoeken en het verstrekken van (kant-en-klare, maar ook Rx) brillen. Het plan is om vier dagen te werken in het ziekenhuis, twee dagen in een school in een arme wijk en een dag in een buitenpost. Het ziekenhuis stelt een aantal mensen beschikbaar voor vertaling en zeer waarschijnlijk komen er vrijwilligers van Bangkok Airways en Essilor, (beide sponsoren van Lanna Ta Dee).</strong></p>
 <p>Op dit moment zoeken we naar 3 missie gangers die met Thaise stichting Lanna Ta Dee aan het werk willen gaan in Birma.’ Een citaat uit de mail die eind april in onze mailbox kwam. Ik denk dat ik niet de enige was die dacht: ​ Birma... Is dat nou hetzelfde als Myanmar? En waar ligt dat eigenlijk? Dat ligt toch ergens daar in Azië? Is dat wel veilig? ​ Laat staan dat ik bijvoorbeeld de hoofdstad van het land wist. Voor iedereen die dit lees en hetzelfde denkt, ik ga u helpen. Myanmar is het oude Birma, van origine een Britse kolonie. In 1988 was er een opstand in Birma en na het neerslaan van deze opstand wilde het regime af van alle verwijzingen naar het koloniale tijdperk. Toen is de naam veranderd van Birma naar Myanmar. Myanmar ligt inderdaad in Azië, ten westen van Thailand. En ja, gelukkig is het land op de plekken die wij hebben bezocht veilig. Sinds 2015 heeft het land namelijk een democratische regering (hiervoor heerste er een militaire dictatuur) en is het land langzaamaan toegankelijker geworden voor toerisme. En voor de mensen die na dit stukje toch ook nog even de hoofdstad willen weten, dat is Naypyidaw. Maar niet getreurd als u dit niet wist, het is namelijk een ‘spookstad’. Een bijzonder verhaal op zichzelf, dus voor de geïnteresseerden: google’t u het maar eens.</p>
 <p>De 3 missie gangers voor de missie naar Myanmar zijn Rob Rijnja, Marisya Overdijkink en Rens Clement (de ‘ik’ in het eerste stukje).</p>
@@ -232,6 +233,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -240,6 +242,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

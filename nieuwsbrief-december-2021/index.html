@@ -63,6 +63,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/nieuwsbrief-december-2021/01.jpg" alt="" loading="eager"></figure>
+      
       <h2>Beste sponsors, website volgers, missiegangers en geïnteresseerden</h2>
 <p>Allereerst wil ik George de Jong nogmaals bedanken voor zijn jarenlange inzet voor Stichting Zienderogen. Door zijn gedrevenheid als voorzitter heeft hij er voor gezorgd dat we vele duizenden ogen hebben kunnen onderzoeken in verschillende werelddelen. Hij werd daarbij ondersteund door vele verschillende optometristen, orthoptisten, opticiens, vrijwilligers en oogartsen, Daarnaast heeft hij er voor gezorgd dat optische en medische apparatuur op de juiste plekken zijn gekomen. In augustus 2021 besloot George om zich terug te trekken als voorzitter van Stichting Zienderogen en dit besluit kunnen wij als huidig bestuur alleen maar respecteren. Gelukkig kunnen wij als huidig bestuur nog terugvallen op zijn expertise want hij blijft als ambassadeur betrokken bij onze stichting.</p>
 <p>Graag stel ik mij in deze nieuwsbrief als nieuwe voorzitter aan u voor. Mijn naam is Robert Bos, ik ben getrouwd en woonachtig in Zwartsluis. Samen wij hebben wij twee zonen en drie kleinkinderen. Onze oudste zoon Jeroen heeft ook gekozen om het optiekvak in te gaan. Onze andere zoon Jasper woont en werkt in Palma de Mallorca. Hij is daar service engineer op luxe zeilschepen. In januari 2022 dragen we onze optiekzaak in Epe over aan Jeroen, dat is voor mij een mooie gelegenheid om me meer in te zetten voor Stichting Zienderogen.</p>
@@ -164,6 +165,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -172,6 +174,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

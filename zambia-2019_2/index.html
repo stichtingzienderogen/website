@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       
+      
       <p>Anne Smit</p>
 <p>Zoals u in de vorige nieuwsbrief (2019-2) heeft kunnen lezen, hebben George de Jong en Robert Bos het interieur van de optiekwinkel bij de oogkliniek in Macha Zambia verzorgt met IKEA keuken interieur kasten en werkblad. Dit keer was het Anne Smit zijn taak om drie weken naar de optiekwinkel bij de oogkliniek af te reizen om het personeel van de winkel op te leiden. Anne is een gepensioneerde optometrist en heeft in het verleden bijna 25 jaar bij verschillende optiekketens les gegeven. Vertrokken met twee zware koffers met o.a. computer, beeldscherm, muis en toetsenbord Geschonken door Robert Bos Opticiens en een waterpomp voor de slijpautomaat geschonken door Stichting Zienderogen, vertrok Anne op 8 augustus vanaf Schiphol naar Lusaka.</p>
 <p>Na de landing volgde een rit van 8 uur s’ nachts over super slechte wegen waarna hij werd verwelkomd in Macha door Tamara en Samuël Verkerk. Tamara en Samuël bemannen de oogkliniek van het ziekenhuis. Anne is 3 weken lang liefdevol opgenomen in het gezin van Tamara en Samuël en hun vier kinderen. ’s Avonds gezamenlijk eten. En Tamara die behalve het runnen van een druk gezin en de optiekwinkel, ook nog tijd vond om pindakaas koekjes en chocolade taart te bakken voor Anne. Op de eerste werkdag volgde de standaard voorstelronde met de vier nieuw op te leiden montuuren glas adviseurs. Bornwell, Lastone, Mike en de enige vrouw Shupe. De mannen volgden aanvullende trainingen voor de werkplaatspraktijk. De voertaal in Zambia is Engels. Maar wordt met een heel zwaar dialect uitgesproken zodat er af en toe toch een taalbarrière is. Maar door de zin anders te laten formuleren kwam Anne er wel uit.</p>
@@ -175,6 +176,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -183,6 +185,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

@@ -76,6 +76,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/malawi-2024/01.jpg" alt="" loading="eager"></figure>
+      
       <h2>Stichting Zienderogen</h2>
 <div class="fotorij"><figure><img src="/media/malawi-2024/02.jpg" alt=""></figure><figure><img src="/media/malawi-2024/03.jpg" alt=""></figure><figure><img src="/media/malawi-2024/04.jpg" alt=""></figure></div>
 <p>van 15 uur. Want er stond een auto tocht van 6,5 uur op ons te wachten de volgende ochtend richting Rhumpi. Na een heerlijke nacht begon de lange autorit, we zijn eerst even langs het vliegveld gereden om te kijken of de bagage er was… Helaas! We moesten onze rit vervolgen zonder bagage. Naast dat we onze ogen uit keken hebben we tijdens de rit, al wat noodscenario ! s uit gedacht. De eerste twee dagen moeten we sowieso zonder koffers werken. We hebben de handauto refractor, pasdozen en de spleetlamp als handbagage mee. Dus we kunnen wel iets… Per mail ontvangen we een visuskaart als PDF, dus als we die uitprinten kunnen we gelukkig wel beginnen met kinderen screenen op maandag. Het enige wat ontbreekt zijn de monturen en de oogspiegels, druppels en skiascopen. Tiem is op dinsdag weer in Lilongwe om een andere gast op te halen en wij hopen ook onze koffers. Zodat we de rest van de dagen wel monturen en een oogspiegel kunnen gebruiken. Aangekomen op Matunkha Centre kregen wij de sleutel van ons huisje en konden wij ons gaan settelen.</p>
@@ -202,6 +203,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -210,6 +212,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

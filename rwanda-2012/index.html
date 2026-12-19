@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/rwanda-2012/01.jpg" alt="" loading="eager"></figure>
+      
       <p><strong>Ondanks de dreiging van de rebellengroep M23 besloot het Zienderogen equipe toch af te reizen naar roerig Oost-Congo. En met succes. In 10 dagen tijd werden ruim 1600 consultaties afgenomen.</strong></p>
 <p>Beste Zienderogen</p>
 <p>Het moet ergens in de herfst van 2010 geweest zijn dat ik mezelf beloofde nooit meer naar Congo te gaan. Het was niet zozeer dat de missie geen succes was, maar de bevolking van Kinshasa was zo apathisch dat ik er zelf depressief van werd. Maar zeg nooit nooit vertelde mijn basisschool leraar Theo me jaren geleden al. Via het wereldwijde web kwam ik een jaar later in contact met Marjo Huls die als vrijwilligster werkt voor Aide-Vision in Goma; inderdaad het roerige Oost-Congo.</p>
@@ -175,6 +176,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -183,6 +185,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

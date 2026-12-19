@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/saparua-2020/01.jpg" alt="" loading="eager"></figure>
+      
       <p>Vrijdag 13 maart ‘20 vertrokken wij voor een missie namens Stichting Zienderogen naar het Molukse eiland Saparua.</p>
 <p>Na overleg in de groepsapp, het meest recente reisadvies op de site van Buitenlandse Zaken (​ nederlandwerelwijd.nl​ ) was nog steeds niet negatief, hadden we besloten deze goed voorbereide missie, aan te gaan. Corona was immers nog ver weg, en het RIVM sprak ook nog in afstanden ipv in aantallen slachtoffers.</p>
 <p>Na een lange reis, inclusief binnenlandse vlucht, hotelovernachting, guesthouse op Ambon en een boottocht, kwamen we na drie dagen aan op onze bestemming: Saparua.</p>
@@ -169,6 +170,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -177,6 +179,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

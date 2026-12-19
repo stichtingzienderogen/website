@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/roemenie-2009-2/01.jpg" alt="" loading="eager"></figure>
+      
       <p><strong>We werden uitgenodigd door de u wellicht bekende Stichting ORA in Nieuwleusen om te komen werken in kinder- en verzorgingstehuizen in Suceava, een grote stad in het noorden van Roemenie.</strong></p>
 <p>Op uitnodiging van Erik Merx van de Stichting Ora Nederland brachten wij, het echtpaar Erna en Leo Leenders en ondergetekende, een werkbezoek aan de stad Suceava in Roemenië (provincie Moldavië), een zeer arme regio.</p>
 <p><strong>29 maart​ . Om 12.55 uur brengt de KLM ons naar Boekarest, waarna we met een</strong></p>
@@ -213,6 +214,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -221,6 +223,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

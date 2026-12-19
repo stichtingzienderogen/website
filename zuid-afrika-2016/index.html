@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/zuid-afrika-2016/01.jpg" alt="" loading="eager"></figure>
+      
       <p>Sinds 2006 werkt stichting Masechaba Nederland samen met stichting Masechaba Zuid-Afrika. De doelgroep van de stichting is: kansarme kinderen in de plaats Bethlehem (Oranje Vrijstaat). Deze kinderen zijn veelal weeskinderen en hebben mogelijk AIDS. Veel kinderen hebben een leerachterstand. Allerlei factoren zijn mogelijk van invloed. Ook het niet of moeilijk kunnen lezen en schrijven door slechtziendheid.</p>
 <p>Stichting Masechaba Nederland en Stichting Masechaba Zuid-Afrika zijn zeer erkentelijk dat Bas, Betul, Linda en Peter zich gaat inzetten om de kinderen in Bethlehem te helpen en optometrisch te controleren door oogonderzoeken te verrichten. Er worden ongeveer 1000 tot 1500 kinderen verwacht.</p>
 <p><strong>Op uitnodiging van stichting MaseChaba zijn wij Betül, Bas, Peter en Linda</strong></p>
@@ -216,6 +217,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -224,6 +226,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

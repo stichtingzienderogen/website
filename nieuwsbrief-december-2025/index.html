@@ -63,6 +63,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/nieuwsbrief-december-2025/01.jpg" alt="" loading="eager"></figure>
+      
       <p><strong>Samen terugkijken en vooruitkijken</strong></p>
 <p>One of the values of life is good vision</p>
 <p>Dat is waar Stichting Zienderogen voor staat. Wij zetten ons in om mensen met een visuele beperking, die geen toegang hebben tot een eenvoudige correctie, te helpen aan een bril. Zo geven we hen letterlijk en figuurlijk meer zicht op het leven. Wat een bijzonder jaar was 2025 voor Stichting Zienderogen! Dankzij uw betrokkenheid en donaties konden we opnieuw veel mensen helpen aan beter zicht, van Roemenië tot Namibië, Tanzania en Moldavië. Iedere bril, ieder oogonderzoek en elke glimlach maakte het verschil. Met veel plezier willen wij Villa Optica van harte feliciteren met hun 25-jarig jubileum! Ter gelegenheid van deze bijzondere mijlpaal hebben zij de genodigden gevraagd om te doneren aan Stichting Zienderogen. Een prachtig en betrokken initiatief en een bijzondere manier om een mijlpaal te vieren en tegelijkertijd anderen te helpen, waarvoor veel dank!</p>
@@ -138,6 +139,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -146,6 +148,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

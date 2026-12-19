@@ -63,6 +63,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/nieuwsbrief-oktober-2026/01.jpg" alt="" loading="eager"></figure>
+      
       <h2>Een zomer vol beweging</h2>
 <p>Na een eerste halfjaar met mooie projecten en veel impact, bleef het ook de afgelopen maanden volop in beweging bij Stichting Zienderogen. In deze nieuwsbrief nemen we je mee in wat er speelt: van een nieuwe missie naar Moldavië en de afronding van het project in Tanzania tot mooie acties, bijzondere samenwerkingen en plannen voor de komende tijd.</p>
 <h2>Moldavië – het team is compleet!</h2>
@@ -178,6 +179,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -186,6 +188,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

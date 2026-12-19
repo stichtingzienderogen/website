@@ -43,6 +43,7 @@
 </header>
 <article class="tekst" data-pagefind-body>
 
+
 <p><strong>Stichting Zienderogen</strong><br>
 De Kuinder 1, 8444 DC Heerenveen</p>
 <p>Heeft u vragen of opmerkingen, of wilt u iets met ons delen? Mail dan naar <a href="mailto:info@stichtingzienderogen.nl">info@stichtingzienderogen.nl</a>.</p>
@@ -90,6 +91,7 @@ De Kuinder 1, 8444 DC Heerenveen</p>
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -98,6 +100,12 @@ De Kuinder 1, 8444 DC Heerenveen</p>
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

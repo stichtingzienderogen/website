@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       
+      
       <p><strong>Na de zeer geslaagde missie uit 2012 zal deze zomer opnieuw Rwanda worden aangedaan. Deze keer wordt er niet in de hoofdstad Kigali gewerkt, maar op het platteland. Samen met een plaatselijke oogarts zullen zoveel mogelijk mensen worden gescreend en waar nodig voorzien van bril-op-maat.</strong></p>
 <h2>Rwanda, 12 tot 29 juli 2015</h2>
 <p>Gaston (22 jaar) loopt met zijn lichaam in een hoek van 90 graden als hij Diana Moerman tegen komt. Zij is de initiator van het Ifumba project en is onder andere actief geweest met het verspreiden van leesbrillen in Nyabinoni, Rwanda.</p>
@@ -185,6 +186,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -193,6 +195,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

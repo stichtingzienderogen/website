@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/namibie-2025/01.jpg" alt="" loading="eager"></figure>
+      
       <figure><img src="/media/namibie-2025/02.jpg" alt=""></figure>
 <p>Na een vlucht van ruim tien uur kwamen we aan in Windhoek. Meteen merkten we dat hier dingen anders gaan dan thuis: digitale formulieren moesten alsnog met de hand worden ingevuld, koffers met voornamelijk de brillen werden geopend en onderzocht, en er gingen uren voorbij voordat we eindelijk door de douane mochten. Gelukkig stond Kenneth ons op te wachten en bracht ons naar Rehoboth, waar we zouden verblijven. Ons logeeradres, “Solly’s”, was een fijn huis, al herinnerde de muur met prikkeldraad ons eraan dat veiligheid hier niet vanzelfsprekend is.</p>
 <p><strong>Eerste indrukken</strong></p>
@@ -184,6 +185,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -192,6 +194,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

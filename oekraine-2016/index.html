@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/oekraine-2016/01.jpg" alt="" loading="eager"></figure>
+      
       <p><strong>Al geruime tijd leek het mij enorm leuk om een keer mee te gaan op missie met Stichting Zienderogen. Niet werken om geld te verdienen maar werken om mensen te helpen die niet de middelen hebben om een bril aan te laten meten</strong></p>
 <h2>L’viv</h2>
 <p>Op de vroege ochtend van zondag 25 september hebben we afgesproken op Schiphol. We moeten om 9.50 uur boarden dus drinken we eerst gezellig een kop koffie met een appelpunt. De eerste grapjes worden gemaakt en ik heb zin in het avontuur dat ons te wachten staat. We moeten een tussenlanding maken op Warschau en vliegen dan vanuit daar weer door naar Lviv in de Oekraïne.</p>
@@ -209,6 +210,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -217,6 +219,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

@@ -43,6 +43,7 @@
 </header>
 <article class="tekst" data-pagefind-body>
 <figure class="paginafoto"><img src="/media/algemeen/banner-over-ons.jpg" alt="" loading="eager"></figure>
+
 <h2>Samen strijden tegen onnodige blindheid</h2>
 <p>Stichting Zienderogen zet zich al tientallen jaren in voor mensen met een visuele beperking in de allerarmste delen van de wereld. Wat ooit begon met de inzet van oprichter Jacques Tuinder in 1966, is uitgegroeid tot een wereldwijd netwerk van vrijwilligers die zich inzetten voor betere oogzorg. Nog altijd is ons doel hetzelfde: onnodige blindheid en slechtziendheid voorkomen.</p>
 <p>Wereldwijd leven miljoenen mensen met een visuele beperking, vaak omdat zij simpelweg geen toegang hebben tot de juiste oogzorg of hulpmiddelen. Het schrijnende is dat veel van deze beperkingen eenvoudig te verhelpen zijn met de juiste behandeling of een passende bril.</p>
@@ -103,6 +104,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -111,6 +113,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

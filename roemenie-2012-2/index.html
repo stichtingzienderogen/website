@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/roemenie-2012-2/01.jpg" alt="" loading="eager"></figure>
+      
       <h2>Verslag Missie Zienderogen Roemenië 13 t/m 25 juni 2012</h2>
 <p>Op woensdag 13 juni 2012 vertrokken Leo en Erna Leenders en Hans en Maria van Rijswijk richting Roemenië voor een nieuwe Zienderogen missie.</p>
 <p>Bij aankomst in Boekarest om 16.35 werden ze opgewacht door Pastor Flaviu, die hen naar hun onderkomen bracht in Medgidia waar ze ook kennis maken met Cindy en Pastor Vasilica.</p>
@@ -220,6 +221,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -228,6 +230,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

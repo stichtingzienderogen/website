@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/congo-2010/01.jpg" alt="" loading="eager"></figure>
+      
       <p><strong>14 Dagen lang konden mensen in Kinshasa (7,5 miljoen inwoners) en in Mbanza-Ngungu, 150 kilometer ten zuiden van de hoofdstad, profiteren van de aanwezigheid van een equipe, uitgezonden onder de paraplu van Zienderogen.</strong></p>
 <p>Jaren geleden kocht ik in Frankrijk de klassieker “Kuifje in Afrika”, in het Frans welteverstaan en dus met de titel “Tintin au Congo”. Je zou dat een profetische aankoop kunnen noemen, want we zijn zojuist teruggekeerd van een missie in Congo, het hart van Afrika. De in het boek (harde kaft) figurerende automobiel, muskieten, papegaai, aap, krokodil en paters komen ook voor in ons verhaal!</p>
 <p>Compleet in het Frans. Van 2 tot en met 14 september 2010 is er een equipe, samengesteld door stichting Zienderogen, bezig geweest om te zien of een oogmeet safari zijn vruchten zou afwerpen. Het is bekend dat 3 op de 4 blinde mensen in de derde wereld onnodig blind zijn geworden. Tijdige hulp en ingrepen hadden veel leed kunnen voorkomen. Vandaar dit ‘proefproject’ voor de eerste keer in de Congo. De voorzitter en voortrekker van de stichting, Jacques Tuinder (1933) spreekt Esperanto en heeft zo zijn vrienden en bekenden in vele werelddelen en landen, waar de stichting “Evidente” (Esperanto voor Zienderogen) een graag geziene gast is. En zo belandden twee jonge optometristen, Jeroen Mulder en Lou Brink, samen met de voorzitter Jacques en ondergetekende (toegevoegd als tolk, PR man en bewaarder der penningen) in de Democratische Republiek Congo, een immens land met 67 miljoen inwoners, ooit eigendom van koning Leopold van Belgie en daarna kolonie van onze zuiderburen. Gaat u mee op reis? Wees gewaarschuwd: het is er heet, stoffig, de elektriciteit valt regelmatig uit, ook de waterleiding laat het vaak afweten, het geld ziet zwart en de mensen ook. Nog steeds interesse? Dan gaan we!</p>
@@ -214,6 +215,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -222,6 +224,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

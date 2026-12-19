@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/tanzania-2025/01.jpg" alt="Het team klaar voor vertrek naar Tanzania" loading="eager"><figcaption>Het team klaar voor vertrek naar Tanzania</figcaption></figure>
+      
       <h2>Introductie</h2>
 <p>Vrijdag 27 juni vertrokken Astrid, Veerle, Ellen, Koen en Marije vanaf Schiphol richting Tanzania. Een kleine chaos bij het inchecken van de koffers maar snel door de douane. Na een beetje turbulente vlucht met wat lekkage komen we in het donker aan op Kilimanjaro airport. Helaas gaat de aankomst in Tanzania wat minder soepel dan gehoopt. Na ruim twee uur bij de douane moeten we tachtig leesbrillen en een pasdoos achterlaten, omdat deze onder medische hulpmiddelen vallen. De rest van de meegenomen brillen komt er gelukkig ongezien doorheen. Daarna brengt onze driver Emanuel ons naar het hotel in Arusha.</p>
 <h2>De reis naar Haydom</h2>
@@ -207,6 +208,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -215,6 +217,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

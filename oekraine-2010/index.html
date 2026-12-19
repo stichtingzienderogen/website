@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/oekraine-2010/01.jpg" alt="" loading="eager"></figure>
+      
       <p>Op zaterdag 17 april 2010 vertrokken Bram Bol, George de Jong, John Moen, Rob Boon, Leo Copini en Robert-Jan Korteland op uitnodiging van de Henri Nouwen Stichting voor een missie naar de Oekraïne. In 12 dagen heeft het team honderden mensen geholpen aan een bril-op-maat in onder andere verzorgingstehuizen, gevangenissen en kindertehuizen.</p>
 <p>Rond 8.00 uur staat Roman met Ivanka voor de deur om ons te begeleiden naar de eerste ‘onderzoekslocatie’. Er voor de deur en in de portiek staat een groep mensen klaar om ons te verwelkomen. Meteen uitpakken. “Mannen, hier gaan we refractioneren. Dit is 6 meter, hier Snellen ringen kaarten, daar zitten de patiënten. In de andere ruimte doen we de vooronderzoeken en schrijven we bestaande gegevens uit. Hier stallen we monturen uit. Hier de kant en klaar tjes, hier de zonnebrillen en hier de correctiebrillen”.</p>
 <p>Dit geeft een beetje weer hoe snel Bram Bol zorgt dat alles op z’n plek staat.</p>
@@ -223,6 +224,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -231,6 +233,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/mauritanie-2013/01.jpg" alt="" loading="eager"></figure>
+      
       <p>Op uitnodiging van ONG Actions gaat een team van Stichting Zienderogen Robert-Jan Korteland, Robert Bos, Leo Copini, Patrick van Werkhoven, Aliou Tandia en Kim Wijnen aan het werk in de Zuidelijke Sahara-steden Kaedi &amp; Seilibaby.</p>
 <p>Zaterdag 23 maart 2013 begon onze missie naar het Afrikaanse Mauritanië.</p>
 <p>Vanaf Schiphol (via Casablanca) aangekomen in Nouakchott, werden we ontvangen door Jacob van de ONG actions. Dit is de stichting waar wij mee samenwerken in Mauritanië. Helaas liepen we wat vertraging op bij het vliegveld in Nouakchott: We kregen onze koffers met brillen niet mee van de douane.</p>
@@ -212,6 +213,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -220,6 +222,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

@@ -80,6 +80,7 @@
 
     <div class="tekst-inhoud">
       
+      
       <div class="fotorij"><figure><img src="/media/ambon-2019/02.jpg" alt=""></figure><figure><img src="/media/ambon-2019/03.jpg" alt=""></figure><figure><img src="/media/ambon-2019/04.jpg" alt=""></figure><figure><img src="/media/ambon-2019/05.jpg" alt=""></figure><figure><img src="/media/ambon-2019/06.jpg" alt=""></figure></div>
 <h2>De eerste Zienderogen missie van 2019.</h2>
 <p>Vier Optometristen en Orthoptisten zijn twee weken naar Ambon Indonesië geweest. Ondanks problemen met de douane toch een geslaagde missie.</p>
@@ -176,6 +177,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -184,6 +186,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

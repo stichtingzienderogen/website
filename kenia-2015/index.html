@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/kenia-2015/01.jpg" alt="" loading="eager"></figure>
+      
       <p><strong>Op uitnodiging van Stichting Oloonkolin gaan 4 specialisten aan het werk voor de, misschien wel bekendste Afrikaanse stam, de Maasai. Van oudsher waren de Maasai nomaden, die met hun kuddes vee rond trokken door Oost-Afrika. Sinds enkele decennia, echter, is geleidelijk aan hun traditionele levenswijze een eind gekomen door steeds verdere verdeling van gronden, waardoor de Maasai niet langer ongehinderd kunnen rondtrekken. Veel Maasai hebben zich dan ook inmiddels gevestigd in nederzettingen en dorpen, onder meer in het gebied Trans Mara, wat ligt in het zuidwestelijk deel van Kenya, Narok county, midden in de Rift Valley (een provincie in Kenia). In het gebied Trans Mara leven bijna driehonderdduizend Maasai.</strong></p>
 <p>Op zondag 1 februari hebben Rob Boon, Kim Driessen, Megan Klooster en ik (Maikel Vermeer) om half 5 ’s ochtends afgesproken op luchthaven Schiphol. Na een overstap in Zürich, landde ons vliegtuig om 19:15 lokale tijd in Nairobi. Bij het betreden van de terminal werd er van iedere passagier een thermische scan gemaakt, een inefficiënte methode volgens mij, maar het creëert in ieder geval een gevoel van veiligheid.</p>
 <p>Zelf was ik bang dat het alarm af zou gaan; ik had niet stiekem ebola hemorragische koorts, maar wel heel wat moeite met acclimatiseren, vanwege de drie lagen winterkleding die ik nog droeg. Buiten werden we begroet door Vivian, David en Eeric, ieder van een andere partij, die ons werk en verblijf in Oloonkolin mogelijk maakten.</p>
@@ -164,6 +165,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -172,6 +174,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

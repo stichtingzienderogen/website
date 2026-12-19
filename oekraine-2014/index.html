@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/oekraine-2014/01.jpg" alt="" loading="eager"></figure>
+      
       <p><strong>In het kader van de vruchtbare samenwerking met de Henri Nouwenstichting, wordt er ook dit jaar weer een missie georganiseerd naar de Oekraïne. Ondanks de politieke instabiliteit in het land gaan drie ervaren optometristen les geven aan een groep oogartsen in opleiding. Deze oogartsen zijn straks verantwoordelijk voor de oogzorg in heel West-Oekraïne.</strong></p>
 <h2>Missie L’viv Oekraïne 2014</h2>
 <p>Op uitnodiging van de Henri Nouwen Stichting vertrokken George de Jong, Bram Bol en Rob Boon naar L’viv (Oekraïne) om daar jonge (oogartsen) in opleiding te begeleiden en de fijne kneepjes van het optiekvak bij te brengen.</p>
@@ -201,6 +202,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -209,6 +211,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

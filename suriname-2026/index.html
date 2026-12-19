@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/suriname-2026/01.jpg" alt="" loading="eager"></figure>
+      
       <h2>Introductie</h2>
 <p>In de vroege morgen van 7 maart ontmoet het team van Stichting Zienderogen missie Suriname 2026 elkaar om 06:00 op Schiphol. De verwachtingen zijn hooggespannen want iedereen is super enthousiast om de missie te starten. Na maanden van voorbereidingen heeft het team, bestaande uit de orthoptisten Carlijn Vaneker, Marije Zijlmans en de optometristen Suus Raedts en Johan Franken elkaar al eerder ontmoet en is er veelvuldig overleg geweest met onze hosts in Suriname, Oetra Changoer en Rob Jansen Na een rustige vlucht landen we na over Parimaribo gevlogen te hebben op luchthaven de Zanderij. Paspoortcontrole en douane verliepen zonder problemen en Suriname lag voor ons de komende 2 weken open</p>
 <h2>Een avontuurlijke start – Jaw Jaw</h2>
@@ -220,6 +221,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -228,6 +230,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

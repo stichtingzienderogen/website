@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       
+      
       <p>Op uitnodiging van de Lions East Paramaribo en Varida Haarloo, orthopedist is ons team Zienderogen op 9 maart afgereisd naar Suriname voor een nieuw oogproject. Dit was voorlopig ook de laatste reis na eerdere succesvolle projecten in Suriname uitgevoerd te hebben als Stichting Zienderogen. De Lions teamleden en Varida zijn naast alle voorbereidingen om dit project mogelijk te maken, alle dagen actief geweest voor het coördineren van de logistieke ondersteuning op de verschillende locaties, lunches en diners, transporten en onze hotel accommodaties. Zo konden wij ons concentreren op het zo veel als mogelijk mensen te screenen, meten, brillen aanbieden en zorgen voor eventuele verdere zorg via oogartsen.</p>
 <p><strong>11-12 maart Paramaribo IMEAO school</strong></p>
 <figure><img src="/media/suriname-2024/02.jpg" alt=""></figure>
@@ -213,6 +214,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -221,6 +223,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

@@ -63,6 +63,7 @@
 
     <div class="tekst-inhoud">
       
+      
       <h2>Haïti (deze is tijdelijk uitgesteld vanwege onrusten in het land)</h2>
 <p>In de afgelopen 3 jaar zijn de oogartsen van Stichting Leer Anderen Helpen (SLAH) meerdere malen samen met teamleden van Stichting Zienderogen afgereisd naar Passe Catabois op Haïti. We helpen daar samen elk jaar heel veel mensen, Stichting Zienderogen voorziet namelijk elk jaar ongeveer 400 mensen van brillen. De oogartsen richten zich op pathologie; voornamelijk infecties, cataract en steeds meer glaucoom. In de verre omgeving is geen reguliere opticien, optometrische of oogheelkundige hulp voor handen en het ziet er niet naar uit dat deze in de komende jaren daar zal komen.</p>
 <p>We helpen daar samen elk jaar heel veel mensen, Stichting Zienderogen voorziet namelijk elk jaar ongeveer 400 mensen van brillen. De oogartsen richten zich op pathologie; voornamelijk infecties, cataract en steeds meer glaucoom. In de verre omgeving is geen reguliere opticien, optometrische of oogheelkundige hulp voor handen en het ziet er niet naar uit dat deze in de komende jaren daar zal komen.</p>
@@ -135,6 +136,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -143,6 +145,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

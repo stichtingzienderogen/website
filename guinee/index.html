@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/guinee/01.jpg" alt="" loading="eager"></figure>
+      
       <p><strong>Guinea is een land in Afrika, bestaand uit een continentaal gedeelte, Mbini dat grenst aan Gambon en Kameroen, en het eiland Boiko, waar de hoofdstad Malabo ligt. Zienderogen is reeds eerder in Guinea geweest. Het doel van deze missie is het opleiden van een verpleger tot refractionist. Buiten de lesuren om is het de bedoeling zo veel mogelijk mensen optometrisch te helpen.</strong></p>
 <h2>Milly Mamoudou</h2>
 <h2>Op uitnodiging van Stichting Milly Mamoudou</h2>
@@ -177,6 +178,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -185,6 +187,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

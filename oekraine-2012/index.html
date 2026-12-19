@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/oekraine-2012/01.jpg" alt="" loading="eager"></figure>
+      
       <p>Deelnemers Stichting Zienderogen: Abraham Bol, Robertus Boon en George de Jong.</p>
 <p>Deelnemers Oekraïense zijde: Natalya Mysula en Ivanka Mohyliak. Beiden werken aan de Universiteit van L’viv en voor de Henry Nouwenstichting.</p>
 <p>Verder werkte 4 jonge afgestudeerde oogartsen mee: Serhiy Vershynin, Natalya Senkiv, Anna Lenchuk en Olesia Topoinytska.</p>
@@ -204,6 +205,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -212,6 +214,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

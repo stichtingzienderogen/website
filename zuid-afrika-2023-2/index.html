@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/zuid-afrika-2023-2/01.jpg" alt="" loading="eager"></figure>
+      
       <p>Op uitnodiging van de Maluti Hoogland Skool zijn wij, van links naar rechts; Linda (orthoptist), Annemijn (optometrist), Sjieuwke (orthoptist), Suzanne (opticien), Linny (opticien/TOA i.o.) afgereisd naar Bethlehem, in Zuid-Afrika. Op dezelfde plek zijn drie eerdere missies geweest in 2016, 2018 en 2020. Nog altijd is er grote behoefte aan oogzorg en continuïteit van de eerder geleverde brillen. Ons project is georganiseerd in samenwerking met de Maluti Skool, stichting MaseChaba en de Round Table 60.</p>
 <p>Stichting MaseChaba biedt opvang, eten, onderwijs en medische verzorging aan kansarme kinderen in Bethlehem Zaterdag 12 november vond de eerste kennismaking plaats in Zwartsluis. De twee nieuwelingen Linny en Annemijn kregen al vele indrukken en succesverhalen te horen van drie andere die al eerdere jaren bij het project aanwezig waren geweest. De monturen werden uitgezocht en verdeeld. Visuskaarten, pasdozen, oogspiegels, tangetjes en andere instrumenten werden verzameld. Ideeën voor een doneeractie werden gesmeed. Het aftellen was dan nu echt begonnen!! Helaas lukte het iemand van de groep niet meer aanwezig te zijn bij de missie. Gelukkig was Suzanne, na haar ervaring tijdens eerdere oogheelkundige missies op andere plekken, zo enthousiast om kort dag de groep te versterken.</p>
 <p>Vrijdag 10 februari was het dan zover. Ready to go! Na onze eerste ontmoeting met Suzanne en een kopje koffie op Schiphol stapten we het vliegtuig in. Het was een lange vlucht films kijken, boeken lezen en dutjes doen tot we ’s avonds laat landden in Johannesburg. Daar verbleven we de eerste nacht. De volgende ochtend werden we met veel enthousiasme opgehaald door Piet, de directeur van de Maluti Hoogland Skool. De school in Bethlehem waar we de komende twee weken aan het werk gaan.</p>
@@ -208,6 +209,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -216,6 +218,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>

@@ -72,6 +72,7 @@
 
     <div class="tekst-inhoud">
       <figure class="hoofdfoto"><img src="/media/roemenie-2008/01.jpg" alt="" loading="eager"></figure>
+      
       <p><strong>Voor de zesde maal brachten wij een werkbezoek aan Roemenie en wel aan een van de armste districten in Roemenie. Het werd de zwaarste missie uit de bijna 42-jarige bestaansgeschiedenis van de stichting.</strong></p>
 <p>De tijd vliegt. En zo is het ook weer july geworden, de maand waarin onze trouwe vriendenkring een brief van ons verwacht. Ik dacht: wellicht is het aardig u eens mee te nemen op een missie, zodat u ditmaal een wat meer uitgebreid reisverslag ontvangt. Tweemaal ben ik dit jaar op stap geweest, nl in april naar de Krim en in juni naar Roemenië. Beide keren met de gedreven opticiens George de Jong en John Moen, die zich ook al eerder voor Zienderogen hebben ingezet, te weten in Ik laat u vooraf nog weten, dat wij over de eerste helft van 2008 van u aan giften en subsidies E. 25.516,- mochten ontvangen. De boeken van ‘Zienderogen’ over</p>
 <p><strong>2007 werden op 27 mei jl. gecontroleerd door Bernadette Pilanen, Cees de Boer</strong></p>
@@ -241,6 +242,7 @@
       <h2>Volg ons</h2>
       <ul>
         <li><a href="/nieuwsbrief/">Nieuwsbrief</a></li>
+        <li><a href="/videos/">Video's</a></li>
         <li><a href="https://www.facebook.com/StichtingZienderogen/">Facebook</a></li>
         <li><a href="https://www.instagram.com/stichtingzienderogen/">Instagram</a></li>
       </ul>
@@ -249,6 +251,12 @@
 </footer>
 <script>
 document.querySelector('.menuknop').addEventListener('click',function(){var o=this.getAttribute('aria-expanded')==='true';this.setAttribute('aria-expanded',!o);document.body.classList.toggle('menu-open',!o);this.querySelector('b').textContent=o?'Menu':'Sluiten';});
+</script>
+<script>
+document.querySelectorAll('.video-start').forEach(function(b){b.addEventListener('click',function(){
+  var v=b.parentNode,id=v.dataset.video,f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;v.innerHTML='';v.appendChild(f);});});
 </script>
 </body>
 </html>
