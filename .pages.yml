@@ -43,6 +43,8 @@ content:
       - { name: naam, label: Naam stichting, type: string }
       - { name: slogan, label: Slogan (reserve), type: string, description: "Wordt gebruikt als de homepage geen eigen slogan heeft." }
       - { name: url, label: Webadres, type: string, hidden: true }
+      - { name: statistiek_id, label: Statistieken nummer, type: string, hidden: true }
+      - { name: statistiek_host, label: Statistieken adres, type: string, hidden: true }
       - { name: email, label: E-mailadres, type: string }
       - { name: kvk, label: KvK-nummer, type: string }
       - { name: rsin, label: RSIN, type: string }

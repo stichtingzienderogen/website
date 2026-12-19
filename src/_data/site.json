@@ -9,11 +9,33 @@
   "facebook": "https://www.facebook.com/StichtingZienderogen/",
   "instagram": "https://www.instagram.com/stichtingzienderogen/",
   "menu": [
-    { "tekst": "Home", "url": "/" },
-    { "tekst": "Over ons", "url": "/over-ons/" },
-    { "tekst": "Nieuws", "url": "/nieuws/" },
-    { "tekst": "Projecten", "url": "/projecten/" },
-    { "tekst": "Contact", "url": "/contact/" }
+    {
+      "tekst": "Home",
+      "url": "/"
+    },
+    {
+      "tekst": "Over ons",
+      "url": "/over-ons/"
+    },
+    {
+      "tekst": "Nieuws",
+      "url": "/nieuws/"
+    },
+    {
+      "tekst": "Projecten",
+      "url": "/projecten/"
+    },
+    {
+      "tekst": "Contact",
+      "url": "/contact/"
+    }
   ],
-  "regio": ["Afrika", "Azië", "Europa", "Zuid-Amerika"]
+  "regio": [
+    "Afrika",
+    "Azië",
+    "Europa",
+    "Zuid-Amerika"
+  ],
+  "statistiek_id": "56434692-6518-4118-aa2c-814ee7d35104",
+  "statistiek_host": "stichtingzienderogen-nl-stats.concept.heldergids.nl"
 }

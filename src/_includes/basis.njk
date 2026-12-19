@@ -13,6 +13,7 @@
 <link rel="icon" href="/favicon.png">
 <link rel="preload" href="/assets/fonts/roboto-slab-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/stijl.css">
+{% if site.statistiek_id and site.statistiek_host %}<script defer src="https://{{ site.statistiek_host }}/e.js" data-website-id="{{ site.statistiek_id }}" data-domains="stichtingzienderogen.nl,www.stichtingzienderogen.nl" data-do-not-track="true"></script>{% endif %}
 </head>
 <body>
 <a class="naar-inhoud" href="#inhoud">Ga naar de inhoud</a>
